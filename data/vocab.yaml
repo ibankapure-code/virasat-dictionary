@@ -8,6 +8,7 @@ scope:
 texts:
   ramayan: Ramayan
   mahabharat: Mahabharat
+  temple: Temple architecture
 
 categories:
   deity: A god or goddess
@@ -40,6 +41,11 @@ relation_types:
   rules:       {label: "rules",       inverse: "ruled by"}
   cursed:      {label: "cursed",      inverse: "cursed by"}
   abducted:    {label: "abducted",    inverse: "abducted by"}
+  part_of:     {label: "part of",     inverse: "has part"}
+  type_of:     {label: "a kind of",   inverse: "has kind"}
+  used_in:     {label: "used in",     inverse: "uses"}
+  in_front_of: {label: "stands in front of", inverse: "has in front"}
+  equivalent_to: {label: "counterpart of", inverse: "counterpart of", symmetric: true}
 
 confidence:
   high: Clearly stated in the main text

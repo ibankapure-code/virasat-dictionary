@@ -3,6 +3,22 @@
 Verification means: checked against the text of a book we hold or a public-domain translation we downloaded. Page and section references are given in each entry.
 It does **not** mean checked against the Sanskrit original. Translations follow one recension each and can differ from other editions.
 
+## Round 6: temple-architecture terms (2026-12-12)
+
+**Added:** 49 terms and 59 relationships: the three styles (Nagara, Dravida, Vesara), the five Nagara modes (Latina, Shekhari, Bhumija, Phamsana, Valabhi), plan elements (garbhagriha, antarala, the mandapas, ambulatory, platform, enclosure, gateways), towers and their parts (shikhara, amalaka, bhumi, lata and others), Dravida pavilions (vimana, tala, hara, kuta, shala, panjara), and bases and mouldings.
+
+**Sources:** Adam Hardy's *The Temple Architecture of India* (the glossary on pdf p.248 and the dated examples in the text), the *Encyclopaedia of Indian Temple Architecture* (south, early phase, p.26; north, period of early maturity, p.39), Gravely's *Outline* (p.6), and *Elements of Indian Art* (pp.31 and 54, which also dates the main shilpa texts: Manasara 7th century, Mayamata 8th, Samarangana Sutradhara 11th).
+
+**Dating.** Every term carries the earliest dated evidence we found, from Hardy's captions: for example the Gupta-period temple at Deogarh (c. 500) for the Nagara tower, the Bhutanatha temple at Badami (c. 730) for the Dravida shrine and its pavilions, the Lakshmana temple at Khajuraho (954) for the garbhagriha, and a gateway of c. 1200 for the gopura. All are within the 1300 CE limit.
+
+**Limits to keep in mind**
+
+- This is a core set. Terms for mouldings of the walls and pillars, Orissan and Karnata-specific forms, and regional (Tamil, Kannada, Odia) names are still to come.
+- Most definitions come from one glossary (Hardy's), checked against the text of the book and cross-checked in EITA or Gravely only where noted. They are paraphrased, not quoted.
+- The dating is of the feature, not of the first appearance of its name. Where the books describe a feature without giving the era of the name, we have not claimed more than the dated monument shows.
+- Page numbers are pdf pages of the local copies, not the printed page numbers.
+- Entries for Hardy's own analytical words (for example "aedicule") were left out, since they are modern terms, not historical nomenclature.
+
 ## Round 4: second Mahabharata source (2026-12-12)
 
 **Source:** *The Mahabharata of Krishna-Dwaipayana Vyasa*, prose translation by Kisari Mohan Ganguli (1883-1896), four volumes from Project Gutenberg (eBooks 15474-15477). References give the book (parva) and section as printed there, for example "Adi Parva, Section 95".

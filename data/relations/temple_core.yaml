@@ -1,0 +1,61 @@
+# Relationships between temple-architecture terms. Each is checked in the cited book.
+
+- {from: latina, type: type_of, to: nagara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: shekhari, type: type_of, to: nagara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: bhumija, type: type_of, to: nagara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: phamsana, type: type_of, to: nagara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: valabhi, type: type_of, to: nagara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: shikhara, type: used_in, to: nagara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: amalaka, type: used_in, to: nagara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: kalasha, type: used_in, to: nagara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: lata, type: used_in, to: nagara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: bhumi, type: used_in, to: nagara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: urah-shringa, type: used_in, to: nagara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: venukosha, type: used_in, to: nagara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: kuta-stambha, type: used_in, to: nagara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: vedibandha, type: used_in, to: nagara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: pitha, type: used_in, to: nagara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: mula-prasada, type: used_in, to: nagara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: prasada, type: used_in, to: nagara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: vimana, type: used_in, to: dravida, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: alpa-vimana, type: used_in, to: dravida, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: tala, type: used_in, to: dravida, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: hara, type: used_in, to: dravida, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: harantara, type: used_in, to: dravida, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: kuta, type: used_in, to: dravida, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: shala, type: used_in, to: dravida, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: panjara, type: used_in, to: dravida, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: kapota, type: used_in, to: dravida, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: adhishthana, type: used_in, to: dravida, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: gopura, type: used_in, to: dravida, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: urah-shringa, type: used_in, to: shekhari, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: lata, type: used_in, to: latina, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: amalaka, type: part_of, to: shikhara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}, {source: hardy, location: "pdf p.112"}]}
+- {from: lata, type: part_of, to: shikhara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: bhumi, type: part_of, to: shikhara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}, {source: hardy, location: "pdf p.118"}]}
+- {from: urah-shringa, type: part_of, to: shikhara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: venukosha, type: part_of, to: shikhara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: tala, type: part_of, to: vimana, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: hara, type: part_of, to: vimana, source: hardy, location: "pdf p.20", confidence: high, checked_in: [{source: hardy, location: "pdf p.20"}]}
+- {from: harantara, type: part_of, to: hara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: kuta, type: part_of, to: hara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}, {source: hardy, location: "pdf p.20"}]}
+- {from: shala, type: part_of, to: hara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}, {source: hardy, location: "pdf p.20"}]}
+- {from: panjara, type: part_of, to: hara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}, {source: hardy, location: "pdf p.20"}]}
+- {from: panjara, type: type_of, to: shala, source: hardy, location: "pdf p.248 (glossary)", confidence: high, note: "The panjara is the end of a shala", checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: mukhamandapa, type: type_of, to: mandapa, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: mahamandapa, type: type_of, to: mandapa, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: ardhamandapa, type: type_of, to: mandapa, source: eita-south, location: "pdf p.26", confidence: high, checked_in: [{source: eita-south, location: "pdf p.26"}]}
+- {from: gudhamandapa, type: type_of, to: mandapa, source: eita-south, location: "pdf p.26", confidence: high, checked_in: [{source: eita-south, location: "pdf p.26"}]}
+- {from: antarala, type: in_front_of, to: garbhagriha, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: mandapa, type: in_front_of, to: garbhagriha, source: hardy, location: "pdf p.20", confidence: high, checked_in: [{source: hardy, location: "pdf p.20"}]}
+- {from: antarala, type: in_front_of, to: mandapa, source: hardy, location: "pdf p.95", confidence: high, checked_in: [{source: hardy, location: "pdf p.95"}]}
+- {from: sandhara, type: equivalent_to, to: nirandhara, source: hardy, location: "pdf p.101", confidence: high, note: "Opposites: a sandhara plan has an internal ambulatory, a nirandhara one has none", checked_in: [{source: hardy, location: "pdf p.101"}]}
+- {from: gopura, type: equivalent_to, to: pratoli, source: hardy, location: "pdf p.107", confidence: high, note: "Hardy treats the northern pratoli and the southern gopura as counterparts", checked_in: [{source: hardy, location: "pdf p.107"}]}
+- {from: shuka-nasa, type: used_in, to: nagara, source: hardy, location: "pdf p.136", confidence: high, checked_in: [{source: hardy, location: "pdf p.136"}]}
+- {from: shuka-nasa, type: used_in, to: dravida, source: hardy, location: "pdf p.136", confidence: high, checked_in: [{source: hardy, location: "pdf p.136"}]}
+- {from: mula-prasada, type: equivalent_to, to: vimana, source: hardy, location: "pdf p.248 (glossary)", confidence: high, note: "The core shrine building: mula-prasada in Nagara, vimana in Dravida", checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: pradakshina-patha, type: part_of, to: sandhara, source: hardy, location: "pdf p.101", confidence: high, checked_in: [{source: hardy, location: "pdf p.101"}]}
+- {from: jagati, type: used_in, to: dravida, source: hardy, location: "pdf p.248 (glossary)", confidence: high, note: "Also the lowest moulding of a Dravida adhishthana", checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: kuta-stambha, type: used_in, to: bhumija, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: gavaksha, type: part_of, to: panjara, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: kuta-stambha, type: type_of, to: stambha, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}

@@ -54,6 +54,12 @@ for e in d["entities"]:
                 err(f"{where}: period starts after it ends")
             if b_ > LATEST or a_ > LATEST:
                 err(f"{where}: period ends {b_} CE, after the {LATEST} CE limit")
+    if e.get("category") == "term":
+        att_ = e.get("attested") or {}
+        if not isinstance(att_.get("by"), int) or not att_.get("evidence"):
+            err(f"{where}: a term needs attested: {{by: <year CE>, evidence: <text>}} (earliest dated evidence)")
+        elif att_["by"] > LATEST:
+            err(f"{where}: earliest evidence {att_['by']} CE is after the {LATEST} CE limit")
     for t_ in e.get("texts") or []:
         if t_ not in vocab["texts"]:
             err(f"{where}: unknown text '{t_}'")

@@ -52,3 +52,33 @@
   note: >
     Public-domain translation (Project Gutenberg eBooks 15474-15477). Locations give the book (parva) and section number as printed there.
     It follows the same text as Menon's translation but is worded independently, so it is used as a second check.
+
+- id: hardy
+  local: true
+  title: The Temple Architecture of India, Adam Hardy (Wiley, 2007)
+  kind: book
+  note: Standard survey of Nagara and Dravida temples, with a glossary (pdf p.248) and dated examples. Locations give the pdf page of the copy used.
+
+- id: eita-south
+  local: true
+  title: Encyclopaedia of Indian Temple Architecture, South India (volume covering Upper Dravidadesa, early phase, c. AD 550-1075), American Institute of Indian Studies
+  kind: book
+  note: Locations give the pdf page of the copy used.
+
+- id: eita-north-2
+  local: true
+  title: Encyclopaedia of Indian Temple Architecture, North India, Period of Early Maturity (c. AD 700-900), American Institute of Indian Studies
+  kind: book
+  note: Locations give the pdf page of the copy used.
+
+- id: gravely-outline
+  local: true
+  title: An Outline of Indian Temple Architecture, F. H. Gravely (Madras Museum Bulletin)
+  kind: book
+  note: Short survey that discusses the three styles recognised by the shilpa-shastras.
+
+- id: elements-indian-art
+  local: true
+  title: Elements of Indian Art, including Temple Architecture, Iconography and Iconometry (2002)
+  kind: book
+  note: Lists the main shilpa texts and their dates, and describes the three styles.

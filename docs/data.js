@@ -5,7 +5,8 @@ window.DATA = {
   },
   "texts": {
    "ramayan": "Ramayan",
-   "mahabharat": "Mahabharat"
+   "mahabharat": "Mahabharat",
+   "temple": "Temple architecture"
   },
   "categories": {
    "deity": "A god or goddess",
@@ -80,6 +81,27 @@ window.DATA = {
    "abducted": {
     "label": "abducted",
     "inverse": "abducted by"
+   },
+   "part_of": {
+    "label": "part of",
+    "inverse": "has part"
+   },
+   "type_of": {
+    "label": "a kind of",
+    "inverse": "has kind"
+   },
+   "used_in": {
+    "label": "used in",
+    "inverse": "uses"
+   },
+   "in_front_of": {
+    "label": "stands in front of",
+    "inverse": "has in front"
+   },
+   "equivalent_to": {
+    "label": "counterpart of",
+    "inverse": "counterpart of",
+    "symmetric": true
    }
   },
   "confidence": {
@@ -151,6 +173,41 @@ window.DATA = {
    "title": "The Mahabharata of Krishna-Dwaipayana Vyasa, translated into English prose by Kisari Mohan Ganguli (1883-1896)",
    "kind": "book",
    "note": "Public-domain translation (Project Gutenberg eBooks 15474-15477). Locations give the book (parva) and section number as printed there. It follows the same text as Menon's translation but is worded independently, so it is used as a second check.\n"
+  },
+  "hardy": {
+   "id": "hardy",
+   "local": true,
+   "title": "The Temple Architecture of India, Adam Hardy (Wiley, 2007)",
+   "kind": "book",
+   "note": "Standard survey of Nagara and Dravida temples, with a glossary (pdf p.248) and dated examples. Locations give the pdf page of the copy used."
+  },
+  "eita-south": {
+   "id": "eita-south",
+   "local": true,
+   "title": "Encyclopaedia of Indian Temple Architecture, South India (volume covering Upper Dravidadesa, early phase, c. AD 550-1075), American Institute of Indian Studies",
+   "kind": "book",
+   "note": "Locations give the pdf page of the copy used."
+  },
+  "eita-north-2": {
+   "id": "eita-north-2",
+   "local": true,
+   "title": "Encyclopaedia of Indian Temple Architecture, North India, Period of Early Maturity (c. AD 700-900), American Institute of Indian Studies",
+   "kind": "book",
+   "note": "Locations give the pdf page of the copy used."
+  },
+  "gravely-outline": {
+   "id": "gravely-outline",
+   "local": true,
+   "title": "An Outline of Indian Temple Architecture, F. H. Gravely (Madras Museum Bulletin)",
+   "kind": "book",
+   "note": "Short survey that discusses the three styles recognised by the shilpa-shastras."
+  },
+  "elements-indian-art": {
+   "id": "elements-indian-art",
+   "local": true,
+   "title": "Elements of Indian Art, including Temple Architecture, Iconography and Iconometry (2002)",
+   "kind": "book",
+   "note": "Lists the main shilpa texts and their dates, and describes the three styles."
   }
  },
  "entities": [
@@ -3259,6 +3316,1551 @@ window.DATA = {
    "status": "reviewed",
    "texts": [
     "ramayan"
+   ]
+  },
+  {
+   "id": "nagara",
+   "name": "Nagara",
+   "aliases": [
+    "Nāgara",
+    "north Indian style"
+   ],
+   "category": "term",
+   "summary": "The north Indian style of temple architecture, one of three styles named in the shilpa-shastras. Its shrine is crowned by a shikhara tower.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.157"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.112"
+    }
+   ],
+   "attested": {
+    "by": 500,
+    "evidence": "Gupta-period temple at Deogarh, c. 500"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "dravida",
+   "name": "Dravida",
+   "aliases": [
+    "Drāviḍa",
+    "south Indian style"
+   ],
+   "category": "term",
+   "summary": "The south Indian style of temple architecture. Its shrine, the vimana, rises in storeys (talas) topped with a dome or barrel-roof.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.15"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.18"
+    }
+   ],
+   "attested": {
+    "by": 730,
+    "evidence": "Bhutanatha temple, Badami, c. 730"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "vesara",
+   "name": "Vesara",
+   "aliases": [
+    "Vesara",
+    "Veśara"
+   ],
+   "category": "term",
+   "summary": "The third style named in the shilpa-shastras. It is considered a mixed style: its plan, at least in the neck and tower, is circular, oval or apsidal. Nagara and Dravida are the two pure styles.",
+   "attestations": [
+    {
+     "source": "gravely-outline",
+     "location": "pdf p.6"
+    },
+    {
+     "source": "elements-indian-art",
+     "location": "pdf p.31"
+    },
+    {
+     "source": "elements-indian-art",
+     "location": "pdf p.54"
+    }
+   ],
+   "attested": {
+    "by": 1300,
+    "evidence": "Named in the shilpa-shastras, whose main texts date from the 7th to the 13th century"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "latina",
+   "name": "Latina",
+   "aliases": [
+    "Latina",
+    "Latinā"
+   ],
+   "category": "term",
+   "summary": "A mode of Nagara shrine with a single curved shikhara whose central spine is called the lata.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.44"
+    }
+   ],
+   "attested": {
+    "by": 700,
+    "evidence": "Galaganatha temple, Pattadakal, late 7th century"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "shekhari",
+   "name": "Shekhari",
+   "aliases": [
+    "Śekharī",
+    "Sekhari"
+   ],
+   "category": "term",
+   "summary": "A mode of Nagara shrine with a clustered shikhara: the central tower is surrounded by half-spires and other embedded elements.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.127"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.19-20"
+    }
+   ],
+   "attested": {
+    "by": 975,
+    "evidence": "Sas-Bahu temple complex at Nagda (Vamana shrine), c. 975"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "bhumija",
+   "name": "Bhumija",
+   "aliases": [
+    "Bhūmija"
+   ],
+   "category": "term",
+   "summary": "A mode of Nagara shrine whose tower has continuous vertical chains of kuta-stambhas, giving it a grid of levels. The name probably refers to those levels (bhumis).",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.122"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.105"
+    }
+   ],
+   "attested": {
+    "by": 1100,
+    "evidence": "The Bhumija mode emerged in the 11th century; Gondeshvara temple, Sinnar, 12th century"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "phamsana",
+   "name": "Phamsana",
+   "aliases": [
+    "Phāṃsanā",
+    "Phamsana"
+   ],
+   "category": "term",
+   "summary": "A type of Nagara shrine whose roof is a pyramid built of stacked eave mouldings.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.127"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.110"
+    }
+   ],
+   "attested": {
+    "by": 750,
+    "evidence": "Hardy notes that by the 8th century the three Nagara modes (phamsana, valabhi, latina) could be told apart"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "valabhi",
+   "name": "Valabhi",
+   "aliases": [
+    "Valabhī"
+   ],
+   "category": "term",
+   "summary": "A mode of Nagara shrine with a barrel-roofed, wagon-backed superstructure. Hardy suggests the form descends from the Buddhist chaitya hall.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.112"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.114"
+    }
+   ],
+   "attested": {
+    "by": 600,
+    "evidence": "Rajivalochana temple, Rajim, c. 600"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "garbhagriha",
+   "name": "Garbhagriha",
+   "aliases": [
+    "Garbhagṛha",
+    "garbha griha",
+    "sanctum",
+    "sanctum sanctorum",
+    "womb chamber"
+   ],
+   "category": "term",
+   "summary": "The sanctum, or 'womb chamber', at the heart of a temple, which houses the main image.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.253"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.63"
+    }
+   ],
+   "attested": {
+    "by": 954,
+    "evidence": "Lakshmana temple, Khajuraho, 954"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "antarala",
+   "name": "Antarala",
+   "aliases": [
+    "Antarāla",
+    "antechamber",
+    "vestibule"
+   ],
+   "category": "term",
+   "summary": "An antechamber lying in front of the sanctum.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.95"
+    },
+    {
+     "source": "eita-north-2",
+     "location": "pdf p.39"
+    }
+   ],
+   "attested": {
+    "by": 900,
+    "evidence": "Temples of c. AD 700-900 described in the Encyclopaedia of Indian Temple Architecture"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "mandapa",
+   "name": "Mandapa",
+   "aliases": [
+    "Maṇḍapa",
+    "mantapa",
+    "hall"
+   ],
+   "category": "term",
+   "summary": "A hall before the shrine, where the deity is imagined to hold audience. Larger temples have several, such as the mahamandapa and the mukhamandapa.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.29"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.104"
+    }
+   ],
+   "attested": {
+    "by": 1026,
+    "evidence": "Surya temple, Modhera, 1026, with its open mandapa; mandapa at Padhaoli, 10th century"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "mukhamandapa",
+   "name": "Mukhamandapa",
+   "aliases": [
+    "Mukhamaṇḍapa",
+    "porch",
+    "face hall"
+   ],
+   "category": "term",
+   "summary": "The entrance porch of a temple; the name means 'face hall'.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    }
+   ],
+   "attested": {
+    "by": 1075,
+    "evidence": "Chalukya temples, c. AD 550-1075, described in the Encyclopaedia of Indian Temple Architecture"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "mahamandapa",
+   "name": "Mahamandapa",
+   "aliases": [
+    "Mahāmaṇḍapa",
+    "main hall"
+   ],
+   "category": "term",
+   "summary": "The main hall of a temple, in front of the shrine.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.102"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.104"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.29"
+    }
+   ],
+   "attested": {
+    "by": 1026,
+    "evidence": "Surya temple, Modhera, 1026, with its open mandapa; mandapa at Padhaoli, 10th century"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "ardhamandapa",
+   "name": "Ardhamandapa",
+   "aliases": [
+    "Ardhamaṇḍapa",
+    "half hall"
+   ],
+   "category": "term",
+   "summary": "A smaller hall or porch in front of the shrine. Chalukya temples sometimes have it in place of a closed hall (gudhamandapa).",
+   "attestations": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    }
+   ],
+   "attested": {
+    "by": 1075,
+    "evidence": "Chalukya temples, c. AD 550-1075, described in the Encyclopaedia of Indian Temple Architecture"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "gudhamandapa",
+   "name": "Gudhamandapa",
+   "aliases": [
+    "Gūḍhamaṇḍapa",
+    "closed hall"
+   ],
+   "category": "term",
+   "summary": "A closed hall in front of the shrine, usually fronted by a porch (mukhamandapa) in Chalukya temples.",
+   "attestations": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    }
+   ],
+   "attested": {
+    "by": 1075,
+    "evidence": "Chalukya temples, c. AD 550-1075, described in the Encyclopaedia of Indian Temple Architecture"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "pradakshina-patha",
+   "name": "Pradakshina-patha",
+   "aliases": [
+    "Pradakṣiṇāpatha",
+    "ambulatory",
+    "circumambulatory path"
+   ],
+   "category": "term",
+   "summary": "A passage around the sanctum, used for ritual circumambulation. When it is built into the temple interior, the plan is called sandhara.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.101"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.102"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.104"
+    }
+   ],
+   "attested": {
+    "by": 1026,
+    "evidence": "Surya temple, Modhera, 1026"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "sandhara",
+   "name": "Sandhara",
+   "aliases": [
+    "Sāndhāra"
+   ],
+   "category": "term",
+   "summary": "A temple plan with an internal ambulatory (pradakshina-patha) around the sanctum.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.101"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.104"
+    }
+   ],
+   "attested": {
+    "by": 1026,
+    "evidence": "Surya temple, Modhera, 1026"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "nirandhara",
+   "name": "Nirandhara",
+   "aliases": [
+    "Nirandhāra"
+   ],
+   "category": "term",
+   "summary": "A temple plan with no internal ambulatory around the sanctum.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.101"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    }
+   ],
+   "attested": {
+    "by": 1075,
+    "evidence": "Chalukya temples, c. AD 550-1075, described in the Encyclopaedia of Indian Temple Architecture"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "jagati",
+   "name": "Jagati",
+   "aliases": [
+    "Jagatī",
+    "platform"
+   ],
+   "category": "term",
+   "summary": "The platform on which a temple stands. In a Dravida base it is also the name of the lowest moulding.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.103"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.104-105"
+    }
+   ],
+   "attested": {
+    "by": 1200,
+    "evidence": "Gondeshvara temple, Sinnar, 12th century, a five-shrine temple on a platform"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "prakara",
+   "name": "Prakara",
+   "aliases": [
+    "Prākāra",
+    "enclosure wall",
+    "compound wall"
+   ],
+   "category": "term",
+   "summary": "The enclosing wall around a temple, which Hardy stresses is part of the design and not just a boundary.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.103"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.108"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.132"
+    }
+   ],
+   "attested": {
+    "by": 750,
+    "evidence": "Kailasanatha temple, Kanchipuram, early 8th century, with its enclosure wall"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "gopura",
+   "name": "Gopura",
+   "aliases": [
+    "Gopuram",
+    "gateway tower"
+   ],
+   "category": "term",
+   "summary": "The gateway of a Dravida temple, treated as a barrel-roofed shala shrine split to let people through. Tamil: gopuram.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.107"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.240"
+    }
+   ],
+   "attested": {
+    "by": 1200,
+    "evidence": "A gateway (gopura) of the second enclosure shown, dated c. 1200"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "pratoli",
+   "name": "Pratoli",
+   "aliases": [
+    "Pratolī",
+    "gatehouse"
+   ],
+   "category": "term",
+   "summary": "The gatehouse of north Indian temples. Hardy pairs it with the southern gopura.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.107"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    }
+   ],
+   "attested": {
+    "by": 1075,
+    "evidence": "Chalukya temples, c. AD 550-1075, described in the Encyclopaedia of Indian Temple Architecture"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "torana",
+   "name": "Torana",
+   "aliases": [
+    "Toraṇa",
+    "archway",
+    "ornamental gateway"
+   ],
+   "category": "term",
+   "summary": "A gateway or archway, and the arch motif used in temple decoration.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.117"
+    }
+   ],
+   "attested": {
+    "by": 1000,
+    "evidence": "Pala-period archway, c. 10th century"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "stupa",
+   "name": "Stupa",
+   "aliases": [
+    "Stūpa"
+   ],
+   "category": "term",
+   "summary": "A dome-shaped Buddhist sacred monument. The earliest ones enclosed relics.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.78"
+    }
+   ],
+   "attested": {
+    "by": -1,
+    "evidence": "Great Stupa, Sanchi, c. 1st century BCE"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "vimana",
+   "name": "Vimana",
+   "aliases": [
+    "Vimāna"
+   ],
+   "category": "term",
+   "summary": "The principal shrine building of a Dravida temple. Gravely points out that the shilpa-shastras use the word in all three styles, so it should not be used only for the south.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "gravely-outline",
+     "location": "pdf p.6"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.15"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.18"
+    }
+   ],
+   "attested": {
+    "by": 730,
+    "evidence": "Bhutanatha temple, Badami, c. 730"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "alpa-vimana",
+   "name": "Alpa vimana",
+   "aliases": [
+    "Alpa vimāna",
+    "minor vimana"
+   ],
+   "category": "term",
+   "summary": "A minor, single-unit vimana. Small shrines of this kind are repeated in the upper tiers of larger Dravida shrines.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.20"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.15"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.18"
+    }
+   ],
+   "attested": {
+    "by": 730,
+    "evidence": "Bhutanatha temple, Badami, c. 730"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "mula-prasada",
+   "name": "Mula-prasada",
+   "aliases": [
+    "Mūlaprāsāda",
+    "main shrine"
+   ],
+   "category": "term",
+   "summary": "The core building of a Nagara temple that houses the sanctum, the counterpart of the Dravida vimana.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.19-20"
+    }
+   ],
+   "attested": {
+    "by": 975,
+    "evidence": "Sas-Bahu temple complex at Nagda (Vamana shrine), c. 975"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "prasada",
+   "name": "Prasada",
+   "aliases": [
+    "Prāsāda",
+    "palace"
+   ],
+   "category": "term",
+   "summary": "Literally 'palace': the word for a Nagara shrine.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.19-20"
+    }
+   ],
+   "attested": {
+    "by": 975,
+    "evidence": "Sas-Bahu temple complex at Nagda (Vamana shrine), c. 975"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "shikhara",
+   "name": "Shikhara",
+   "aliases": [
+    "Śikhara",
+    "sikhara",
+    "spire",
+    "tower"
+   ],
+   "category": "term",
+   "summary": "The tower or spire that rises over the sanctum of a Nagara temple.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.112"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.157"
+    }
+   ],
+   "attested": {
+    "by": 500,
+    "evidence": "Gupta-period temple at Deogarh, c. 500"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "amalaka",
+   "name": "Amalaka",
+   "aliases": [
+    "Āmalaka",
+    "amalasaraka"
+   ],
+   "category": "term",
+   "summary": "A ribbed disc, named after the myrobolan fruit, that caps a full-size Nagara shrine and carries its finial.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.112"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.44"
+    }
+   ],
+   "attested": {
+    "by": 700,
+    "evidence": "Galaganatha temple, Pattadakal, late 7th century"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "kalasha",
+   "name": "Kalasha",
+   "aliases": [
+    "Kalaśa",
+    "stupi",
+    "finial"
+   ],
+   "category": "term",
+   "summary": "A 'pot': a rounded moulding in the Nagara base, and also the vase-shaped finial set above the amalaka.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.112"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.157"
+    }
+   ],
+   "attested": {
+    "by": 500,
+    "evidence": "Gupta-period temple at Deogarh, c. 500, with a vedibandha base"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "lata",
+   "name": "Lata",
+   "aliases": [
+    "Latā"
+   ],
+   "category": "term",
+   "summary": "The 'creeper': the central spine of a Nagara shikhara, especially a Latina one.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.44"
+    }
+   ],
+   "attested": {
+    "by": 700,
+    "evidence": "Galaganatha temple, Pattadakal, late 7th century"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "bhumi",
+   "name": "Bhumi",
+   "aliases": [
+    "Bhūmi"
+   ],
+   "category": "term",
+   "summary": "One level of the tower of a Nagara shrine. The height of a shikhara is counted in bhumis.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.118"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.122"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.105"
+    }
+   ],
+   "attested": {
+    "by": 1100,
+    "evidence": "The Bhumija mode emerged in the 11th century; Gondeshvara temple, Sinnar, 12th century"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "urah-shringa",
+   "name": "Urah-shringa",
+   "aliases": [
+    "Uraḥśṛṅga",
+    "half-spire"
+   ],
+   "category": "term",
+   "summary": "A half-spire embedded in the face of a Shekhari tower; the name means 'chest-sprouting'.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.127"
+    }
+   ],
+   "attested": {
+    "by": 1000,
+    "evidence": "Khajuraho temples of the 10th century, whose large axial phamsana projections do the work of urah-shringas"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "venukosha",
+   "name": "Venukosha",
+   "aliases": [
+    "Veṇukośa"
+   ],
+   "category": "term",
+   "summary": "The 'bamboo sheath': a segment of a Nagara shikhara, especially at the corners, made of piled-up kutas.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.19-20"
+    }
+   ],
+   "attested": {
+    "by": 975,
+    "evidence": "Sas-Bahu temple complex at Nagda (Vamana shrine), c. 975"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "kuta-stambha",
+   "name": "Kuta-stambha",
+   "aliases": [
+    "Kūṭastambha"
+   ],
+   "category": "term",
+   "summary": "A pillar or pilaster capped by a kuta. In Nagara work the cap may be a tiny Latina tower.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.20"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.19-20"
+    }
+   ],
+   "attested": {
+    "by": 975,
+    "evidence": "Sas-Bahu temple complex at Nagda (Vamana shrine), c. 975"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "shuka-nasa",
+   "name": "Shuka-nasa",
+   "aliases": [
+    "Śukanāsā",
+    "sukanasa",
+    "fronton",
+    "parrot's beak"
+   ],
+   "category": "term",
+   "summary": "A fronton ('parrot's beak') projecting from the front of a temple tower. In Nagara temples an embedded valabhi forms it; in Dravida temples an end-on shala-topped shrine takes its place.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.136"
+    }
+   ],
+   "attested": {
+    "by": 1100,
+    "evidence": "The Dravida form of the shuka-nasa was fully established in the 11th century"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "tala",
+   "name": "Tala",
+   "aliases": [
+    "Tala",
+    "tier"
+   ],
+   "category": "term",
+   "summary": "One level of the stepped tower of a Dravida shrine.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.15"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.18"
+    }
+   ],
+   "attested": {
+    "by": 730,
+    "evidence": "Bhutanatha temple, Badami, c. 730"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "hara",
+   "name": "Hara",
+   "aliases": [
+    "Hāra"
+   ],
+   "category": "term",
+   "summary": "A band of pavilions that runs around a tier, usually in Dravida buildings.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.20"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.15"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.18"
+    }
+   ],
+   "attested": {
+    "by": 730,
+    "evidence": "Bhutanatha temple, Badami, c. 730"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "harantara",
+   "name": "Harantara",
+   "aliases": [
+    "Hārāntara"
+   ],
+   "category": "term",
+   "summary": "The short connecting stretch of a hara that joins two of its pavilions.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.15"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.18"
+    }
+   ],
+   "attested": {
+    "by": 730,
+    "evidence": "Bhutanatha temple, Badami, c. 730"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "kuta",
+   "name": "Kuta",
+   "aliases": [
+    "Kūṭa",
+    "peak"
+   ],
+   "category": "term",
+   "summary": "A 'peak': a crowning pavilion, especially the domed Dravida kind placed at the corners of tiers.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.20"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.15"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.18"
+    }
+   ],
+   "attested": {
+    "by": 730,
+    "evidence": "Bhutanatha temple, Badami, c. 730"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "shala",
+   "name": "Shala",
+   "aliases": [
+    "Śālā",
+    "sala"
+   ],
+   "category": "term",
+   "summary": "A Dravida pavilion with a barrel-vault roof, usually set at the middle of a tier.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.20"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.15"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.18"
+    }
+   ],
+   "attested": {
+    "by": 730,
+    "evidence": "Bhutanatha temple, Badami, c. 730"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "panjara",
+   "name": "Panjara",
+   "aliases": [
+    "Pañjara",
+    "cage"
+   ],
+   "category": "term",
+   "summary": "A 'cage': a Dravida pavilion whose barrel-vault gable ends in a gavaksha. It is the gable end of a shala seen face-on.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.15"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.18"
+    }
+   ],
+   "attested": {
+    "by": 730,
+    "evidence": "Bhutanatha temple, Badami, c. 730"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "kapota",
+   "name": "Kapota",
+   "aliases": [
+    "Kapota",
+    "cornice"
+   ],
+   "category": "term",
+   "summary": "A rounded eave moulding in Dravida buildings, echoing the edge of a roof.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.15"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.18"
+    }
+   ],
+   "attested": {
+    "by": 730,
+    "evidence": "Bhutanatha temple, Badami, c. 730"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "gavaksha",
+   "name": "Gavaksha",
+   "aliases": [
+    "Gavākṣa",
+    "nasi",
+    "horseshoe arch"
+   ],
+   "category": "term",
+   "summary": "The 'cow eye': a horseshoe-arch motif used on temple superstructures and cornices. Nagara and Dravida temples developed it in different ways.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.160"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.157"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.112"
+    }
+   ],
+   "attested": {
+    "by": 500,
+    "evidence": "Gupta-period temple at Deogarh, c. 500"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "adhishthana",
+   "name": "Adhishthana",
+   "aliases": [
+    "Adhiṣṭhāna",
+    "adhisthana",
+    "plinth"
+   ],
+   "category": "term",
+   "summary": "The moulded base on which a Dravida shrine, or a miniature shrine unit, stands.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.144"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.15"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.18"
+    }
+   ],
+   "attested": {
+    "by": 730,
+    "evidence": "Bhutanatha temple, Badami, c. 730"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "vedibandha",
+   "name": "Vedibandha",
+   "aliases": [
+    "Vedibandha"
+   ],
+   "category": "term",
+   "summary": "The sequence of mouldings that forms the base of a Nagara temple, including the kumbha and the kalasha.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.148"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.157"
+    }
+   ],
+   "attested": {
+    "by": 500,
+    "evidence": "Gupta-period temple at Deogarh, c. 500, with a vedibandha base"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "pitha",
+   "name": "Pitha",
+   "aliases": [
+    "Pīṭha",
+    "upapitha",
+    "pedestal"
+   ],
+   "category": "term",
+   "summary": "A raised pedestal beneath a Nagara temple, also called an upapitha.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.206"
+    }
+   ],
+   "attested": {
+    "by": 1250,
+    "evidence": "Konarak, platform (pitha) of c. mid-13th century"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
+   ]
+  },
+  {
+   "id": "stambha",
+   "name": "Stambha",
+   "aliases": [
+    "Stambha",
+    "pillar",
+    "pillars"
+   ],
+   "category": "term",
+   "summary": "A pillar. Pillar types in temples include the ghata-pallava ('sprouting vase') form.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.157"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.112"
+    }
+   ],
+   "attested": {
+    "by": 500,
+    "evidence": "Gupta-period temple at Deogarh, c. 500"
+   },
+   "status": "reviewed",
+   "texts": [
+    "temple"
    ]
   }
  ],
@@ -6795,6 +8397,857 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Ramopakhyana Parva, Canto 289 (pdf p.1944)"
+    }
+   ]
+  },
+  {
+   "from": "latina",
+   "type": "type_of",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "shekhari",
+   "type": "type_of",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "bhumija",
+   "type": "type_of",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "phamsana",
+   "type": "type_of",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "valabhi",
+   "type": "type_of",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "shikhara",
+   "type": "used_in",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "amalaka",
+   "type": "used_in",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "kalasha",
+   "type": "used_in",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "lata",
+   "type": "used_in",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "bhumi",
+   "type": "used_in",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "urah-shringa",
+   "type": "used_in",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "venukosha",
+   "type": "used_in",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "kuta-stambha",
+   "type": "used_in",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "vedibandha",
+   "type": "used_in",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "pitha",
+   "type": "used_in",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "mula-prasada",
+   "type": "used_in",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "prasada",
+   "type": "used_in",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "vimana",
+   "type": "used_in",
+   "to": "dravida",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "alpa-vimana",
+   "type": "used_in",
+   "to": "dravida",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "tala",
+   "type": "used_in",
+   "to": "dravida",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "hara",
+   "type": "used_in",
+   "to": "dravida",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "harantara",
+   "type": "used_in",
+   "to": "dravida",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "kuta",
+   "type": "used_in",
+   "to": "dravida",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "shala",
+   "type": "used_in",
+   "to": "dravida",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "panjara",
+   "type": "used_in",
+   "to": "dravida",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "kapota",
+   "type": "used_in",
+   "to": "dravida",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "adhishthana",
+   "type": "used_in",
+   "to": "dravida",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "gopura",
+   "type": "used_in",
+   "to": "dravida",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "urah-shringa",
+   "type": "used_in",
+   "to": "shekhari",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "lata",
+   "type": "used_in",
+   "to": "latina",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "amalaka",
+   "type": "part_of",
+   "to": "shikhara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.112"
+    }
+   ]
+  },
+  {
+   "from": "lata",
+   "type": "part_of",
+   "to": "shikhara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "bhumi",
+   "type": "part_of",
+   "to": "shikhara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.118"
+    }
+   ]
+  },
+  {
+   "from": "urah-shringa",
+   "type": "part_of",
+   "to": "shikhara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "venukosha",
+   "type": "part_of",
+   "to": "shikhara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "tala",
+   "type": "part_of",
+   "to": "vimana",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "hara",
+   "type": "part_of",
+   "to": "vimana",
+   "source": "hardy",
+   "location": "pdf p.20",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.20"
+    }
+   ]
+  },
+  {
+   "from": "harantara",
+   "type": "part_of",
+   "to": "hara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "kuta",
+   "type": "part_of",
+   "to": "hara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.20"
+    }
+   ]
+  },
+  {
+   "from": "shala",
+   "type": "part_of",
+   "to": "hara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.20"
+    }
+   ]
+  },
+  {
+   "from": "panjara",
+   "type": "part_of",
+   "to": "hara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.20"
+    }
+   ]
+  },
+  {
+   "from": "panjara",
+   "type": "type_of",
+   "to": "shala",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "note": "The panjara is the end of a shala",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "mukhamandapa",
+   "type": "type_of",
+   "to": "mandapa",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "mahamandapa",
+   "type": "type_of",
+   "to": "mandapa",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "ardhamandapa",
+   "type": "type_of",
+   "to": "mandapa",
+   "source": "eita-south",
+   "location": "pdf p.26",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    }
+   ]
+  },
+  {
+   "from": "gudhamandapa",
+   "type": "type_of",
+   "to": "mandapa",
+   "source": "eita-south",
+   "location": "pdf p.26",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    }
+   ]
+  },
+  {
+   "from": "antarala",
+   "type": "in_front_of",
+   "to": "garbhagriha",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "mandapa",
+   "type": "in_front_of",
+   "to": "garbhagriha",
+   "source": "hardy",
+   "location": "pdf p.20",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.20"
+    }
+   ]
+  },
+  {
+   "from": "antarala",
+   "type": "in_front_of",
+   "to": "mandapa",
+   "source": "hardy",
+   "location": "pdf p.95",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.95"
+    }
+   ]
+  },
+  {
+   "from": "sandhara",
+   "type": "equivalent_to",
+   "to": "nirandhara",
+   "source": "hardy",
+   "location": "pdf p.101",
+   "confidence": "high",
+   "note": "Opposites: a sandhara plan has an internal ambulatory, a nirandhara one has none",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.101"
+    }
+   ]
+  },
+  {
+   "from": "gopura",
+   "type": "equivalent_to",
+   "to": "pratoli",
+   "source": "hardy",
+   "location": "pdf p.107",
+   "confidence": "high",
+   "note": "Hardy treats the northern pratoli and the southern gopura as counterparts",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.107"
+    }
+   ]
+  },
+  {
+   "from": "shuka-nasa",
+   "type": "used_in",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.136",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.136"
+    }
+   ]
+  },
+  {
+   "from": "shuka-nasa",
+   "type": "used_in",
+   "to": "dravida",
+   "source": "hardy",
+   "location": "pdf p.136",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.136"
+    }
+   ]
+  },
+  {
+   "from": "mula-prasada",
+   "type": "equivalent_to",
+   "to": "vimana",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "note": "The core shrine building: mula-prasada in Nagara, vimana in Dravida",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "pradakshina-patha",
+   "type": "part_of",
+   "to": "sandhara",
+   "source": "hardy",
+   "location": "pdf p.101",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.101"
+    }
+   ]
+  },
+  {
+   "from": "jagati",
+   "type": "used_in",
+   "to": "dravida",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "note": "Also the lowest moulding of a Dravida adhishthana",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "kuta-stambha",
+   "type": "used_in",
+   "to": "bhumija",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "gavaksha",
+   "type": "part_of",
+   "to": "panjara",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "kuta-stambha",
+   "type": "type_of",
+   "to": "stambha",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
     }
    ]
   }

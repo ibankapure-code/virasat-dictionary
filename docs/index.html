@@ -64,7 +64,7 @@
 <body>
 <header>
   <h1>Virasat Dictionary</h1>
-  <p>A source-cited dictionary of early Indian heritage, up to the 13th century CE. Pilot: characters of the Ramayan and Mahabharat.</p>
+  <p>A source-cited dictionary of early Indian heritage, up to the 13th century CE. Pilot: epic characters and temple-architecture terms.</p>
 </header>
 <div class="layout">
   <aside>
@@ -130,7 +130,7 @@
       '<h2>Welcome</h2><p>Choose a character on the left, or search by any of their names. ' +
       'Each page shows who they are, how they connect to others, the stories they appear in, and where the information comes from.</p>' +
       '<div class="warn">This is a pilot. Badges show how far each entry has been checked: <b>reviewed</b> (checked in a book), <b>partly reviewed</b>, or <b>draft</b>. A ✓ beside a link means that relationship was confirmed in a book.</div>' +
-      '<p class="note">' + D.entities.length + ' characters · ' + D.relations.length + ' relationships · ' + D.stories.length + ' stories</p>';
+      '<p class="note">' + D.entities.length + ' entries · ' + D.relations.length + ' relationships · ' + D.stories.length + ' stories</p>';
   }
 
   function renderEntity(id) {
@@ -167,6 +167,7 @@
     document.getElementById("main").innerHTML =
       '<h2>' + esc(e.name) + '</h2>' +
       '<div><span class="badge cat">' + esc(e.category) + '</span><span class="badge ' + e.status + '">' + esc(e.status) + '</span></div>' +
+      (e.attested ? '<div class="note">Earliest dated evidence: by ' + (e.attested.by < 0 ? (-e.attested.by) + ' BCE' : e.attested.by + ' CE') + ' — ' + esc(e.attested.evidence) + '</div>' : '') +
       (e.aliases && e.aliases.length ? '<div class="aliases">Also known as: ' + esc(e.aliases.join(", ")) + '</div>' : '') +
       '<p>' + esc(e.summary) + '</p>' +
       (e.status === "draft" || e.status === "stub" ? '<div class="warn">Draft entry: not yet checked against a book.</div>' : '') +
@@ -179,7 +180,7 @@
     drawGraph(id);
   }
 
-  var FAMILY = { parent_of: 1, spouse_of: 1, sibling_of: 1, avatar_of: 1 };
+  var FAMILY = { parent_of: 1, spouse_of: 1, sibling_of: 1, avatar_of: 1, part_of: 1, type_of: 1 };
   function drawGraph(id) {
     if (typeof cytoscape === "undefined") { document.getElementById("graph").innerHTML = '<p class="note" style="padding:12px">The graph needs an internet connection to load its drawing library.</p>'; return; }
     var nodes = {}, edges = [];

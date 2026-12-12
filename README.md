@@ -4,7 +4,7 @@
 
 **Timeline:** nothing dated after the 13th century CE (the year 1300) is included. See `SCOPE.md`.
 
-**Pilot:** the Ramayan (66 entries) and a first Mahabharat core (48 more: the Kuru line, Pandavas, Kauravas and Krishna's family), 114 characters, 230 relationships and 27 stories in all. Temple architecture terms, historical people, and the Puranas, Upanishads, Darshanas, Sutras and Agamas follow in later phases (see `SCOPE.md`).
+**Pilot:** the Ramayan (66 entries), a first Mahabharat core (48 more: the Kuru line, Pandavas, Kauravas and Krishna's family), and the first 49 temple-architecture terms: 163 entries, 289 relationships and 27 stories in all. More temple-architecture terms (Orissan, Karnata and Chalukyan forms, mouldings, plans, regional names), historical people, and the Puranas, Upanishads, Darshanas, Sutras and Agamas follow in later phases (see `SCOPE.md`).
 
 > **Status.** Every entry has been checked against a text. For the Ramayan these are the Valmiki Ramayan (Dutt's public-domain prose translation), the Mahabharata's retelling (Menon's translation), and Rao's *Elements of Hindu Iconography*. "Reviewed" means checked in a translation, not against the Sanskrit original. The Mahabharat set is checked in Menon's translation, and the core family and war facts are double-checked in Ganguli's. Each relationship shows whether it was confirmed, and two Ramayan ones are still unchecked. See `VERIFICATION_LOG.md`.
 
