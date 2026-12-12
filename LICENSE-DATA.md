@@ -1,6 +1,6 @@
 # Data licence
 
-The data in this project (the files in `data/`, the generated files in `build/`, and the text shown on the website) is released under the
+The data in the Virasat Dictionary (the files in `data/`, the generated files in `build/`, and the text shown on the website) is released under the
 **Creative Commons Attribution-ShareAlike 4.0 International** licence (CC BY-SA 4.0).
 
 Full legal text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
@@ -9,13 +9,17 @@ Full legal text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
 
 You may copy, share and adapt the data, including commercially, as long as you:
 
-1. **Credit** this project (name, and a link to the repository).
-2. **Share alike**: if you adapt the data, publish your version under the same licence.
+1. **Credit the project.** Write "Virasat Dictionary" and link to this repository. No individual needs to be named.
+2. **Share alike.** If you adapt the data, publish your version under the same licence.
 
 ## Why this licence
 
-- It matches Wikipedia and many Wikidata-derived sources, so material from them can be reused here lawfully.
-- Share-alike keeps improvements flowing back to the public.
+- It needs no registration, fees or paperwork. Applying it only takes the notice in this file.
+- Credit goes to the project, so no person has to be named.
+- Share-alike keeps improvements flowing back into the open.
+- It matches Wikipedia's licence, so material from Wikipedia and Wikidata can be reused here lawfully.
+
+The code (`scripts/`, `docs/` and the batch files) is under the MIT licence in the `LICENSE` file.
 
 ## What is *not* covered
 

@@ -23,8 +23,8 @@ Double-click **`check_data.bat`**. It lists any typo, missing source or broken l
 1. Open one of the files in `data/entities/` in Notepad (or VS Code).
 2. Copy an existing block and change it:
    ```yaml
-   - id: sugriva            # short lowercase name, no spaces. Never change it later.
-     name: Sugriva
+   - id: sugriv            # short lowercase name, no spaces. Never change it later.
+     name: Sugriv
      aliases: [Sugreeva]    # other spellings and names
      category: vanara       # pick from data/vocab.yaml
      summary: One or two sentences, in your own words.
@@ -36,7 +36,7 @@ Double-click **`check_data.bat`**. It lists any typo, missing source or broken l
 ### Add a relationship
 Open `data/relations/ramayan.yaml` and add one line:
 ```yaml
-- {from: rama, type: ally_of, to: sugriva, source: valmiki, location: "Kishkindha", confidence: high}
+- {from: ram, type: ally_of, to: sugriv, source: valmiki, location: "Kishkindha", confidence: high}
 ```
 Direction matters for `parent_of` (parent first), `killed` (killer first), `teacher_of`, `serves`, `avatar_of`.
 Spouse, sibling, ally and enemy only need writing once.
@@ -80,6 +80,6 @@ Before step 3, ask me to do a final pre-publish check. I'll confirm that nothing
 ## When something goes wrong
 
 - **"ERROR: ... unknown character"** means a name in a relationship doesn't match any `id`. Check the spelling.
-- **A line with a colon in the text breaks things.** Put the text in quotes: `note: "Rama: the hero"`.
+- **A line with a colon in the text breaks things.** Put the text in quotes: `note: "Ram: the hero"`.
 - **Indentation matters** in these files. Keep the spaces exactly as in the examples.
 - Anything else: copy the error message and ask.

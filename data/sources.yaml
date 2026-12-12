@@ -21,7 +21,7 @@
   title: The Complete Mahabharata, translated by Ramesh Menon
   kind: book
   note: >
-    The Ramopakhyana Parva (Vana Parva, Cantos 271-290 in this edition's numbering; pdf pages 1892-1949) retells the Ramayan to Yudhishthira.
+    The Ramopakhyana Parva (Vana Parva, Cantos 271-290 in this edition's numbering; pdf pages 1892-1949) retells the Ramayan to Yudhishthir.
     The Hanuman-Bhim meeting is in Cantos 145-149 (pdf pages 1513-1523). Locations give the canto and the page number of the copy used.
     Its version differs from Valmiki in places, and those differences are recorded as variants.
 
@@ -29,7 +29,7 @@
   local: true
   title: Elements of Hindu Iconography, T. A. Gopinatha Rao, Vol 1 Part 1
   kind: book
-  note: Standard reference on temple images. The Dasavatara chapter (PDF pages 371-373) summarises Rama and Parashurama as avatars of Vishnu.
+  note: Standard reference on temple images. The Dasavatara chapter (PDF pages 371-373) summarises Ram and Parshuram as avatars of Vishnu.
 
 - id: temple-rituals-murty
   local: true
@@ -44,3 +44,11 @@
   note: >
     Public-domain prose translation (Project Gutenberg eBooks 57265, 57826, 60188 and 62496). Locations give the kanda and section number
     as printed in that translation. Dutt follows one recension of the Valmiki text, so numbering and some details differ in other editions.
+
+- id: mahabharata-ganguli
+  local: true
+  title: The Mahabharata of Krishna-Dwaipayana Vyasa, translated into English prose by Kisari Mohan Ganguli (1883-1896)
+  kind: book
+  note: >
+    Public-domain translation (Project Gutenberg eBooks 15474-15477). Locations give the book (parva) and section number as printed there.
+    It follows the same text as Menon's translation but is worded independently, so it is used as a second check.

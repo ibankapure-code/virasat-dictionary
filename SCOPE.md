@@ -29,5 +29,5 @@ The checker (`scripts/validate.py`) enforces this limit: a historical person wit
 
 ## Notes
 
-- "13th century" is read as inclusive: the cut-off is 31 December 1300 CE. If the intended boundary is 1200, change `latest_year_ce` in `data/vocab.yaml`.
+- "13th century" is inclusive: the cut-off is the end of 1300 CE (confirmed by the project owner, 2026-12-12). It is set as `latest_year_ce` in `data/vocab.yaml`.
 - Every entry needs a source and a location. See `CONTRIBUTING.md`.

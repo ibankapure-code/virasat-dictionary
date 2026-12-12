@@ -4,268 +4,278 @@
 - id: shantanu
   name: Shantanu
   category: human
-  summary: "King of the Kurus, son of Prateepa. He marries Ganga, who bears Devavrata (Bhishma), and later marries Satyavati."
-  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.391-392)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 101 (pdf p.418)"}]
+  summary: "King of the Kurus, son of Prateepa. He marries Ganga, who bears Devavrata (Bhishm), and later marries Satyavati."
+  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.391-392)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 101 (pdf p.418)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 95"}]
   status: reviewed
 
 - id: ganga
   name: Ganga
   category: deity
-  summary: "River goddess, wife of Shantanu and mother of Bhishma. She leaves Shantanu after his son is born."
-  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.391-392)"}]
+  summary: "River goddess, wife of Shantanu and mother of Bhishm. She leaves Shantanu after his son is born."
+  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.391-392)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 95"}]
   status: reviewed
 
-- id: bhishma
-  name: Bhishma
-  aliases: [Devavrata, Gangaputra]
+- id: bhishm
+  name: Bhishm
+  aliases: [Devavrata, Gangaputra, Bhishma]
   category: human
-  summary: "Son of Shantanu and Ganga, a partial incarnation of the Vasus, known for his solemn vow. He helps his father marry Satyavati and later leads the Kuru army. Arjun brings him down with arrows, with Shikhandin placed before him, and from that bed he teaches the dharma of kings."
-  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.391-392)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.255)"}, {source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.33)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.55)"}]
+  summary: "Son of Shantanu and Ganga, a partial incarnation of the Vasus, known for his solemn vow. He helps his father marry Satyavati and later leads the Kuru army. Arjun brings him down with arrows, with Shikhandi placed before him, and from that bed he teaches the dharma of kings."
+  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.391-392)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.255)"}, {source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.33)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.55)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 95"}]
   status: reviewed
 
 - id: satyavati
   name: Satyavati
   aliases: [Gandhakali, Yojanagandha, Matsyagandhi]
   category: human
-  summary: "Fisher-born woman who bears the sage Vyasa to Parashara, then marries Shantanu and bears Chitrangada and Vichitravirya. She asks Vyasa to father heirs for her widowed daughters-in-law."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.255)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.391-392)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 101 (pdf p.418)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 106 (pdf p.437-438)"}]
+  summary: "Fisher-born woman who bears the sage Vyas to Parashar, then marries Shantanu and bears Chitrangad and Vichitravirya. She asks Vyas to father heirs for her widowed daughters-in-law."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.255)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.391-392)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 101 (pdf p.418)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 106 (pdf p.437-438)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 95"}]
   status: reviewed
 
-- id: parashara
-  name: Parashara
+- id: parashar
+  name: Parashar
+  aliases: [Parashara]
   category: sage
-  summary: "Sage who fathers Vyasa on Satyavati on a river island."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.255)"}]
+  summary: "Sage who fathers Vyas on Satyavati on a river island."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.255)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 95"}]
   status: reviewed
 
-- id: vyasa
-  name: Vyasa
-  aliases: [Dwaipayana, "Krishna Dwaipayana", "Veda Vyasa"]
+- id: vyas
+  name: Vyas
+  aliases: [Dwaipayana, Krishna Dwaipayana, Veda Vyasa, Vyasa]
   category: sage
-  summary: "Island-born son of Satyavati and Parashara. He divides the Veda into four, composes the Mahabharat, and fathers Dhritarashtra and Pandu on Vichitravirya's widows and Vidura on a Shudra woman."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.255)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 106 (pdf p.437-438)"}]
+  summary: "Island-born son of Satyavati and Parashar. He divides the Veda into four, composes the Mahabharat, and fathers Dhritarashtr and Pandu on Vichitravirya's widows and Vidur on a Shudra woman."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.255)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 106 (pdf p.437-438)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 95"}]
   status: reviewed
 
-- id: chitrangada
-  name: Chitrangada
+- id: chitrangad
+  name: Chitrangad
+  aliases: [Chitrangada]
   category: human
   summary: "Son of Shantanu and Satyavati."
-  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 101 (pdf p.418)"}]
+  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 101 (pdf p.418)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 95"}]
   status: reviewed
 
 - id: vichitravirya
   name: Vichitravirya
   category: human
-  summary: "Younger son of Shantanu and Satyavati. His two widows, Ambika and Ambalika, bear sons by Vyasa."
-  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 101 (pdf p.418)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 106 (pdf p.437-438)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}]
+  summary: "Younger son of Shantanu and Satyavati. His two widows, Ambika and Ambalika, bear sons by Vyas."
+  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 101 (pdf p.418)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 106 (pdf p.437-438)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 95"}]
   status: reviewed
 
 - id: ambika
   name: Ambika
   category: human
-  summary: "Widow of Vichitravirya, who bears the blind Dhritarashtra by Vyasa."
+  summary: "Widow of Vichitravirya, who bears the blind Dhritarashtr by Vyas."
   attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 106 (pdf p.437-438)"}]
   status: reviewed
 
 - id: ambalika
   name: Ambalika
   category: human
-  summary: "Widow of Vichitravirya, who turns pale at the sight of Vyasa and bears Pandu, the pale one."
-  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 106 (pdf p.437-438)"}]
+  summary: "Widow of Vichitravirya, who turns pale at the sight of Vyas and bears Pandu, the pale one."
+  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 106 (pdf p.437-438)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 106"}]
   status: reviewed
 
-- id: dhritarashtra
-  name: Dhritarashtra
+- id: dhritarashtr
+  name: Dhritarashtr
+  aliases: [Dhritarashtra]
   category: human
-  summary: "Blind king of the Kurus, son of Vyasa and Ambika. He has a hundred sons by Gandhari, led by Duryodhana, and Yuyutsu by a Vaishya woman. After the war he mourns his sons."
-  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 106 (pdf p.437-438)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.55)"}]
+  summary: "Blind king of the Kurus, son of Vyas and Ambika. He has a hundred sons by Gandhari, led by Duryodhan, and Yuyutsu by a Vaishya woman. After the war he mourns his sons."
+  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 106 (pdf p.437-438)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.55)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}]
   status: reviewed
 
 - id: pandu
   name: Pandu
   category: human
-  summary: "Pale son of Vyasa and Ambalika, king of the Kurus. He has five sons through his wives Kunti and Madri, and dies after embracing Madri, under a curse."
-  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 106 (pdf p.437-438)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.391-392)"}]
+  summary: "Pale son of Vyas and Ambalika, king of the Kurus. He has five sons through his wives Kunti and Madri, and dies after embracing Madri, under a curse."
+  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 106 (pdf p.437-438)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.391-392)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 106"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}]
   status: reviewed
 
-- id: vidura
-  name: Vidura
+- id: vidur
+  name: Vidur
+  aliases: [Vidura]
   category: human
-  summary: "Wise counsellor, son of Vyasa by a Shudra woman. He is Dharma reborn through the curse of the sage Animandavya, and later consoles Dhritarashtra after the war."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.55)"}]
+  summary: "Wise counsellor, son of Vyas by a Shudra woman. He is Dharma reborn through the curse of the sage Animandavya, and later consoles Dhritarashtr after the war."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.55)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}]
   status: reviewed
 
 - id: dharma
   name: Dharma
   aliases: [Yama]
   category: deity
-  summary: "God of justice and father of Yudhishthira. Born on earth as Vidura through Animandavya's curse."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}]
+  summary: "God of justice and father of Yudhishthir. Born on earth as Vidur through Animandavya's curse."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 95"}]
   status: reviewed
 
 - id: gandhari
   name: Gandhari
   category: human
-  summary: "Daughter of Subala, wife of Dhritarashtra and mother of the Kaurava brothers led by Duryodhana. After the war she grieves for her sons and grandsons."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.35)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.55)"}]
+  summary: "Daughter of Subal, wife of Dhritarashtr and mother of the Kaurava brothers led by Duryodhan. After the war she grieves for her sons and grandsons."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.35)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.55)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}]
   status: reviewed
 
 - id: kunti
   name: Kunti
   aliases: [Pritha]
   category: human
-  summary: "Wife of Pandu. By gods she bears Yudhishthira, Bhim and Arjun, and as a maiden she bears Karna to Surya. She reveals Karna's birth only after the war."
-  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.391-392)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.55)"}]
+  summary: "Wife of Pandu. By gods she bears Yudhishthir, Bhim and Arjun, and as a maiden she bears Karn to Surya. She reveals Karn's birth only after the war."
+  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.391-392)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.55)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 95"}]
   status: reviewed
 
 - id: madri
   name: Madri
   category: human
-  summary: "Second wife of Pandu and mother of twin sons, Nakula and Sahadeva, born by the Ashwins through Kunti's mantra. She burns herself on Pandu's pyre."
-  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.391-392)"}]
+  summary: "Second wife of Pandu and mother of twin sons, Nakul and Sahdev, born by the Ashwins through Kunti's mantra. She burns herself on Pandu's pyre."
+  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.391-392)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 95"}]
   status: reviewed
 
-- id: yudhishthira
-  name: Yudhishthira
-  aliases: [Dharmaraja, Dharmaputra, Yudhishthir]
+- id: yudhishthir
+  name: Yudhishthir
+  aliases: [Dharmaraja, Dharmaputra, Yudhishthira]
   category: human
-  summary: "Eldest Pandava, son of Kunti and Dharma. In the war he kills Shalya. Afterwards he grieves for the kin he has killed and hears Bhishma's teaching."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.55)"}]
+  summary: "Eldest Pandava, son of Kunti and Dharma. In the war he kills Shalya. Afterwards he grieves for the kin he has killed and hears Bhishm's teaching."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.55)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 2"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 95"}]
   status: reviewed
 
 - id: arjun
   name: Arjun
   aliases: [Arjuna, Partha, Dhananjaya]
   category: human
-  summary: "Third Pandava, son of Kunti and Indra, and the greatest archer. Krishna is his charioteer and counsellor. In the war he fells Bhishma, kills Jayadratha as he had vowed, and kills Karna."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.33)"}, {source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.34)"}, {source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.35)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}]
+  summary: "Third Pandava, son of Kunti and Indra, and the greatest archer. Krishna is his charioteer and counsellor. In the war he fells Bhishm, kills Jayadrath as he had vowed, and kills Karn."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.33)"}, {source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.34)"}, {source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.35)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 2"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 95"}, {source: mahabharata-ganguli, location: "Karna Parva, Section 5"}]
   status: reviewed
 
-- id: nakula
-  name: Nakula
-  aliases: [Nakul]
+- id: nakul
+  name: Nakul
+  aliases: [Nakula]
   category: human
   summary: "Twin son of Madri and the Ashwins. In the war he fights Ashwatthama in single combat."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.34)"}]
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.34)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 2"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 95"}]
   status: reviewed
 
-- id: sahadeva
-  name: Sahadeva
-  aliases: [Sahadev]
+- id: sahdev
+  name: Sahdev
+  aliases: [Sahadev, Sahadeva]
   category: human
   summary: "Twin son of Madri and the Ashwins. In the war he kills Shakuni."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}]
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 2"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 95"}]
   status: reviewed
 
 - id: ashwins
-  name: "The Ashwins"
+  name: The Ashwins
   aliases: [Ashvins, Aswins]
   category: deity
-  summary: "Twin gods, fathers of Nakula and Sahadeva."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.391-392)"}]
+  summary: "Twin gods, fathers of Nakul and Sahdev."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.391-392)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 95"}]
   status: reviewed
 
-- id: duryodhana
-  name: Duryodhana
+- id: duryodhan
+  name: Duryodhan
+  aliases: [Duryodhana]
   category: human
-  summary: "Eldest of Dhritarashtra's hundred sons and the leader of the Kauravas. At the end of the war he hides in a lake, is challenged by the Pandavas, and has his thighs broken by Bhim in a mace duel."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.35)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}]
+  summary: "Eldest of Dhritarashtr's hundred sons and the leader of the Kauravas. At the end of the war he hides in a lake, is challenged by the Pandavas, and has his thighs broken by Bhim in a mace duel."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.35)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}]
   status: reviewed
 
-- id: dushasana
-  name: Dushasana
-  aliases: [Duhshasana]
+- id: dushasan
+  name: Dushasan
+  aliases: [Duhshasana, Dushasana]
   category: human
-  summary: "Brother of Duryodhana. Bhim tears open his chest and drinks his blood, keeping a vow."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.35)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}]
+  summary: "Brother of Duryodhan. Bhim tears open his chest and drinks his blood, keeping a vow."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.35)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}]
   status: reviewed
 
 - id: yuyutsu
   name: Yuyutsu
   category: human
-  summary: "Son of Dhritarashtra by a Vaishya woman, counted outside the hundred sons of Gandhari."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}]
+  summary: "Son of Dhritarashtr by a Vaishya woman, counted outside the hundred sons of Gandhari."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}]
   status: reviewed
 
-- id: karna
-  name: Karna
-  aliases: [Radheya, Karn]
+- id: karn
+  name: Karn
+  aliases: [Radheya, Karna]
   category: human
-  summary: "Son of Kunti and the sun-god Surya, born with natural armour and earrings and raised as a charioteer's son. He stands with Duryodhana and is killed by Arjun in the war."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 138 (pdf p.553)"}, {source: mahabharata-menon, location: "Kundala Harana Parva, Canto 300 (pdf p.1979)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.55)"}]
+  summary: "Son of Kunti and the sun-god Surya, born with natural armour and earrings and raised as a charioteer's son. He stands with Duryodhan and is killed by Arjun in the war."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 138 (pdf p.553)"}, {source: mahabharata-menon, location: "Kundala Harana Parva, Canto 300 (pdf p.1979)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.55)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}, {source: mahabharata-ganguli, location: "Karna Parva, Section 5"}, {source: mahabharata-ganguli, location: "Udyoga Parva, Section 18"}]
   status: reviewed
 
 - id: shakuni
   name: Shakuni
   aliases: [Sakuni]
   category: human
-  summary: "Son of Subala and brother of Gandhari, called the root of the dice game and of the feud. Killed by Sahadeva."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.35)"}]
+  summary: "Son of Subal and brother of Gandhari, called the root of the dice game and of the feud. Killed by Sahdev."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.35)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}]
   status: reviewed
 
-- id: subala
-  name: Subala
+- id: subal
+  name: Subal
+  aliases: [Subala, Suvala]
   category: human
   summary: "Father of Shakuni and Gandhari."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}]
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}]
   status: reviewed
 
 - id: draupadi
   name: Draupadi
   aliases: [Krishnaa, Panchali]
   category: human
-  summary: "Born from a sacrificial fire as a daughter of Drupada, and wife of all five Pandavas. Her humiliation helps bring on the war. Each Pandava has a son by her, and these sons are killed in their sleep by Ashwatthama."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.46-47)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.54)"}]
+  summary: "Born from a sacrificial fire as a daughter of Drupad, and wife of all five Pandavas. Her humiliation helps bring on the war. Each Pandava has a son by her, and these sons are killed in their sleep by Ashwatthama."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.46-47)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.54)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 2"}]
   status: reviewed
 
-- id: drupada
-  name: Drupada
+- id: drupad
+  name: Drupad
+  aliases: [Drupada]
   category: human
-  summary: "King of Panchala and father of Draupadi, Dhrishtadyumna and Shikhandin. He is killed in the war."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}]
+  summary: "King of Panchala and father of Draupadi, Dhrishtadyumn and Shikhandi. He is killed in the war."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}]
   status: reviewed
 
-- id: dhrishtadyumna
-  name: Dhrishtadyumna
+- id: dhrishtadyumn
+  name: Dhrishtadyumn
+  aliases: [Dhrishtadyumna]
   category: human
-  summary: "Born from a sacrificial fire to be the death of Drona, and brother of Draupadi. He kills Drona in the war and is himself killed in his sleep by Ashwatthama."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.34)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.54)"}]
+  summary: "Born from a sacrificial fire to be the death of Dron, and brother of Draupadi. He kills Dron in the war and is himself killed in his sleep by Ashwatthama."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.34)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.54)"}]
   status: reviewed
 
-- id: shikhandin
-  name: Shikhandin
-  aliases: [Shikhandi]
+- id: shikhandi
+  name: Shikhandi
+  aliases: [Shikhandin, Sikhandin]
   category: human
-  summary: "Child of Drupada born a girl and changed into a boy with help from the Yaksha Sthuna. Arjun shoots Bhishma with Shikhandin placed in front of him."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.33)"}]
+  summary: "Child of Drupad born a girl and changed into a boy with help from the Yaksha Sthuna. Arjun shoots Bhishm with Shikhandi placed in front of him."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.33)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}]
   status: reviewed
 
 - id: krishna
   name: Krishna
   aliases: [Vasudeva, Narayana]
   category: avatar
-  summary: "Vishnu born to Devaki and Vasudeva in the Vrishni line. Arjun's charioteer and counsellor; he tries to prevent the war, shows his universal form, and reveals the whole universe in his body to Arjun."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.33)"}, {source: mahabharata-menon, location: "Senodyoga Parva, Canto 8 (pdf p.2227)"}]
+  summary: "Vishnu born to Devaki and Vasudev in the Vrishni line. Arjun's charioteer and counsellor; he tries to prevent the war, shows his universal form, and reveals the whole universe in his body to Arjun."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.33)"}, {source: mahabharata-menon, location: "Senodyoga Parva, Canto 8 (pdf p.2227)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}]
   status: reviewed
 
-- id: vasudeva
-  name: Vasudeva
+- id: vasudev
+  name: Vasudev
+  aliases: [Vasudeva]
   category: human
   summary: "Father of Krishna."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}]
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}]
   status: reviewed
 
 - id: devaki
   name: Devaki
   category: human
   summary: "Mother of Krishna."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}]
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}]
   status: reviewed
 
-- id: balarama
-  name: Balarama
+- id: balram
+  name: Balram
+  aliases: [Balarama]
   category: deity
-  summary: "Krishna's elder brother. He arrives at the mace duel between Duryodhana and Bhim."
+  summary: "Krishna's elder brother. He arrives at the mace duel between Duryodhan and Bhim."
   attestations: [{source: mahabharata-menon, location: "Senodyoga Parva, Canto 1 (pdf p.2211)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}]
   status: reviewed
 
@@ -273,14 +283,14 @@
   name: Subhadra
   category: human
   summary: "Krishna's sister and mother of Abhimanyu by Arjun."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}]
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}]
   status: reviewed
 
 - id: abhimanyu
   name: Abhimanyu
   category: human
   summary: "Son of Arjun and Subhadra. He breaks alone into the Kaurava chakravyuha and is surrounded and killed by the Kaurava maharathas."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.34)"}, {source: mahabharata-menon, location: "Abhimanyu-Vadha Parva, Canto 32 (pdf p.3385)"}]
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.34)"}, {source: mahabharata-menon, location: "Abhimanyu-Vadha Parva, Canto 32 (pdf p.3385)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 95"}]
   status: reviewed
 
 - id: uttara
@@ -288,72 +298,76 @@
   aliases: [Uttaraa]
   category: human
   summary: "Virata's daughter, offered by him to Arjun and married to Abhimanyu. After the war Ashwatthama strikes the child in her womb with a weapon."
-  attestations: [{source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.35)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.51)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.393)"}]
+  attestations: [{source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.35)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.51)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.393)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 95"}]
   status: reviewed
 
-- id: drona
-  name: Drona
-  aliases: [Dronacharya]
+- id: dron
+  name: Dron
+  aliases: [Dronacharya, Drona]
   category: human
-  summary: "Born from Bharadwaja's seed in a pot, teacher of the Kuru princes and husband of Kripi. He commands the Kauravas and is killed by Dhrishtadyumna."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.34)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.54)"}]
+  summary: "Born from Bharadwaja's seed in a pot, teacher of the Kuru princes and husband of Kripi. He commands the Kauravas and is killed by Dhrishtadyumn."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.34)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.54)"}]
   status: reviewed
 
-- id: kripa
-  name: Kripa
+- id: krip
+  name: Krip
+  aliases: [Kripa]
   category: human
-  summary: "Twin brother of Kripi, born from the seed of the sage Gautama. He survives the war with Ashwatthama and Kritavarma."
+  summary: "Twin brother of Kripi, born from the seed of the sage Gautam. He survives the war with Ashwatthama and Kritavarma."
   attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.54)"}]
   status: reviewed
 
 - id: kripi
   name: Kripi
   category: human
-  summary: "Twin sister of Kripa, wife of Drona and mother of Ashwatthama."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}]
+  summary: "Twin sister of Krip, wife of Dron and mother of Ashwatthama."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}]
   status: reviewed
 
 - id: ashwatthama
   name: Ashwatthama
   aliases: [Aswatthama]
   category: human
-  summary: "Son of Drona and Kripi. After his father's death he looses the Narayanastra, and in revenge he kills the Panchalas and Draupadi's sons while they sleep. Vyasa and Krishna curse him."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.35)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.54)"}]
+  summary: "Son of Dron and Kripi. After his father's death he looses the Narayanastra, and in revenge he kills the Panchalas and Draupadi's sons while they sleep. Vyas and Krishna curse him."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.35)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.54)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}]
   status: reviewed
 
 - id: hidimbi
   name: Hidimbi
+  aliases: [Hidimva]
   category: rakshasa
-  summary: "Rakshasi of the forest who bears Ghatotkacha to Bhim. Bhim kills her brother Hidimba."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.46-47)"}]
+  summary: "Rakshasi of the forest who bears Ghatotkach to Bhim. Bhim kills her brother Hidimba."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.46-47)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 61"}]
   status: reviewed
 
-- id: ghatotkacha
-  name: Ghatotkacha
+- id: ghatotkach
+  name: Ghatotkach
+  aliases: [Ghatotkacha]
   category: rakshasa
-  summary: "Rakshasa prince, son of Bhim and Hidimbi. Karna is made to use on him the divine Sakti that was meant for Arjun."
-  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.34)"}]
+  summary: "Rakshasa prince, son of Bhim and Hidimbi. Karn is made to use on him the divine Sakti that was meant for Arjun."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.34)"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 61"}, {source: mahabharata-ganguli, location: "Adi Parva, Section 63"}]
   status: reviewed
 
-- id: jayadratha
-  name: Jayadratha
-  aliases: [Saindhava]
+- id: jayadrath
+  name: Jayadrath
+  aliases: [Saindhava, Jayadratha]
   category: human
   summary: "King of Sindhu who abducts Draupadi from the Pandavas' hermitage. After Abhimanyu's death Arjun vows to kill him and does."
-  attestations: [{source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.50)"}, {source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.34)"}]
+  attestations: [{source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.50)"}, {source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.34)"}]
   status: reviewed
 
-- id: sanjaya
-  name: Sanjaya
+- id: sanjay
+  name: Sanjay
+  aliases: [Sanjaya]
   category: human
-  summary: "The bard who tells Dhritarashtra of the war as it happens."
-  attestations: [{source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.33)"}]
+  summary: "The bard who tells Dhritarashtr of the war as it happens."
+  attestations: [{source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.33)"}]
   status: reviewed
 
 - id: shalya
   name: Shalya
   aliases: [Salya]
   category: human
-  summary: "King of Madra who becomes Karna's charioteer and later commander of the Kauravas. Yudhishthira kills him."
-  attestations: [{source: mahabharata-menon, location: "Senodyoga Parva, Canto 8 (pdf p.2227)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}]
+  summary: "King of Madra who becomes Karn's charioteer and later commander of the Kauravas. Yudhishthir kills him."
+  attestations: [{source: mahabharata-menon, location: "Senodyoga Parva, Canto 8 (pdf p.2227)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}, {source: mahabharata-ganguli, location: "Udyoga Parva, Section 18"}]
   status: reviewed

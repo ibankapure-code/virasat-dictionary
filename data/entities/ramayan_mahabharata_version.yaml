@@ -4,7 +4,7 @@
 - id: pushpotkata
   name: Pushpotkata
   category: rakshasa
-  summary: "Rakshasi sent by Kubera to wait on the sage Visrava. In the Mahabharata version she is the mother of Ravana and Kumbhakarna."
+  summary: "Rakshasi sent by Kuber to wait on the sage Visrava. In the Mahabharata version she is the mother of Ravan and Kumbhkaran."
   attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1896)"}]
   variants: [{source: mahabharata-menon, note: "In Valmiki Kaikasi is the mother, and Raka and Pushpotkata are named as her sisters, children of Sumali (Uttara V)."}]
   status: reviewed
@@ -12,41 +12,43 @@
 - id: malini
   name: Malini
   category: rakshasa
-  summary: "Rakshasi sent by Kubera to wait on the sage Visrava. In the Mahabharata version she is the mother of Vibhishana."
+  summary: "Rakshasi sent by Kuber to wait on the sage Visrava. In the Mahabharata version she is the mother of Vibhishan."
   attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1896)"}]
   status: reviewed
 
 - id: raka
   name: Raka
   category: rakshasa
-  summary: "Rakshasi sent by Kubera to wait on the sage Visrava. In the Mahabharata version she is the mother of the twins Khara and Shurpanakha."
+  summary: "Rakshasi sent by Kuber to wait on the sage Visrava. In the Mahabharata version she is the mother of the twins Khar and Shurpanakha."
   attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1896)"}]
   status: reviewed
 
-- id: khara
-  name: Khara
+- id: khar
+  name: Khar
+  aliases: [Khara]
   category: rakshasa
-  summary: "Rakshasa archer, twin of Shurpanakha, who hates Brahmanas and lives at Janasthana. Rama kills him and his brother Dushana with their army of fourteen thousand rakshasas."
+  summary: "Rakshasa archer, twin of Shurpanakha, who hates Brahmanas and lives at Janasthana. Ram kills him and his brother Dushana with their army of fourteen thousand rakshasas."
   attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1896)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1903)"}]
   status: reviewed
 
 - id: trijata
   name: Trijata
   category: rakshasa
-  summary: "Kind-hearted rakshasi among Sita's guards. She consoles Sita by telling a dream that foretells Ravana's fall and Vibhishana's rise."
+  summary: "Kind-hearted rakshasi among Sita's guards. She consoles Sita by telling a dream that foretells Ravan's fall and Vibhishan's rise."
   attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1915-1916)"}]
   status: reviewed
 
 - id: avindhya
   name: Avindhya
   category: rakshasa
-  summary: "Old, wise rakshasa minister of Ravana who wishes Rama well. He sends Sita word of hope, stops Ravana from killing her after Indrajit's death, and brings her out of Lanka after the war."
+  summary: "Old, wise rakshasa minister of Ravan who wishes Ram well. He sends Sita word of hope, stops Ravan from killing her after Indrajit's death, and brings her out of Lanka after the war."
   attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1915)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 287 (pdf p.1939-1940)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1943)"}]
   status: reviewed
 
-- id: nalakubara
-  name: Nalakubara
+- id: nalkuber
+  name: Nalkuber
+  aliases: [Nalakubara]
   category: deity
-  summary: "Son of Kubera. His curse protects Sita: if Ravana forces an unwilling woman, his heads will shatter. Ravana had earlier ravished Rambha, whom Brahma calls his daughter-in-law."
+  summary: "Son of Kuber. His curse protects Sita: if Ravan forces an unwilling woman, his heads will shatter. Ravan had earlier ravished Rambha, whom Brahma calls his daughter-in-law."
   attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1895)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1915)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1945)"}]
   status: reviewed

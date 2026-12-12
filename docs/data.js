@@ -9,11 +9,11 @@ window.DATA = {
   },
   "categories": {
    "deity": "A god or goddess",
-   "avatar": "A deity in an earthly form (for example Rama as Vishnu's avatar)",
+   "avatar": "A deity in an earthly form (for example Ram as Vishnu's avatar)",
    "sage": "A rishi or muni",
    "human": "A human king, queen, prince or ordinary person",
    "vanara": "A monkey/forest-dweller of Kishkindha",
-   "rakshasa": "A rakshasa (including those friendly to Rama)",
+   "rakshasa": "A rakshasa (including those friendly to Ram)",
    "bird": "A divine or speaking bird",
    "tribal": "A forest-dweller or tribal king",
    "place": "A place that matters to the stories",
@@ -122,14 +122,14 @@ window.DATA = {
    "local": true,
    "title": "The Complete Mahabharata, translated by Ramesh Menon",
    "kind": "book",
-   "note": "The Ramopakhyana Parva (Vana Parva, Cantos 271-290 in this edition's numbering; pdf pages 1892-1949) retells the Ramayan to Yudhishthira. The Hanuman-Bhim meeting is in Cantos 145-149 (pdf pages 1513-1523). Locations give the canto and the page number of the copy used. Its version differs from Valmiki in places, and those differences are recorded as variants.\n"
+   "note": "The Ramopakhyana Parva (Vana Parva, Cantos 271-290 in this edition's numbering; pdf pages 1892-1949) retells the Ramayan to Yudhishthir. The Hanuman-Bhim meeting is in Cantos 145-149 (pdf pages 1513-1523). Locations give the canto and the page number of the copy used. Its version differs from Valmiki in places, and those differences are recorded as variants.\n"
   },
   "rao-iconography": {
    "id": "rao-iconography",
    "local": true,
    "title": "Elements of Hindu Iconography, T. A. Gopinatha Rao, Vol 1 Part 1",
    "kind": "book",
-   "note": "Standard reference on temple images. The Dasavatara chapter (PDF pages 371-373) summarises Rama and Parashurama as avatars of Vishnu."
+   "note": "Standard reference on temple images. The Dasavatara chapter (PDF pages 371-373) summarises Ram and Parshuram as avatars of Vishnu."
   },
   "temple-rituals-murty": {
    "id": "temple-rituals-murty",
@@ -144,6 +144,13 @@ window.DATA = {
    "title": "The Ramayana of Valmiki, translated into English prose by Manmatha Nath Dutt (1891-1894), Vols 1-4",
    "kind": "book",
    "note": "Public-domain prose translation (Project Gutenberg eBooks 57265, 57826, 60188 and 62496). Locations give the kanda and section number as printed in that translation. Dutt follows one recension of the Valmiki text, so numbering and some details differ in other editions.\n"
+  },
+  "mahabharata-ganguli": {
+   "id": "mahabharata-ganguli",
+   "local": true,
+   "title": "The Mahabharata of Krishna-Dwaipayana Vyasa, translated into English prose by Kisari Mohan Ganguli (1883-1896)",
+   "kind": "book",
+   "note": "Public-domain translation (Project Gutenberg eBooks 15474-15477). Locations give the book (parva) and section number as printed there. It follows the same text as Menon's translation but is worded independently, so it is used as a second check.\n"
   }
  },
  "entities": [
@@ -151,7 +158,7 @@ window.DATA = {
    "id": "shantanu",
    "name": "Shantanu",
    "category": "human",
-   "summary": "King of the Kurus, son of Prateepa. He marries Ganga, who bears Devavrata (Bhishma), and later marries Satyavati.",
+   "summary": "King of the Kurus, son of Prateepa. He marries Ganga, who bears Devavrata (Bhishm), and later marries Satyavati.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -160,6 +167,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 101 (pdf p.418)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "status": "reviewed",
@@ -171,11 +182,15 @@ window.DATA = {
    "id": "ganga",
    "name": "Ganga",
    "category": "deity",
-   "summary": "River goddess, wife of Shantanu and mother of Bhishma. She leaves Shantanu after his son is born.",
+   "summary": "River goddess, wife of Shantanu and mother of Bhishm. She leaves Shantanu after his son is born.",
    "attestations": [
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 95 (pdf p.391-392)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "status": "reviewed",
@@ -184,14 +199,15 @@ window.DATA = {
    ]
   },
   {
-   "id": "bhishma",
-   "name": "Bhishma",
+   "id": "bhishm",
+   "name": "Bhishm",
    "aliases": [
     "Devavrata",
-    "Gangaputra"
+    "Gangaputra",
+    "Bhishma"
    ],
    "category": "human",
-   "summary": "Son of Shantanu and Ganga, a partial incarnation of the Vasus, known for his solemn vow. He helps his father marry Satyavati and later leads the Kuru army. Arjun brings him down with arrows, with Shikhandin placed before him, and from that bed he teaches the dharma of kings.",
+   "summary": "Son of Shantanu and Ganga, a partial incarnation of the Vasus, known for his solemn vow. He helps his father marry Satyavati and later leads the Kuru army. Arjun brings him down with arrows, with Shikhandi placed before him, and from that bed he teaches the dharma of kings.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -203,11 +219,15 @@ window.DATA = {
     },
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.33)"
+     "location": "Introduction, Sanjay's lament (pdf p.33)"
     },
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.55)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "status": "reviewed",
@@ -224,7 +244,7 @@ window.DATA = {
     "Matsyagandhi"
    ],
    "category": "human",
-   "summary": "Fisher-born woman who bears the sage Vyasa to Parashara, then marries Shantanu and bears Chitrangada and Vichitravirya. She asks Vyasa to father heirs for her widowed daughters-in-law.",
+   "summary": "Fisher-born woman who bears the sage Vyas to Parashar, then marries Shantanu and bears Chitrangad and Vichitravirya. She asks Vyas to father heirs for her widowed daughters-in-law.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -241,6 +261,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 106 (pdf p.437-438)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "status": "reviewed",
@@ -249,14 +273,21 @@ window.DATA = {
    ]
   },
   {
-   "id": "parashara",
-   "name": "Parashara",
+   "id": "parashar",
+   "name": "Parashar",
+   "aliases": [
+    "Parashara"
+   ],
    "category": "sage",
-   "summary": "Sage who fathers Vyasa on Satyavati on a river island.",
+   "summary": "Sage who fathers Vyas on Satyavati on a river island.",
    "attestations": [
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.255)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "status": "reviewed",
@@ -265,15 +296,16 @@ window.DATA = {
    ]
   },
   {
-   "id": "vyasa",
-   "name": "Vyasa",
+   "id": "vyas",
+   "name": "Vyas",
    "aliases": [
     "Dwaipayana",
     "Krishna Dwaipayana",
-    "Veda Vyasa"
+    "Veda Vyasa",
+    "Vyasa"
    ],
    "category": "sage",
-   "summary": "Island-born son of Satyavati and Parashara. He divides the Veda into four, composes the Mahabharat, and fathers Dhritarashtra and Pandu on Vichitravirya's widows and Vidura on a Shudra woman.",
+   "summary": "Island-born son of Satyavati and Parashar. He divides the Veda into four, composes the Mahabharat, and fathers Dhritarashtr and Pandu on Vichitravirya's widows and Vidur on a Shudra woman.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -286,6 +318,14 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 106 (pdf p.437-438)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "status": "reviewed",
@@ -294,14 +334,21 @@ window.DATA = {
    ]
   },
   {
-   "id": "chitrangada",
-   "name": "Chitrangada",
+   "id": "chitrangad",
+   "name": "Chitrangad",
+   "aliases": [
+    "Chitrangada"
+   ],
    "category": "human",
    "summary": "Son of Shantanu and Satyavati.",
    "attestations": [
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 101 (pdf p.418)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "status": "reviewed",
@@ -313,7 +360,7 @@ window.DATA = {
    "id": "vichitravirya",
    "name": "Vichitravirya",
    "category": "human",
-   "summary": "Younger son of Shantanu and Satyavati. His two widows, Ambika and Ambalika, bear sons by Vyasa.",
+   "summary": "Younger son of Shantanu and Satyavati. His two widows, Ambika and Ambalika, bear sons by Vyas.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -326,6 +373,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "status": "reviewed",
@@ -337,7 +388,7 @@ window.DATA = {
    "id": "ambika",
    "name": "Ambika",
    "category": "human",
-   "summary": "Widow of Vichitravirya, who bears the blind Dhritarashtra by Vyasa.",
+   "summary": "Widow of Vichitravirya, who bears the blind Dhritarashtr by Vyas.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -353,11 +404,15 @@ window.DATA = {
    "id": "ambalika",
    "name": "Ambalika",
    "category": "human",
-   "summary": "Widow of Vichitravirya, who turns pale at the sight of Vyasa and bears Pandu, the pale one.",
+   "summary": "Widow of Vichitravirya, who turns pale at the sight of Vyas and bears Pandu, the pale one.",
    "attestations": [
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 106 (pdf p.437-438)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 106"
     }
    ],
    "status": "reviewed",
@@ -366,10 +421,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "dhritarashtra",
-   "name": "Dhritarashtra",
+   "id": "dhritarashtr",
+   "name": "Dhritarashtr",
+   "aliases": [
+    "Dhritarashtra"
+   ],
    "category": "human",
-   "summary": "Blind king of the Kurus, son of Vyasa and Ambika. He has a hundred sons by Gandhari, led by Duryodhana, and Yuyutsu by a Vaishya woman. After the war he mourns his sons.",
+   "summary": "Blind king of the Kurus, son of Vyas and Ambika. He has a hundred sons by Gandhari, led by Duryodhan, and Yuyutsu by a Vaishya woman. After the war he mourns his sons.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -382,6 +440,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.55)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ],
    "status": "reviewed",
@@ -393,7 +455,7 @@ window.DATA = {
    "id": "pandu",
    "name": "Pandu",
    "category": "human",
-   "summary": "Pale son of Vyasa and Ambalika, king of the Kurus. He has five sons through his wives Kunti and Madri, and dies after embracing Madri, under a curse.",
+   "summary": "Pale son of Vyas and Ambalika, king of the Kurus. He has five sons through his wives Kunti and Madri, and dies after embracing Madri, under a curse.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -406,6 +468,14 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 95 (pdf p.391-392)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 106"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ],
    "status": "reviewed",
@@ -414,10 +484,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "vidura",
-   "name": "Vidura",
+   "id": "vidur",
+   "name": "Vidur",
+   "aliases": [
+    "Vidura"
+   ],
    "category": "human",
-   "summary": "Wise counsellor, son of Vyasa by a Shudra woman. He is Dharma reborn through the curse of the sage Animandavya, and later consoles Dhritarashtra after the war.",
+   "summary": "Wise counsellor, son of Vyas by a Shudra woman. He is Dharma reborn through the curse of the sage Animandavya, and later consoles Dhritarashtr after the war.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -430,6 +503,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.55)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ],
    "status": "reviewed",
@@ -444,7 +521,7 @@ window.DATA = {
     "Yama"
    ],
    "category": "deity",
-   "summary": "God of justice and father of Yudhishthira. Born on earth as Vidura through Animandavya's curse.",
+   "summary": "God of justice and father of Yudhishthir. Born on earth as Vidur through Animandavya's curse.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -453,6 +530,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "status": "reviewed",
@@ -464,7 +545,7 @@ window.DATA = {
    "id": "gandhari",
    "name": "Gandhari",
    "category": "human",
-   "summary": "Daughter of Subala, wife of Dhritarashtra and mother of the Kaurava brothers led by Duryodhana. After the war she grieves for her sons and grandsons.",
+   "summary": "Daughter of Subal, wife of Dhritarashtr and mother of the Kaurava brothers led by Duryodhan. After the war she grieves for her sons and grandsons.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -472,11 +553,15 @@ window.DATA = {
     },
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.35)"
+     "location": "Introduction, Sanjay's lament (pdf p.35)"
     },
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.55)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ],
    "status": "reviewed",
@@ -491,7 +576,7 @@ window.DATA = {
     "Pritha"
    ],
    "category": "human",
-   "summary": "Wife of Pandu. By gods she bears Yudhishthira, Bhim and Arjun, and as a maiden she bears Karna to Surya. She reveals Karna's birth only after the war.",
+   "summary": "Wife of Pandu. By gods she bears Yudhishthir, Bhim and Arjun, and as a maiden she bears Karn to Surya. She reveals Karn's birth only after the war.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -504,6 +589,14 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.55)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "status": "reviewed",
@@ -515,11 +608,15 @@ window.DATA = {
    "id": "madri",
    "name": "Madri",
    "category": "human",
-   "summary": "Second wife of Pandu and mother of twin sons, Nakula and Sahadeva, born by the Ashwins through Kunti's mantra. She burns herself on Pandu's pyre.",
+   "summary": "Second wife of Pandu and mother of twin sons, Nakul and Sahdev, born by the Ashwins through Kunti's mantra. She burns herself on Pandu's pyre.",
    "attestations": [
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 95 (pdf p.391-392)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "status": "reviewed",
@@ -528,15 +625,15 @@ window.DATA = {
    ]
   },
   {
-   "id": "yudhishthira",
-   "name": "Yudhishthira",
+   "id": "yudhishthir",
+   "name": "Yudhishthir",
    "aliases": [
     "Dharmaraja",
     "Dharmaputra",
-    "Yudhishthir"
+    "Yudhishthira"
    ],
    "category": "human",
-   "summary": "Eldest Pandava, son of Kunti and Dharma. In the war he kills Shalya. Afterwards he grieves for the kin he has killed and hears Bhishma's teaching.",
+   "summary": "Eldest Pandava, son of Kunti and Dharma. In the war he kills Shalya. Afterwards he grieves for the kin he has killed and hears Bhishm's teaching.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -549,6 +646,18 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.55)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 2"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "status": "reviewed",
@@ -565,7 +674,7 @@ window.DATA = {
     "Dhananjaya"
    ],
    "category": "human",
-   "summary": "Third Pandava, son of Kunti and Indra, and the greatest archer. Krishna is his charioteer and counsellor. In the war he fells Bhishma, kills Jayadratha as he had vowed, and kills Karna.",
+   "summary": "Third Pandava, son of Kunti and Indra, and the greatest archer. Krishna is his charioteer and counsellor. In the war he fells Bhishm, kills Jayadrath as he had vowed, and kills Karn.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -573,19 +682,35 @@ window.DATA = {
     },
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.33)"
+     "location": "Introduction, Sanjay's lament (pdf p.33)"
     },
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.34)"
+     "location": "Introduction, Sanjay's lament (pdf p.34)"
     },
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.35)"
+     "location": "Introduction, Sanjay's lament (pdf p.35)"
     },
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.53)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 2"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Karna Parva, Section 5"
     }
    ],
    "status": "reviewed",
@@ -594,10 +719,10 @@ window.DATA = {
    ]
   },
   {
-   "id": "nakula",
-   "name": "Nakula",
+   "id": "nakul",
+   "name": "Nakul",
    "aliases": [
-    "Nakul"
+    "Nakula"
    ],
    "category": "human",
    "summary": "Twin son of Madri and the Ashwins. In the war he fights Ashwatthama in single combat.",
@@ -608,7 +733,19 @@ window.DATA = {
     },
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.34)"
+     "location": "Introduction, Sanjay's lament (pdf p.34)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 2"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "status": "reviewed",
@@ -617,10 +754,11 @@ window.DATA = {
    ]
   },
   {
-   "id": "sahadeva",
-   "name": "Sahadeva",
+   "id": "sahdev",
+   "name": "Sahdev",
    "aliases": [
-    "Sahadev"
+    "Sahadev",
+    "Sahadeva"
    ],
    "category": "human",
    "summary": "Twin son of Madri and the Ashwins. In the war he kills Shakuni.",
@@ -632,6 +770,18 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.53)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 2"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "status": "reviewed",
@@ -647,7 +797,7 @@ window.DATA = {
     "Aswins"
    ],
    "category": "deity",
-   "summary": "Twin gods, fathers of Nakula and Sahadeva.",
+   "summary": "Twin gods, fathers of Nakul and Sahdev.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -656,6 +806,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 95 (pdf p.391-392)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "status": "reviewed",
@@ -664,10 +818,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "duryodhana",
-   "name": "Duryodhana",
+   "id": "duryodhan",
+   "name": "Duryodhan",
+   "aliases": [
+    "Duryodhana"
+   ],
    "category": "human",
-   "summary": "Eldest of Dhritarashtra's hundred sons and the leader of the Kauravas. At the end of the war he hides in a lake, is challenged by the Pandavas, and has his thighs broken by Bhim in a mace duel.",
+   "summary": "Eldest of Dhritarashtr's hundred sons and the leader of the Kauravas. At the end of the war he hides in a lake, is challenged by the Pandavas, and has his thighs broken by Bhim in a mace duel.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -675,7 +832,7 @@ window.DATA = {
     },
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.35)"
+     "location": "Introduction, Sanjay's lament (pdf p.35)"
     },
     {
      "source": "mahabharata-menon",
@@ -688,13 +845,14 @@ window.DATA = {
    ]
   },
   {
-   "id": "dushasana",
-   "name": "Dushasana",
+   "id": "dushasan",
+   "name": "Dushasan",
    "aliases": [
-    "Duhshasana"
+    "Duhshasana",
+    "Dushasana"
    ],
    "category": "human",
-   "summary": "Brother of Duryodhana. Bhim tears open his chest and drinks his blood, keeping a vow.",
+   "summary": "Brother of Duryodhan. Bhim tears open his chest and drinks his blood, keeping a vow.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -702,7 +860,7 @@ window.DATA = {
     },
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.35)"
+     "location": "Introduction, Sanjay's lament (pdf p.35)"
     },
     {
      "source": "mahabharata-menon",
@@ -718,11 +876,15 @@ window.DATA = {
    "id": "yuyutsu",
    "name": "Yuyutsu",
    "category": "human",
-   "summary": "Son of Dhritarashtra by a Vaishya woman, counted outside the hundred sons of Gandhari.",
+   "summary": "Son of Dhritarashtr by a Vaishya woman, counted outside the hundred sons of Gandhari.",
    "attestations": [
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ],
    "status": "reviewed",
@@ -731,14 +893,14 @@ window.DATA = {
    ]
   },
   {
-   "id": "karna",
-   "name": "Karna",
+   "id": "karn",
+   "name": "Karn",
    "aliases": [
     "Radheya",
-    "Karn"
+    "Karna"
    ],
    "category": "human",
-   "summary": "Son of Kunti and the sun-god Surya, born with natural armour and earrings and raised as a charioteer's son. He stands with Duryodhana and is killed by Arjun in the war.",
+   "summary": "Son of Kunti and the sun-god Surya, born with natural armour and earrings and raised as a charioteer's son. He stands with Duryodhan and is killed by Arjun in the war.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -759,6 +921,18 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.55)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Karna Parva, Section 5"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Udyoga Parva, Section 18"
     }
    ],
    "status": "reviewed",
@@ -773,7 +947,7 @@ window.DATA = {
     "Sakuni"
    ],
    "category": "human",
-   "summary": "Son of Subala and brother of Gandhari, called the root of the dice game and of the feud. Killed by Sahadeva.",
+   "summary": "Son of Subal and brother of Gandhari, called the root of the dice game and of the feud. Killed by Sahdev.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -781,7 +955,11 @@ window.DATA = {
     },
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.35)"
+     "location": "Introduction, Sanjay's lament (pdf p.35)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ],
    "status": "reviewed",
@@ -790,14 +968,22 @@ window.DATA = {
    ]
   },
   {
-   "id": "subala",
-   "name": "Subala",
+   "id": "subal",
+   "name": "Subal",
+   "aliases": [
+    "Subala",
+    "Suvala"
+   ],
    "category": "human",
    "summary": "Father of Shakuni and Gandhari.",
    "attestations": [
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ],
    "status": "reviewed",
@@ -813,7 +999,7 @@ window.DATA = {
     "Panchali"
    ],
    "category": "human",
-   "summary": "Born from a sacrificial fire as a daughter of Drupada, and wife of all five Pandavas. Her humiliation helps bring on the war. Each Pandava has a son by her, and these sons are killed in their sleep by Ashwatthama.",
+   "summary": "Born from a sacrificial fire as a daughter of Drupad, and wife of all five Pandavas. Her humiliation helps bring on the war. Each Pandava has a son by her, and these sons are killed in their sleep by Ashwatthama.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -830,6 +1016,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.54)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 2"
     }
    ],
    "status": "reviewed",
@@ -838,10 +1028,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "drupada",
-   "name": "Drupada",
+   "id": "drupad",
+   "name": "Drupad",
+   "aliases": [
+    "Drupada"
+   ],
    "category": "human",
-   "summary": "King of Panchala and father of Draupadi, Dhrishtadyumna and Shikhandin. He is killed in the war.",
+   "summary": "King of Panchala and father of Draupadi, Dhrishtadyumn and Shikhandi. He is killed in the war.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -854,6 +1047,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.53)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ],
    "status": "reviewed",
@@ -862,10 +1059,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "dhrishtadyumna",
-   "name": "Dhrishtadyumna",
+   "id": "dhrishtadyumn",
+   "name": "Dhrishtadyumn",
+   "aliases": [
+    "Dhrishtadyumna"
+   ],
    "category": "human",
-   "summary": "Born from a sacrificial fire to be the death of Drona, and brother of Draupadi. He kills Drona in the war and is himself killed in his sleep by Ashwatthama.",
+   "summary": "Born from a sacrificial fire to be the death of Dron, and brother of Draupadi. He kills Dron in the war and is himself killed in his sleep by Ashwatthama.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -873,7 +1073,7 @@ window.DATA = {
     },
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.34)"
+     "location": "Introduction, Sanjay's lament (pdf p.34)"
     },
     {
      "source": "mahabharata-menon",
@@ -886,13 +1086,14 @@ window.DATA = {
    ]
   },
   {
-   "id": "shikhandin",
-   "name": "Shikhandin",
+   "id": "shikhandi",
+   "name": "Shikhandi",
    "aliases": [
-    "Shikhandi"
+    "Shikhandin",
+    "Sikhandin"
    ],
    "category": "human",
-   "summary": "Child of Drupada born a girl and changed into a boy with help from the Yaksha Sthuna. Arjun shoots Bhishma with Shikhandin placed in front of him.",
+   "summary": "Child of Drupad born a girl and changed into a boy with help from the Yaksha Sthuna. Arjun shoots Bhishm with Shikhandi placed in front of him.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -900,7 +1101,11 @@ window.DATA = {
     },
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.33)"
+     "location": "Introduction, Sanjay's lament (pdf p.33)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ],
    "status": "reviewed",
@@ -916,7 +1121,7 @@ window.DATA = {
     "Narayana"
    ],
    "category": "avatar",
-   "summary": "Vishnu born to Devaki and Vasudeva in the Vrishni line. Arjun's charioteer and counsellor; he tries to prevent the war, shows his universal form, and reveals the whole universe in his body to Arjun.",
+   "summary": "Vishnu born to Devaki and Vasudev in the Vrishni line. Arjun's charioteer and counsellor; he tries to prevent the war, shows his universal form, and reveals the whole universe in his body to Arjun.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -924,11 +1129,15 @@ window.DATA = {
     },
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.33)"
+     "location": "Introduction, Sanjay's lament (pdf p.33)"
     },
     {
      "source": "mahabharata-menon",
      "location": "Senodyoga Parva, Canto 8 (pdf p.2227)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ],
    "status": "reviewed",
@@ -937,14 +1146,21 @@ window.DATA = {
    ]
   },
   {
-   "id": "vasudeva",
-   "name": "Vasudeva",
+   "id": "vasudev",
+   "name": "Vasudev",
+   "aliases": [
+    "Vasudeva"
+   ],
    "category": "human",
    "summary": "Father of Krishna.",
    "attestations": [
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.256)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ],
    "status": "reviewed",
@@ -961,6 +1177,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.256)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ],
    "status": "reviewed",
@@ -969,10 +1189,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "balarama",
-   "name": "Balarama",
+   "id": "balram",
+   "name": "Balram",
+   "aliases": [
+    "Balarama"
+   ],
    "category": "deity",
-   "summary": "Krishna's elder brother. He arrives at the mace duel between Duryodhana and Bhim.",
+   "summary": "Krishna's elder brother. He arrives at the mace duel between Duryodhan and Bhim.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -997,6 +1220,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ],
    "status": "reviewed",
@@ -1016,11 +1243,19 @@ window.DATA = {
     },
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.34)"
+     "location": "Introduction, Sanjay's lament (pdf p.34)"
     },
     {
      "source": "mahabharata-menon",
      "location": "Abhimanyu-Vadha Parva, Canto 32 (pdf p.3385)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "status": "reviewed",
@@ -1039,7 +1274,7 @@ window.DATA = {
    "attestations": [
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.35)"
+     "location": "Introduction, Sanjay's lament (pdf p.35)"
     },
     {
      "source": "mahabharata-menon",
@@ -1048,6 +1283,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 95 (pdf p.393)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "status": "reviewed",
@@ -1056,13 +1295,14 @@ window.DATA = {
    ]
   },
   {
-   "id": "drona",
-   "name": "Drona",
+   "id": "dron",
+   "name": "Dron",
    "aliases": [
-    "Dronacharya"
+    "Dronacharya",
+    "Drona"
    ],
    "category": "human",
-   "summary": "Born from Bharadwaja's seed in a pot, teacher of the Kuru princes and husband of Kripi. He commands the Kauravas and is killed by Dhrishtadyumna.",
+   "summary": "Born from Bharadwaja's seed in a pot, teacher of the Kuru princes and husband of Kripi. He commands the Kauravas and is killed by Dhrishtadyumn.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1070,7 +1310,7 @@ window.DATA = {
     },
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.34)"
+     "location": "Introduction, Sanjay's lament (pdf p.34)"
     },
     {
      "source": "mahabharata-menon",
@@ -1083,10 +1323,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "kripa",
-   "name": "Kripa",
+   "id": "krip",
+   "name": "Krip",
+   "aliases": [
+    "Kripa"
+   ],
    "category": "human",
-   "summary": "Twin brother of Kripi, born from the seed of the sage Gautama. He survives the war with Ashwatthama and Kritavarma.",
+   "summary": "Twin brother of Kripi, born from the seed of the sage Gautam. He survives the war with Ashwatthama and Kritavarma.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1106,11 +1349,15 @@ window.DATA = {
    "id": "kripi",
    "name": "Kripi",
    "category": "human",
-   "summary": "Twin sister of Kripa, wife of Drona and mother of Ashwatthama.",
+   "summary": "Twin sister of Krip, wife of Dron and mother of Ashwatthama.",
    "attestations": [
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.256)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ],
    "status": "reviewed",
@@ -1125,7 +1372,7 @@ window.DATA = {
     "Aswatthama"
    ],
    "category": "human",
-   "summary": "Son of Drona and Kripi. After his father's death he looses the Narayanastra, and in revenge he kills the Panchalas and Draupadi's sons while they sleep. Vyasa and Krishna curse him.",
+   "summary": "Son of Dron and Kripi. After his father's death he looses the Narayanastra, and in revenge he kills the Panchalas and Draupadi's sons while they sleep. Vyas and Krishna curse him.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1133,11 +1380,15 @@ window.DATA = {
     },
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.35)"
+     "location": "Introduction, Sanjay's lament (pdf p.35)"
     },
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.54)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ],
    "status": "reviewed",
@@ -1148,8 +1399,11 @@ window.DATA = {
   {
    "id": "hidimbi",
    "name": "Hidimbi",
+   "aliases": [
+    "Hidimva"
+   ],
    "category": "rakshasa",
-   "summary": "Rakshasi of the forest who bears Ghatotkacha to Bhim. Bhim kills her brother Hidimba.",
+   "summary": "Rakshasi of the forest who bears Ghatotkach to Bhim. Bhim kills her brother Hidimba.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1158,6 +1412,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.46-47)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 61"
     }
    ],
    "status": "reviewed",
@@ -1166,10 +1424,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "ghatotkacha",
-   "name": "Ghatotkacha",
+   "id": "ghatotkach",
+   "name": "Ghatotkach",
+   "aliases": [
+    "Ghatotkacha"
+   ],
    "category": "rakshasa",
-   "summary": "Rakshasa prince, son of Bhim and Hidimbi. Karna is made to use on him the divine Sakti that was meant for Arjun.",
+   "summary": "Rakshasa prince, son of Bhim and Hidimbi. Karn is made to use on him the divine Sakti that was meant for Arjun.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1177,7 +1438,15 @@ window.DATA = {
     },
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.34)"
+     "location": "Introduction, Sanjay's lament (pdf p.34)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 61"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ],
    "status": "reviewed",
@@ -1186,10 +1455,11 @@ window.DATA = {
    ]
   },
   {
-   "id": "jayadratha",
-   "name": "Jayadratha",
+   "id": "jayadrath",
+   "name": "Jayadrath",
    "aliases": [
-    "Saindhava"
+    "Saindhava",
+    "Jayadratha"
    ],
    "category": "human",
    "summary": "King of Sindhu who abducts Draupadi from the Pandavas' hermitage. After Abhimanyu's death Arjun vows to kill him and does.",
@@ -1200,7 +1470,7 @@ window.DATA = {
     },
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.34)"
+     "location": "Introduction, Sanjay's lament (pdf p.34)"
     }
    ],
    "status": "reviewed",
@@ -1209,14 +1479,17 @@ window.DATA = {
    ]
   },
   {
-   "id": "sanjaya",
-   "name": "Sanjaya",
+   "id": "sanjay",
+   "name": "Sanjay",
+   "aliases": [
+    "Sanjaya"
+   ],
    "category": "human",
-   "summary": "The bard who tells Dhritarashtra of the war as it happens.",
+   "summary": "The bard who tells Dhritarashtr of the war as it happens.",
    "attestations": [
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.33)"
+     "location": "Introduction, Sanjay's lament (pdf p.33)"
     }
    ],
    "status": "reviewed",
@@ -1231,7 +1504,7 @@ window.DATA = {
     "Salya"
    ],
    "category": "human",
-   "summary": "King of Madra who becomes Karna's charioteer and later commander of the Kauravas. Yudhishthira kills him.",
+   "summary": "King of Madra who becomes Karn's charioteer and later commander of the Kauravas. Yudhishthir kills him.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1240,6 +1513,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.53)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Udyoga Parva, Section 18"
     }
    ],
    "status": "reviewed",
@@ -1248,13 +1525,14 @@ window.DATA = {
    ]
   },
   {
-   "id": "dasharatha",
-   "name": "Dasharatha",
+   "id": "dashrath",
+   "name": "Dashrath",
    "aliases": [
-    "Dasaratha"
+    "Dasaratha",
+    "Dasharatha"
    ],
    "category": "human",
-   "summary": "King of Ayodhya in the Ikshvaku line, son of Aja, and father of Rama, Lakshmana, Bharata and Shatrughna. Held to an old promise to Kaikeyi, he lets Rama be exiled and dies after Rama leaves.",
+   "summary": "King of Ayodhya in the Ikshvaku line, son of Aja, and father of Ram, Lakshman, Bharat and Shatrughn. Held to an old promise to Kaikeyi, he lets Ram be exiled and dies after Ram leaves.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1275,10 +1553,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "kausalya",
-   "name": "Kausalya",
+   "id": "kaushalya",
+   "name": "Kaushalya",
+   "aliases": [
+    "Kausalya"
+   ],
    "category": "human",
-   "summary": "Queen of Dasharatha and mother of Rama.",
+   "summary": "Queen of Dashrath and mother of Ram.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1294,7 +1575,7 @@ window.DATA = {
    "id": "kaikeyi",
    "name": "Kaikeyi",
    "category": "human",
-   "summary": "Queen of Dasharatha and mother of Bharata. Prompted by her maid Manthara, she holds Dasharatha to an old promise and demands Bharata's coronation and Rama's fourteen-year exile.",
+   "summary": "Queen of Dashrath and mother of Bharat. Prompted by her maid Manthara, she holds Dashrath to an old promise and demands Bharat's coronation and Ram's fourteen-year exile.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1308,7 +1589,7 @@ window.DATA = {
    "variants": [
     {
      "source": "mahabharata-menon",
-     "note": "Told here as one old promise with two demands. Valmiki tells of two boons that Dasharatha granted her long before (Ayodhya IX)."
+     "note": "Told here as one old promise with two demands. Valmiki tells of two boons that Dashrath granted her long before (Ayodhya IX)."
     }
    ],
    "status": "reviewed",
@@ -1320,7 +1601,7 @@ window.DATA = {
    "id": "sumitra",
    "name": "Sumitra",
    "category": "human",
-   "summary": "Queen of Dasharatha and mother of the twins Lakshmana and Shatrughna.",
+   "summary": "Queen of Dashrath and mother of the twins Lakshman and Shatrughn.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1336,7 +1617,7 @@ window.DATA = {
    "id": "manthara",
    "name": "Manthara",
    "category": "human",
-   "summary": "Kaikeyi's hunchbacked maid, who turns the queen against Rama's coronation.",
+   "summary": "Kaikeyi's hunchbacked maid, who turns the queen against Ram's coronation.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1350,7 +1631,7 @@ window.DATA = {
    "variants": [
     {
      "source": "mahabharata-menon",
-     "note": "Brahma sends the Gandharvi Dundubhi to earth, where she is born as the hunchbacked Manthara to stir up the quarrel that brings about Ravana's fall."
+     "note": "Brahma sends the Gandharvi Dundubhi to earth, where she is born as the hunchbacked Manthara to stir up the quarrel that brings about Ravan's fall."
     }
    ],
    "status": "reviewed",
@@ -1359,17 +1640,18 @@ window.DATA = {
    ]
   },
   {
-   "id": "rama",
-   "name": "Rama",
+   "id": "ram",
+   "name": "Ram",
    "aliases": [
     "Ramachandra",
     "Raghava",
     "Dasharathi",
     "Kakutstha",
-    "Raghunatha"
+    "Raghunatha",
+    "Rama"
    ],
    "category": "avatar",
-   "summary": "Eldest son of Dasharatha and hero of the Ramayan. Goes into forest exile, loses Sita to Ravana, and kills Ravana with the help of the vanara army. Regarded as an avatar of Vishnu.",
+   "summary": "Eldest son of Dashrath and hero of the Ramayan. Goes into forest exile, loses Sita to Ravan, and kills Ravan with the help of the vanara army. Regarded as an avatar of Vishnu.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1390,14 +1672,14 @@ window.DATA = {
    ]
   },
   {
-   "id": "lakshmana",
-   "name": "Lakshmana",
+   "id": "lakshman",
+   "name": "Lakshman",
    "aliases": [
-    "Lakshman",
-    "Saumitri"
+    "Saumitri",
+    "Lakshmana"
    ],
    "category": "human",
-   "summary": "Rama's devoted younger brother and companion in exile, twin of Shatrughna. Kills Indrajit. Traditionally regarded as an incarnation of Shesha.",
+   "summary": "Ram's devoted younger brother and companion in exile, twin of Shatrughn. Kills Indrajit. Traditionally regarded as an incarnation of Shesh.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1418,10 +1700,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "bharata",
-   "name": "Bharata",
+   "id": "bharat",
+   "name": "Bharat",
+   "aliases": [
+    "Bharata"
+   ],
    "category": "human",
-   "summary": "Son of Kaikeyi. Condemns his mother's plan, follows Rama to Chitrakuta, and when Rama will not return, rules from Nandigrama with Rama's sandals before him until Rama comes back.",
+   "summary": "Son of Kaikeyi. Condemns his mother's plan, follows Ram to Chitrakuta, and when Ram will not return, rules from Nandigrama with Ram's sandals before him until Ram comes back.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1438,10 +1723,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "shatrughna",
-   "name": "Shatrughna",
+   "id": "shatrughn",
+   "name": "Shatrughn",
+   "aliases": [
+    "Shatrughna"
+   ],
    "category": "human",
-   "summary": "Twin brother of Lakshmana, who goes with Bharata to Chitrakuta and stays with him.",
+   "summary": "Twin brother of Lakshman, who goes with Bharat to Chitrakuta and stays with him.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1458,10 +1746,11 @@ window.DATA = {
    ]
   },
   {
-   "id": "janaka",
-   "name": "Janaka",
+   "id": "janak",
+   "name": "Janak",
    "aliases": [
-    "Seeradhwaja"
+    "Seeradhwaja",
+    "Janaka"
    ],
    "category": "human",
    "summary": "King of Mithila in Videha and father of Sita, whom he found while ploughing and raised as his daughter. He offers her hand to whoever can pass the test of the great bow of the god of gods.",
@@ -1486,7 +1775,7 @@ window.DATA = {
    "variants": [
     {
      "source": "mahabharata-menon",
-     "note": "Sita is said to have been created by Tvashta to be Rama's wife."
+     "note": "Sita is said to have been created by Tvashta to be Ram's wife."
     }
    ],
    "status": "reviewed",
@@ -1504,7 +1793,7 @@ window.DATA = {
     "Bhumija"
    ],
    "category": "avatar",
-   "summary": "Wife of Rama and daughter of Janaka, who found her while ploughing. Abducted by Ravana and held in Lanka, she is rescued after his death and proves her purity. In the Uttara Kanda she is later banished, bears twin sons in Valmiki's care, and returns into the earth. In the gods' praise of Rama after the war she is named Lakshmi.",
+   "summary": "Wife of Ram and daughter of Janak, who found her while ploughing. Abducted by Ravan and held in Lanka, she is rescued after his death and proves her purity. In the Uttara Kanda she is later banished, bears twin sons in Valmiki's care, and returns into the earth. In the gods' praise of Ram after the war she is named Lakshmi.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1534,11 +1823,11 @@ window.DATA = {
    "variants": [
     {
      "source": "mahabharata-menon",
-     "note": "Created by Tvashta to be Rama's wife."
+     "note": "Created by Tvashta to be Ram's wife."
     },
     {
      "source": "mahabharata-menon",
-     "note": "After the war Rama harshly doubts her, and the gods Vayu, Agni, Varuna and Brahma vouch for her purity."
+     "note": "After the war Ram harshly doubts her, and the gods Vayu, Agni, Varuna and Brahma vouch for her purity."
     }
    ],
    "status": "reviewed",
@@ -1550,7 +1839,7 @@ window.DATA = {
    "id": "urmila",
    "name": "Urmila",
    "category": "human",
-   "summary": "Daughter of Janaka, younger sister of Sita, and wife of Lakshmana.",
+   "summary": "Daughter of Janak, younger sister of Sita, and wife of Lakshman.",
    "attestations": [
     {
      "source": "valmiki-dutt",
@@ -1571,45 +1860,52 @@ window.DATA = {
    ]
   },
   {
-   "id": "lava",
-   "name": "Lava",
-   "category": "human",
-   "summary": "One of the twin sons of Rama and Sita, born under Valmiki's care and raised and educated by him.",
-   "attestations": [
-    {
-     "source": "rao-iconography",
-     "location": "Dasavatara chapter (pdf p.373)"
-    }
-   ],
-   "status": "reviewed",
-   "texts": [
-    "ramayan"
-   ]
-  },
-  {
-   "id": "kusha",
-   "name": "Kusha",
-   "category": "human",
-   "summary": "The other twin son of Rama and Sita, born under Valmiki's care and raised and educated by him.",
-   "attestations": [
-    {
-     "source": "rao-iconography",
-     "location": "Dasavatara chapter (pdf p.373)"
-    }
-   ],
-   "status": "reviewed",
-   "texts": [
-    "ramayan"
-   ]
-  },
-  {
-   "id": "vashishtha",
-   "name": "Vashishtha",
+   "id": "lav",
+   "name": "Lav",
    "aliases": [
-    "Vasishtha"
+    "Lava"
+   ],
+   "category": "human",
+   "summary": "One of the twin sons of Ram and Sita, born under Valmiki's care and raised and educated by him.",
+   "attestations": [
+    {
+     "source": "rao-iconography",
+     "location": "Dasavatara chapter (pdf p.373)"
+    }
+   ],
+   "status": "reviewed",
+   "texts": [
+    "ramayan"
+   ]
+  },
+  {
+   "id": "kush",
+   "name": "Kush",
+   "aliases": [
+    "Kusha"
+   ],
+   "category": "human",
+   "summary": "The other twin son of Ram and Sita, born under Valmiki's care and raised and educated by him.",
+   "attestations": [
+    {
+     "source": "rao-iconography",
+     "location": "Dasavatara chapter (pdf p.373)"
+    }
+   ],
+   "status": "reviewed",
+   "texts": [
+    "ramayan"
+   ]
+  },
+  {
+   "id": "vashishth",
+   "name": "Vashishth",
+   "aliases": [
+    "Vasishtha",
+    "Vashishtha"
    ],
    "category": "sage",
-   "summary": "Royal preceptor (kulaguru) of the Ikshvaku house, who helps crown Rama.",
+   "summary": "Royal preceptor (kulaguru) of the Ikshvaku house, who helps crown Ram.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1626,13 +1922,14 @@ window.DATA = {
    ]
   },
   {
-   "id": "vishvamitra",
-   "name": "Vishvamitra",
+   "id": "vishwamitr",
+   "name": "Vishwamitr",
    "aliases": [
-    "Visvamitra"
+    "Visvamitra",
+    "Vishvamitra"
    ],
    "category": "sage",
-   "summary": "Sage who takes the young Rama and Lakshmana to protect his sacrifice from rakshasas, teaches them divine weapons, and takes them to Mithila.",
+   "summary": "Sage who takes the young Ram and Lakshman to protect his sacrifice from rakshasas, teaches them divine weapons, and takes them to Mithila.",
    "attestations": [
     {
      "source": "valmiki-dutt",
@@ -1653,14 +1950,15 @@ window.DATA = {
    ]
   },
   {
-   "id": "rishyasringa",
-   "name": "Rishyasringa",
+   "id": "rishyashring",
+   "name": "Rishyashring",
    "aliases": [
     "Rishyashringa",
-    "Rhishyasringa"
+    "Rhishyasringa",
+    "Rishyasringa"
    ],
    "category": "sage",
-   "summary": "Young sage, son of Vibhandaka, brought to Dasharatha's court as the husband of Santa. With Vasishtha he officiates at the sacrifice that brings Dasharatha his sons.",
+   "summary": "Young sage, son of Vibhandaka, brought to Dashrath's court as the husband of Santa. With Vasishtha he officiates at the sacrifice that brings Dashrath his sons.",
    "attestations": [
     {
      "source": "valmiki-dutt",
@@ -1681,8 +1979,11 @@ window.DATA = {
    ]
   },
   {
-   "id": "gautama",
-   "name": "Gautama",
+   "id": "gautam",
+   "name": "Gautam",
+   "aliases": [
+    "Gautama"
+   ],
    "category": "sage",
    "summary": "Sage, husband of Ahalya, who curses her and Indra after Indra's deception.",
    "attestations": [
@@ -1704,7 +2005,7 @@ window.DATA = {
    "id": "ahalya",
    "name": "Ahalya",
    "category": "human",
-   "summary": "Wife of Gautama, cursed after Indra's deception and delivered from the curse when Rama and Lakshmana enter the hermitage.",
+   "summary": "Wife of Gautam, cursed after Indra's deception and delivered from the curse when Ram and Lakshman enter the hermitage.",
    "attestations": [
     {
      "source": "valmiki-dutt",
@@ -1721,10 +2022,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "parashurama",
-   "name": "Parashurama",
+   "id": "parshuram",
+   "name": "Parshuram",
+   "aliases": [
+    "Parashurama"
+   ],
    "category": "avatar",
-   "summary": "Warrior-sage of Bhrigu's line and an avatar of Vishnu, who confronts Rama after the bow is broken and withdraws to Mount Mahendra.",
+   "summary": "Warrior-sage of Bhrigu's line and an avatar of Vishnu, who confronts Ram after the bow is broken and withdraws to Mount Mahendra.",
    "attestations": [
     {
      "source": "rao-iconography",
@@ -1745,10 +2049,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "guha",
-   "name": "Guha",
+   "id": "guh",
+   "name": "Guh",
+   "aliases": [
+    "Guha"
+   ],
    "category": "tribal",
-   "summary": "Nishada king of Sringaverapura and a dear friend of Rama, who welcomes him on the bank of the Ganga and prepares a resting place for him.",
+   "summary": "Nishada king of Sringaverapura and a dear friend of Ram, who welcomes him on the bank of the Ganga and prepares a resting place for him.",
    "attestations": [
     {
      "source": "valmiki-dutt",
@@ -1776,7 +2083,7 @@ window.DATA = {
     "Hari"
    ],
    "category": "deity",
-   "summary": "Preserver god. Brahma says Vishnu will bring about Ravana's death, and he is born as Rama.",
+   "summary": "Preserver god. Brahma says Vishnu will bring about Ravan's death, and he is born as Ram.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1784,7 +2091,11 @@ window.DATA = {
     },
     {
      "source": "mahabharata-menon",
-     "location": "Vana Parva, Jayadratha episode just before Canto 271 (pdf p.1889)"
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ],
    "status": "reviewed",
@@ -1800,7 +2111,7 @@ window.DATA = {
     "Shri"
    ],
    "category": "deity",
-   "summary": "Goddess of fortune. In the gods' praise of Rama after the war, Sita is named Lakshmi and Rama Vishnu.",
+   "summary": "Goddess of fortune. In the gods' praise of Ram after the war, Sita is named Lakshmi and Ram Vishnu.",
    "attestations": [
     {
      "source": "valmiki-dutt",
@@ -1813,18 +2124,19 @@ window.DATA = {
    ]
   },
   {
-   "id": "shesha",
-   "name": "Shesha",
+   "id": "shesh",
+   "name": "Shesh",
    "aliases": [
     "Adishesha",
-    "Ananta"
+    "Ananta",
+    "Shesha"
    ],
    "category": "deity",
-   "summary": "Serpent on which Vishnu rests between ages. Lakshmana is regarded as his incarnation.",
+   "summary": "Serpent on which Vishnu rests between ages. Lakshman is regarded as his incarnation.",
    "attestations": [
     {
      "source": "mahabharata-menon",
-     "location": "Vana Parva, Jayadratha episode just before Canto 271 (pdf p.1888)"
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1888)"
     },
     {
      "source": "temple-rituals-murty",
@@ -1840,7 +2152,7 @@ window.DATA = {
    "id": "brahma",
    "name": "Brahma",
    "category": "deity",
-   "summary": "Creator god who grants Ravana his boons, creates Jambavan from his yawn, and vouches for Sita's purity after the war.",
+   "summary": "Creator god who grants Ravan his boons, creates Jambavan from his yawn, and vouches for Sita's purity after the war.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1877,6 +2189,10 @@ window.DATA = {
     {
      "source": "valmiki-dutt",
      "location": "Bala Kanda, Section XLIX (Dutt)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "status": "reviewed",
@@ -1889,11 +2205,15 @@ window.DATA = {
    "id": "surya",
    "name": "Surya",
    "category": "deity",
-   "summary": "The sun-god and father of Sugriva.",
+   "summary": "The sun-god and father of Sugriv.",
    "attestations": [
     {
      "source": "valmiki-dutt",
      "location": "Bala Kanda, Section XVII (Dutt)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ],
    "status": "reviewed",
@@ -1938,7 +2258,7 @@ window.DATA = {
     "Bhimasena"
    ],
    "category": "human",
-   "summary": "Second son of Kunti and Vayu among the Pandavas. In the forest he meets an old monkey blocking his path, who proves to be his elder half-brother Hanuman. By Hidimbi he is father of Ghatotkacha. In the war he tears open Dushasana's chest and breaks Duryodhana's thighs with his mace.",
+   "summary": "Second son of Kunti and Vayu among the Pandavas. In the forest he meets an old monkey blocking his path, who proves to be his elder half-brother Hanuman. By Hidimbi he is father of Ghatotkach. In the war he tears open Dushasan's chest and breaks Duryodhan's thighs with his mace.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1951,6 +2271,22 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.53)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 2"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 61"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "texts": [
@@ -1963,7 +2299,7 @@ window.DATA = {
    "id": "ayodhya",
    "name": "Ayodhya",
    "category": "place",
-   "summary": "Capital city of the Ikshvaku kings of Kosala, where Rama is crowned king.",
+   "summary": "Capital city of the Ikshvaku kings of Kosala, where Ram is crowned king.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -1979,7 +2315,7 @@ window.DATA = {
    "id": "mithila",
    "name": "Mithila",
    "category": "place",
-   "summary": "Capital of Janaka's kingdom of Videha and home of Sita.",
+   "summary": "Capital of Janak's kingdom of Videha and home of Sita.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2007,7 +2343,7 @@ window.DATA = {
    "id": "lanka",
    "name": "Lanka",
    "category": "place",
-   "summary": "Island city of Ravana across the ocean, built by Vishvakarma. It first belonged to Kubera.",
+   "summary": "Island city of Ravan across the ocean, built by Vishvakarma. It first belonged to Kuber.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2031,7 +2367,7 @@ window.DATA = {
    "id": "kishkindha",
    "name": "Kishkindha",
    "category": "place",
-   "summary": "Vanara kingdom ruled first by Vali and then Sugriva.",
+   "summary": "Vanara kingdom ruled first by Vali and then Sugriv.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2048,16 +2384,16 @@ window.DATA = {
    ]
   },
   {
-   "id": "ravana",
-   "name": "Ravana",
+   "id": "ravan",
+   "name": "Ravan",
    "aliases": [
     "Dashagriva",
     "Dashanana",
     "Lankesha",
-    "Ravan"
+    "Ravana"
    ],
    "category": "rakshasa",
-   "summary": "Ten-headed king of Lanka. Wins a boon from Brahma that no god, demon or beast can kill him, only a man. Seizes Lanka and the Pushpaka chariot from his half-brother Kubera, abducts Sita, and is killed by Rama.",
+   "summary": "Ten-headed king of Lanka. Wins a boon from Brahma that no god, demon or beast can kill him, only a man. Seizes Lanka and the Pushpaka chariot from his half-brother Kuber, abducts Sita, and is killed by Ram.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2092,10 +2428,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "kumbhakarna",
-   "name": "Kumbhakarna",
+   "id": "kumbhkaran",
+   "name": "Kumbhkaran",
+   "aliases": [
+    "Kumbhakarna"
+   ],
    "category": "rakshasa",
-   "summary": "Giant brother of Ravana who asks Brahma for long sleep. Woken to fight, he is killed.",
+   "summary": "Giant brother of Ravan who asks Brahma for long sleep. Woken to fight, he is killed.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2121,7 +2460,7 @@ window.DATA = {
    "variants": [
     {
      "source": "mahabharata-menon",
-     "note": "Killed by Lakshmana with a Brahmastra. In Valmiki Rama kills him (Yuddha LXVII-LXVIII)."
+     "note": "Killed by Lakshman with a Brahmastra. In Valmiki Ram kills him (Yuddha LXVII-LXVIII)."
     }
    ],
    "status": "reviewed",
@@ -2130,13 +2469,14 @@ window.DATA = {
    ]
   },
   {
-   "id": "vibhishana",
-   "name": "Vibhishana",
+   "id": "vibhishan",
+   "name": "Vibhishan",
    "aliases": [
-    "Bibhishana"
+    "Bibhishana",
+    "Vibhishana"
    ],
    "category": "rakshasa",
-   "summary": "Righteous brother of Ravana who asks Brahma only to stay on the path of dharma. He follows Kubera, joins Rama before the crossing to Lanka, is installed king of the rakshasas, and is given Lanka after the war.",
+   "summary": "Righteous brother of Ravan who asks Brahma only to stay on the path of dharma. He follows Kuber, joins Ram before the crossing to Lanka, is installed king of the rakshasas, and is given Lanka after the war.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2167,7 +2507,7 @@ window.DATA = {
     "Surpanakha"
    ],
    "category": "rakshasa",
-   "summary": "Sister of Ravana, mutilated by Lakshmana. She flies to Ravana, whose anger sets the abduction of Sita in motion.",
+   "summary": "Sister of Ravan, mutilated by Lakshman. She flies to Ravan, whose anger sets the abduction of Sita in motion.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2181,7 +2521,7 @@ window.DATA = {
    "variants": [
     {
      "source": "mahabharata-menon",
-     "note": "Daughter of Raka and twin of Khara."
+     "note": "Daughter of Raka and twin of Khar."
     }
    ],
    "status": "reviewed",
@@ -2193,7 +2533,7 @@ window.DATA = {
    "id": "kaikasi",
    "name": "Kaikasi",
    "category": "rakshasa",
-   "summary": "Rakshasi daughter of Sumali, wife of the sage Visrava, and mother of Ravana, Kumbhakarna, Surpanakha and Vibhishana.",
+   "summary": "Rakshasi daughter of Sumali, wife of the sage Visrava, and mother of Ravan, Kumbhkaran, Surpanakha and Vibhishan.",
    "attestations": [
     {
      "source": "valmiki-dutt",
@@ -2207,7 +2547,7 @@ window.DATA = {
    "variants": [
     {
      "source": "mahabharata-menon",
-     "note": "Not mentioned in the Mahabharata version, where the mothers are Pushpotkata (Ravana, Kumbhakarna), Malini (Vibhishana) and Raka (Khara, Shurpanakha)."
+     "note": "Not mentioned in the Mahabharata version, where the mothers are Pushpotkata (Ravan, Kumbhkaran), Malini (Vibhishan) and Raka (Khar, Shurpanakha)."
     }
    ],
    "status": "reviewed",
@@ -2222,7 +2562,7 @@ window.DATA = {
     "Visrava"
    ],
    "category": "sage",
-   "summary": "Sage, father of Ravana, Kumbhakarna, Vibhishana and Shurpanakha by Kaikasi, and of Kubera.",
+   "summary": "Sage, father of Ravan, Kumbhkaran, Vibhishan and Shurpanakha by Kaikasi, and of Kuber.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2240,7 +2580,7 @@ window.DATA = {
    "variants": [
     {
      "source": "mahabharata-menon",
-     "note": "A second form of Pulastya, created in anger to punish his son Vaisravana (Kubera). Father of Ravana and his siblings."
+     "note": "A second form of Pulastya, created in anger to punish his son Vaisravana (Kuber). Father of Ravan and his siblings."
     }
    ],
    "status": "reviewed",
@@ -2249,13 +2589,14 @@ window.DATA = {
    ]
   },
   {
-   "id": "kubera",
-   "name": "Kubera",
+   "id": "kuber",
+   "name": "Kuber",
    "aliases": [
-    "Vaishravana"
+    "Vaishravana",
+    "Kubera"
    ],
    "category": "deity",
-   "summary": "God of wealth and ruler of the Yakshas. Brahma gives him Lanka and the Pushpaka chariot. Ravana, his half-brother, takes both, and Kubera curses him and withdraws to Gandhamadana.",
+   "summary": "God of wealth and ruler of the Yakshas. Brahma gives him Lanka and the Pushpaka chariot. Ravan, his half-brother, takes both, and Kuber curses him and withdraws to Gandhamadana.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2269,7 +2610,7 @@ window.DATA = {
    "variants": [
     {
      "source": "mahabharata-menon",
-     "note": "Here Kubera (Vaisravana) is a son of Pulastya, and Ravana his half-brother through Pulastya's duplicate Visrava."
+     "note": "Here Kuber (Vaisravana) is a son of Pulastya, and Ravan his half-brother through Pulastya's duplicate Visrava."
     }
    ],
    "status": "reviewed",
@@ -2281,7 +2622,7 @@ window.DATA = {
    "id": "mandodari",
    "name": "Mandodari",
    "category": "rakshasa",
-   "summary": "Chief queen of Ravana and mother of Indrajit (Meghanada).",
+   "summary": "Chief queen of Ravan and mother of Indrajit (Meghanada).",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2309,7 +2650,7 @@ window.DATA = {
     "Meghnad"
    ],
    "category": "rakshasa",
-   "summary": "Son of Ravana, a master of illusion and weapons who had defeated Indra. He wounds and binds Rama and Lakshmana with arrows before Lakshmana kills him.",
+   "summary": "Son of Ravan, a master of illusion and weapons who had defeated Indra. He wounds and binds Ram and Lakshman with arrows before Lakshman kills him.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2330,13 +2671,14 @@ window.DATA = {
    ]
   },
   {
-   "id": "tataka",
-   "name": "Tataka",
+   "id": "tadka",
+   "name": "Tadka",
    "aliases": [
-    "Tadaka"
+    "Tadaka",
+    "Tataka"
    ],
    "category": "rakshasa",
-   "summary": "Yakshini of great strength, wife of Sunda and mother of Marica, who terrorises the forest. Rama kills her at Vishvamitra's request.",
+   "summary": "Yakshini of great strength, wife of Sunda and mother of Marich, who terrorises the forest. Ram kills her at Vishwamitr's request.",
    "attestations": [
     {
      "source": "valmiki-dutt",
@@ -2357,13 +2699,14 @@ window.DATA = {
    ]
   },
   {
-   "id": "marica",
-   "name": "Marica",
+   "id": "marich",
+   "name": "Marich",
    "aliases": [
-    "Maricha"
+    "Maricha",
+    "Marica"
    ],
    "category": "rakshasa",
-   "summary": "Rakshasa, son of Taraka and Sunda, and a friend of Ravana who had turned hermit out of fear of Rama. Forced by Ravana, he takes the shape of a golden deer to lure Rama from Sita, and is killed by Rama.",
+   "summary": "Rakshasa, son of Taraka and Sunda, and a friend of Ravan who had turned hermit out of fear of Ram. Forced by Ravan, he takes the shape of a golden deer to lure Ram from Sita, and is killed by Ram.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2384,10 +2727,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "kabandha",
-   "name": "Kabandha",
+   "id": "kabandh",
+   "name": "Kabandh",
+   "aliases": [
+    "Kabandha"
+   ],
    "category": "rakshasa",
-   "summary": "Headless, long-armed rakshasa (Kavandha in Dutt) whom Rama and Lakshmana cut down. Freed from a curse, he points them to Sugriva.",
+   "summary": "Headless, long-armed rakshasa (Kavandha in Dutt) whom Ram and Lakshman cut down. Freed from a curse, he points them to Sugriv.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2425,7 +2771,7 @@ window.DATA = {
    "id": "pushpotkata",
    "name": "Pushpotkata",
    "category": "rakshasa",
-   "summary": "Rakshasi sent by Kubera to wait on the sage Visrava. In the Mahabharata version she is the mother of Ravana and Kumbhakarna.",
+   "summary": "Rakshasi sent by Kuber to wait on the sage Visrava. In the Mahabharata version she is the mother of Ravan and Kumbhkaran.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2447,7 +2793,7 @@ window.DATA = {
    "id": "malini",
    "name": "Malini",
    "category": "rakshasa",
-   "summary": "Rakshasi sent by Kubera to wait on the sage Visrava. In the Mahabharata version she is the mother of Vibhishana.",
+   "summary": "Rakshasi sent by Kuber to wait on the sage Visrava. In the Mahabharata version she is the mother of Vibhishan.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2463,7 +2809,7 @@ window.DATA = {
    "id": "raka",
    "name": "Raka",
    "category": "rakshasa",
-   "summary": "Rakshasi sent by Kubera to wait on the sage Visrava. In the Mahabharata version she is the mother of the twins Khara and Shurpanakha.",
+   "summary": "Rakshasi sent by Kuber to wait on the sage Visrava. In the Mahabharata version she is the mother of the twins Khar and Shurpanakha.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2476,10 +2822,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "khara",
-   "name": "Khara",
+   "id": "khar",
+   "name": "Khar",
+   "aliases": [
+    "Khara"
+   ],
    "category": "rakshasa",
-   "summary": "Rakshasa archer, twin of Shurpanakha, who hates Brahmanas and lives at Janasthana. Rama kills him and his brother Dushana with their army of fourteen thousand rakshasas.",
+   "summary": "Rakshasa archer, twin of Shurpanakha, who hates Brahmanas and lives at Janasthana. Ram kills him and his brother Dushana with their army of fourteen thousand rakshasas.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2499,7 +2848,7 @@ window.DATA = {
    "id": "trijata",
    "name": "Trijata",
    "category": "rakshasa",
-   "summary": "Kind-hearted rakshasi among Sita's guards. She consoles Sita by telling a dream that foretells Ravana's fall and Vibhishana's rise.",
+   "summary": "Kind-hearted rakshasi among Sita's guards. She consoles Sita by telling a dream that foretells Ravan's fall and Vibhishan's rise.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2515,7 +2864,7 @@ window.DATA = {
    "id": "avindhya",
    "name": "Avindhya",
    "category": "rakshasa",
-   "summary": "Old, wise rakshasa minister of Ravana who wishes Rama well. He sends Sita word of hope, stops Ravana from killing her after Indrajit's death, and brings her out of Lanka after the war.",
+   "summary": "Old, wise rakshasa minister of Ravan who wishes Ram well. He sends Sita word of hope, stops Ravan from killing her after Indrajit's death, and brings her out of Lanka after the war.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2536,10 +2885,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "nalakubara",
-   "name": "Nalakubara",
+   "id": "nalkuber",
+   "name": "Nalkuber",
+   "aliases": [
+    "Nalakubara"
+   ],
    "category": "deity",
-   "summary": "Son of Kubera. His curse protects Sita: if Ravana forces an unwilling woman, his heads will shatter. Ravana had earlier ravished Rambha, whom Brahma calls his daughter-in-law.",
+   "summary": "Son of Kuber. His curse protects Sita: if Ravan forces an unwilling woman, his heads will shatter. Ravan had earlier ravished Rambha, whom Brahma calls his daughter-in-law.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2569,7 +2921,7 @@ window.DATA = {
     "Bajrangbali"
    ],
    "category": "vanara",
-   "summary": "Greatest of Rama's vanara allies. Son of the wind-god Vayu by the wife of Kesari, he serves Sugriva, leaps across the sea to Lanka, finds Sita and burns the city. Elder half-brother of Bhim.",
+   "summary": "Greatest of Ram's vanara allies. Son of the wind-god Vayu by the wife of Kesari, he serves Sugriv, leaps across the sea to Lanka, finds Sita and burns the city. Elder half-brother of Bhim.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2595,7 +2947,7 @@ window.DATA = {
    "variants": [
     {
      "source": "mahabharata-menon",
-     "note": "The healing herb Visalya is applied by Sugriva in this version. In Valmiki Hanuman fetches the healing herbs from the mountain (Yuddha LXXIV)."
+     "note": "The healing herb Visalya is applied by Sugriv in this version. In Valmiki Hanuman fetches the healing herbs from the mountain (Yuddha LXXIV)."
     }
    ],
    "status": "reviewed",
@@ -2637,10 +2989,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "sugriva",
-   "name": "Sugriva",
+   "id": "sugriv",
+   "name": "Sugriv",
+   "aliases": [
+    "Sugriv"
+   ],
    "category": "vanara",
-   "summary": "Exiled vanara prince who befriends Rama. After Rama kills Vali he becomes king of Kishkindha, takes Tara, and sends search parties for Sita.",
+   "summary": "Exiled vanara prince who befriends Ram. After Ram kills Vali he becomes king of Kishkindha, takes Tara, and sends search parties for Sita.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2672,7 +3027,7 @@ window.DATA = {
     "Bali"
    ],
    "category": "vanara",
-   "summary": "Powerful king of Kishkindha and brother of Sugriva, whom he drove away. Rama shoots him with an arrow during his duel with Sugriva.",
+   "summary": "Powerful king of Kishkindha and brother of Sugriv, whom he drove away. Ram shoots him with an arrow during his duel with Sugriv.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2696,7 +3051,7 @@ window.DATA = {
    "id": "tara",
    "name": "Tara",
    "category": "vanara",
-   "summary": "Wife of Vali, noted for her wisdom. After his death she becomes the wife of Sugriva.",
+   "summary": "Wife of Vali, noted for her wisdom. After his death she becomes the wife of Sugriv.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2713,10 +3068,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "angada",
-   "name": "Angada",
+   "id": "angad",
+   "name": "Angad",
+   "aliases": [
+    "Angad"
+   ],
    "category": "vanara",
-   "summary": "Son of Vali. Returns with Hanuman from the southern search, serves as Rama's envoy to Ravana, fights Indrajit, and is later made Yuvaraja of Kishkindha.",
+   "summary": "Son of Vali. Returns with Hanuman from the southern search, serves as Ram's envoy to Ravan, fights Indrajit, and is later made Yuvaraja of Kishkindha.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2743,7 +3101,7 @@ window.DATA = {
     "Jambavat"
    ],
    "category": "vanara",
-   "summary": "King of the bears, born from Brahma's yawn, and a minister of Sugriva who joins Rama's army against Lanka.",
+   "summary": "King of the bears, born from Brahma's yawn, and a minister of Sugriv who joins Ram's army against Lanka.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2768,10 +3126,13 @@ window.DATA = {
    ]
   },
   {
-   "id": "nala",
-   "name": "Nala",
+   "id": "nal",
+   "name": "Nal",
+   "aliases": [
+    "Nal"
+   ],
    "category": "vanara",
-   "summary": "Vanara engineer, son of Tvashta (Tashtri), the architect of the gods. Rama has him build the bridge to Lanka, known as Nalasetu.",
+   "summary": "Vanara engineer, son of Tvashta (Tashtri), the architect of the gods. Ram has him build the bridge to Lanka, known as Nalasetu.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2787,7 +3148,7 @@ window.DATA = {
    "id": "jatayu",
    "name": "Jatayu",
    "category": "bird",
-   "summary": "Vulture king, friend of Dasharatha and brother of Sampati. He fights Ravana as Sita is carried off, has his wings cut off, and dies after telling Rama which way Ravana went. Rama performs his funeral.",
+   "summary": "Vulture king, friend of Dashrath and brother of Sampati. He fights Ravan as Sita is carried off, has his wings cut off, and dies after telling Ram which way Ravan went. Ram performs his funeral.",
    "attestations": [
     {
      "source": "mahabharata-menon",
@@ -2841,7 +3202,7 @@ window.DATA = {
     "Savari"
    ],
    "category": "tribal",
-   "summary": "Aged female ascetic (Savari) whose hermitage near Lake Pampa Rama and Lakshmana visit.",
+   "summary": "Aged female ascetic (Savari) whose hermitage near Lake Pampa Ram and Lakshman visit.",
    "attestations": [
     {
      "source": "valmiki-dutt",
@@ -2861,7 +3222,7 @@ window.DATA = {
    "id": "agastya",
    "name": "Agastya",
    "category": "sage",
-   "summary": "Sage of the southern forest who gives Rama Vishnu's divine bow and arrows and, before the final duel, teaches him the Aditya Hridayam hymn.",
+   "summary": "Sage of the southern forest who gives Ram Vishnu's divine bow and arrows and, before the final duel, teaches him the Aditya Hridayam hymn.",
    "attestations": [
     {
      "source": "valmiki-dutt",
@@ -2888,7 +3249,7 @@ window.DATA = {
     "Adi Kavi"
    ],
    "category": "sage",
-   "summary": "Traditional author of the Ramayan. Shelters Sita in his hermitage, where Lava and Kusha are born, and brings them up and educates them.",
+   "summary": "Traditional author of the Ramayan. Shelters Sita in his hermitage, where Lav and Kush are born, and brings them up and educates them.",
    "attestations": [
     {
      "source": "rao-iconography",
@@ -2905,7 +3266,7 @@ window.DATA = {
   {
    "from": "shantanu",
    "type": "parent_of",
-   "to": "bhishma",
+   "to": "bhishm",
    "source": "mahabharata-menon",
    "location": "Sambhava Parva, Canto 95 (pdf p.391-392)",
    "confidence": "high",
@@ -2913,13 +3274,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 95 (pdf p.391-392)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
   {
    "from": "ganga",
    "type": "parent_of",
-   "to": "bhishma",
+   "to": "bhishm",
    "source": "mahabharata-menon",
    "location": "Sambhava Parva, Canto 95 (pdf p.391-392)",
    "confidence": "high",
@@ -2927,6 +3292,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 95 (pdf p.391-392)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
@@ -2941,6 +3310,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 95 (pdf p.391-392)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
@@ -2961,7 +3334,7 @@ window.DATA = {
   {
    "from": "shantanu",
    "type": "parent_of",
-   "to": "chitrangada",
+   "to": "chitrangad",
    "source": "mahabharata-menon",
    "location": "Sambhava Parva, Canto 101 (pdf p.418)",
    "confidence": "high",
@@ -2969,13 +3342,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 101 (pdf p.418)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
   {
    "from": "satyavati",
    "type": "parent_of",
-   "to": "chitrangada",
+   "to": "chitrangad",
    "source": "mahabharata-menon",
    "location": "Sambhava Parva, Canto 101 (pdf p.418)",
    "confidence": "high",
@@ -2983,6 +3360,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 101 (pdf p.418)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
@@ -2997,6 +3378,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 101 (pdf p.418)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
@@ -3011,13 +3396,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 101 (pdf p.418)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
   {
-   "from": "parashara",
+   "from": "parashar",
    "type": "parent_of",
-   "to": "vyasa",
+   "to": "vyas",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.255)",
    "confidence": "high",
@@ -3025,13 +3414,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.255)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
   {
    "from": "satyavati",
    "type": "parent_of",
-   "to": "vyasa",
+   "to": "vyas",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.255)",
    "confidence": "high",
@@ -3039,13 +3432,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.255)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
   {
-   "from": "vyasa",
+   "from": "vyas",
    "type": "parent_of",
-   "to": "dhritarashtra",
+   "to": "dhritarashtr",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3053,11 +3450,15 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
   {
-   "from": "vyasa",
+   "from": "vyas",
    "type": "parent_of",
    "to": "pandu",
    "source": "mahabharata-menon",
@@ -3067,13 +3468,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
   {
-   "from": "vyasa",
+   "from": "vyas",
    "type": "parent_of",
-   "to": "vidura",
+   "to": "vidur",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3081,13 +3486,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
   {
    "from": "ambika",
    "type": "parent_of",
-   "to": "dhritarashtra",
+   "to": "dhritarashtr",
    "source": "mahabharata-menon",
    "location": "Sambhava Parva, Canto 106 (pdf p.437-438)",
    "confidence": "high",
@@ -3109,6 +3518,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 106 (pdf p.437-438)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 106"
     }
    ]
   },
@@ -3143,7 +3556,7 @@ window.DATA = {
   {
    "from": "dharma",
    "type": "avatar_of",
-   "to": "vidura",
+   "to": "vidur",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.256)",
    "confidence": "high",
@@ -3155,7 +3568,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "dhritarashtra",
+   "from": "dhritarashtr",
    "type": "spouse_of",
    "to": "gandhari",
    "source": "mahabharata-menon",
@@ -3169,9 +3582,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "dhritarashtra",
+   "from": "dhritarashtr",
    "type": "parent_of",
-   "to": "duryodhana",
+   "to": "duryodhan",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3183,9 +3596,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "dhritarashtra",
+   "from": "dhritarashtr",
    "type": "parent_of",
-   "to": "dushasana",
+   "to": "dushasan",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3197,7 +3610,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "dhritarashtra",
+   "from": "dhritarashtr",
    "type": "parent_of",
    "to": "yuyutsu",
    "source": "mahabharata-menon",
@@ -3207,13 +3620,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
   {
    "from": "gandhari",
    "type": "parent_of",
-   "to": "duryodhana",
+   "to": "duryodhan",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3227,7 +3644,7 @@ window.DATA = {
   {
    "from": "gandhari",
    "type": "parent_of",
-   "to": "dushasana",
+   "to": "dushasan",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3239,7 +3656,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "subala",
+   "from": "subal",
    "type": "parent_of",
    "to": "gandhari",
    "source": "mahabharata-menon",
@@ -3249,11 +3666,15 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
   {
-   "from": "subala",
+   "from": "subal",
    "type": "parent_of",
    "to": "shakuni",
    "source": "mahabharata-menon",
@@ -3263,6 +3684,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
@@ -3277,13 +3702,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
   {
-   "from": "duryodhana",
+   "from": "duryodhan",
    "type": "sibling_of",
-   "to": "dushasana",
+   "to": "dushasan",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3325,7 +3754,7 @@ window.DATA = {
   {
    "from": "kunti",
    "type": "parent_of",
-   "to": "yudhishthira",
+   "to": "yudhishthir",
    "source": "mahabharata-menon",
    "location": "Sambhava Parva, Canto 95 (pdf p.391-392)",
    "confidence": "high",
@@ -3333,6 +3762,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 95 (pdf p.391-392)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
@@ -3347,6 +3780,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 95 (pdf p.391-392)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
@@ -3361,13 +3798,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 95 (pdf p.391-392)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
   {
    "from": "kunti",
    "type": "parent_of",
-   "to": "karna",
+   "to": "karn",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.256)",
    "confidence": "high",
@@ -3375,13 +3816,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.256)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
   {
    "from": "dharma",
    "type": "parent_of",
-   "to": "yudhishthira",
+   "to": "yudhishthir",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3389,6 +3834,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
@@ -3403,13 +3852,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
   {
    "from": "surya",
    "type": "parent_of",
-   "to": "karna",
+   "to": "karn",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.256)",
    "confidence": "high",
@@ -3417,13 +3870,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.256)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
   {
    "from": "madri",
    "type": "parent_of",
-   "to": "nakula",
+   "to": "nakul",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3431,13 +3888,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
   {
    "from": "madri",
    "type": "parent_of",
-   "to": "sahadeva",
+   "to": "sahdev",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3445,13 +3906,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
   {
    "from": "ashwins",
    "type": "parent_of",
-   "to": "nakula",
+   "to": "nakul",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3459,13 +3924,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
   {
    "from": "ashwins",
    "type": "parent_of",
-   "to": "sahadeva",
+   "to": "sahdev",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3473,13 +3942,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
   {
    "from": "pandu",
    "type": "parent_of",
-   "to": "yudhishthira",
+   "to": "yudhishthir",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3487,6 +3960,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
@@ -3501,6 +3978,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
@@ -3515,13 +3996,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
   {
    "from": "pandu",
    "type": "parent_of",
-   "to": "nakula",
+   "to": "nakul",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3529,13 +4014,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
   {
    "from": "pandu",
    "type": "parent_of",
-   "to": "sahadeva",
+   "to": "sahdev",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3543,11 +4032,15 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
   {
-   "from": "yudhishthira",
+   "from": "yudhishthir",
    "type": "sibling_of",
    "to": "bhim",
    "source": "mahabharata-menon",
@@ -3561,7 +4054,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "yudhishthira",
+   "from": "yudhishthir",
    "type": "sibling_of",
    "to": "arjun",
    "source": "mahabharata-menon",
@@ -3575,9 +4068,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "yudhishthira",
+   "from": "yudhishthir",
    "type": "sibling_of",
-   "to": "nakula",
+   "to": "nakul",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3589,9 +4082,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "yudhishthira",
+   "from": "yudhishthir",
    "type": "sibling_of",
-   "to": "sahadeva",
+   "to": "sahdev",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3619,7 +4112,7 @@ window.DATA = {
   {
    "from": "bhim",
    "type": "sibling_of",
-   "to": "nakula",
+   "to": "nakul",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3633,7 +4126,7 @@ window.DATA = {
   {
    "from": "bhim",
    "type": "sibling_of",
-   "to": "sahadeva",
+   "to": "sahdev",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3647,7 +4140,7 @@ window.DATA = {
   {
    "from": "arjun",
    "type": "sibling_of",
-   "to": "nakula",
+   "to": "nakul",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3661,7 +4154,7 @@ window.DATA = {
   {
    "from": "arjun",
    "type": "sibling_of",
-   "to": "sahadeva",
+   "to": "sahdev",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3673,9 +4166,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "nakula",
+   "from": "nakul",
    "type": "sibling_of",
-   "to": "sahadeva",
+   "to": "sahdev",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3687,23 +4180,23 @@ window.DATA = {
    ]
   },
   {
-   "from": "karna",
+   "from": "karn",
    "type": "sibling_of",
    "to": "arjun",
    "source": "mahabharata-menon",
-   "location": "Introduction, Sanjaya's lament (pdf p.35)",
+   "location": "Introduction, Sanjay's lament (pdf p.35)",
    "confidence": "high",
    "checked_in": [
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.35)"
+     "location": "Introduction, Sanjay's lament (pdf p.35)"
     }
    ]
   },
   {
    "from": "draupadi",
    "type": "spouse_of",
-   "to": "yudhishthira",
+   "to": "yudhishthir",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3711,6 +4204,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 2"
     }
    ]
   },
@@ -3725,6 +4222,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 2"
     }
    ]
   },
@@ -3739,13 +4240,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 2"
     }
    ]
   },
   {
    "from": "draupadi",
    "type": "spouse_of",
-   "to": "nakula",
+   "to": "nakul",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3753,13 +4258,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 2"
     }
    ]
   },
   {
    "from": "draupadi",
    "type": "spouse_of",
-   "to": "sahadeva",
+   "to": "sahdev",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3767,11 +4276,15 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 2"
     }
    ]
   },
   {
-   "from": "drupada",
+   "from": "drupad",
    "type": "parent_of",
    "to": "draupadi",
    "source": "mahabharata-menon",
@@ -3785,9 +4298,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "drupada",
+   "from": "drupad",
    "type": "parent_of",
-   "to": "dhrishtadyumna",
+   "to": "dhrishtadyumn",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.256)",
    "confidence": "high",
@@ -3799,9 +4312,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "drupada",
+   "from": "drupad",
    "type": "parent_of",
-   "to": "shikhandin",
+   "to": "shikhandi",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3809,13 +4322,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
   {
    "from": "draupadi",
    "type": "sibling_of",
-   "to": "dhrishtadyumna",
+   "to": "dhrishtadyumn",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.256)",
    "confidence": "high",
@@ -3829,7 +4346,7 @@ window.DATA = {
   {
    "from": "draupadi",
    "type": "sibling_of",
-   "to": "shikhandin",
+   "to": "shikhandi",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3851,11 +4368,15 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.256)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
   {
-   "from": "vasudeva",
+   "from": "vasudev",
    "type": "parent_of",
    "to": "krishna",
    "source": "mahabharata-menon",
@@ -3865,6 +4386,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.256)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
@@ -3879,11 +4404,15 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.256)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
   {
-   "from": "balarama",
+   "from": "balram",
    "type": "sibling_of",
    "to": "krishna",
    "source": "mahabharata-menon",
@@ -3907,6 +4436,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
@@ -3921,6 +4454,10 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
@@ -3935,13 +4472,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
   {
    "from": "bhim",
    "type": "parent_of",
-   "to": "ghatotkacha",
+   "to": "ghatotkach",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3949,13 +4490,21 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 61"
     }
    ]
   },
   {
    "from": "hidimbi",
    "type": "parent_of",
-   "to": "ghatotkacha",
+   "to": "ghatotkach",
    "source": "mahabharata-menon",
    "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)",
    "confidence": "high",
@@ -3963,11 +4512,15 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 61"
     }
    ]
   },
   {
-   "from": "drona",
+   "from": "dron",
    "type": "spouse_of",
    "to": "kripi",
    "source": "mahabharata-menon",
@@ -3981,7 +4534,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "drona",
+   "from": "dron",
    "type": "parent_of",
    "to": "ashwatthama",
    "source": "mahabharata-menon",
@@ -4005,11 +4558,15 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Adivamsavatarana Parva, Canto 63 (pdf p.256)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
     }
    ]
   },
   {
-   "from": "kripa",
+   "from": "krip",
    "type": "sibling_of",
    "to": "kripi",
    "source": "mahabharata-menon",
@@ -4037,26 +4594,30 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.51)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
   {
-   "from": "sanjaya",
+   "from": "sanjay",
    "type": "serves",
-   "to": "dhritarashtra",
+   "to": "dhritarashtr",
    "source": "mahabharata-menon",
-   "location": "Introduction, Dhritarashtra's lament (pdf p.36)",
+   "location": "Introduction, Dhritarashtr's lament (pdf p.36)",
    "confidence": "medium",
    "note": "Reports the war to him",
    "checked_in": [
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Dhritarashtra's lament (pdf p.36)"
+     "location": "Introduction, Dhritarashtr's lament (pdf p.36)"
     }
    ]
   },
   {
-   "from": "bhishma",
+   "from": "bhishm",
    "type": "helped",
    "to": "shantanu",
    "source": "mahabharata-menon",
@@ -4067,13 +4628,17 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 95 (pdf p.391-392)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ]
   },
   {
-   "from": "vidura",
+   "from": "vidur",
    "type": "helped",
-   "to": "dhritarashtra",
+   "to": "dhritarashtr",
    "source": "mahabharata-menon",
    "location": "Introduction, summary of the Parvas (pdf p.55)",
    "confidence": "high",
@@ -4090,13 +4655,13 @@ window.DATA = {
    "type": "helped",
    "to": "arjun",
    "source": "mahabharata-menon",
-   "location": "Introduction, Sanjaya's lament (pdf p.33)",
+   "location": "Introduction, Sanjay's lament (pdf p.33)",
    "confidence": "high",
    "note": "Charioteer and counsellor",
    "checked_in": [
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.33)"
+     "location": "Introduction, Sanjay's lament (pdf p.33)"
     },
     {
      "source": "mahabharata-menon",
@@ -4107,49 +4672,53 @@ window.DATA = {
   {
    "from": "arjun",
    "type": "killed",
-   "to": "jayadratha",
+   "to": "jayadrath",
    "source": "mahabharata-menon",
-   "location": "Introduction, Sanjaya's lament (pdf p.34)",
+   "location": "Introduction, Sanjay's lament (pdf p.34)",
    "confidence": "high",
    "note": "Fulfils a vow made after Abhimanyu's death",
    "checked_in": [
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.34)"
+     "location": "Introduction, Sanjay's lament (pdf p.34)"
     }
    ]
   },
   {
    "from": "arjun",
    "type": "killed",
-   "to": "karna",
+   "to": "karn",
    "source": "mahabharata-menon",
-   "location": "Introduction, Sanjaya's lament (pdf p.35)",
+   "location": "Introduction, Sanjay's lament (pdf p.35)",
    "confidence": "high",
    "note": "In single combat",
    "checked_in": [
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.35)"
+     "location": "Introduction, Sanjay's lament (pdf p.35)"
     },
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.53)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Karna Parva, Section 5"
     }
    ]
   },
   {
    "from": "bhim",
    "type": "killed",
-   "to": "dushasana",
+   "to": "dushasan",
    "source": "mahabharata-menon",
-   "location": "Introduction, Sanjaya's lament (pdf p.35)",
+   "location": "Introduction, Sanjay's lament (pdf p.35)",
    "confidence": "high",
    "note": "Tears open his chest and drinks his blood, keeping a vow",
    "checked_in": [
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.35)"
+     "location": "Introduction, Sanjay's lament (pdf p.35)"
     },
     {
      "source": "mahabharata-menon",
@@ -4160,11 +4729,11 @@ window.DATA = {
   {
    "from": "bhim",
    "type": "killed",
-   "to": "duryodhana",
+   "to": "duryodhan",
    "source": "mahabharata-menon",
    "location": "Introduction, summary of the Parvas (pdf p.53)",
    "confidence": "medium",
-   "note": "Breaks his thighs in a mace duel; Duryodhana is left to die of the wound",
+   "note": "Breaks his thighs in a mace duel; Duryodhan is left to die of the wound",
    "checked_in": [
     {
      "source": "mahabharata-menon",
@@ -4173,30 +4742,30 @@ window.DATA = {
    ]
   },
   {
-   "from": "dhrishtadyumna",
+   "from": "dhrishtadyumn",
    "type": "killed",
-   "to": "drona",
+   "to": "dron",
    "source": "mahabharata-menon",
-   "location": "Introduction, Sanjaya's lament (pdf p.34)",
+   "location": "Introduction, Sanjay's lament (pdf p.34)",
    "confidence": "high",
    "checked_in": [
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.34)"
+     "location": "Introduction, Sanjay's lament (pdf p.34)"
     }
    ]
   },
   {
-   "from": "sahadeva",
+   "from": "sahdev",
    "type": "killed",
    "to": "shakuni",
    "source": "mahabharata-menon",
-   "location": "Introduction, Sanjaya's lament (pdf p.35)",
+   "location": "Introduction, Sanjay's lament (pdf p.35)",
    "confidence": "high",
    "checked_in": [
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.35)"
+     "location": "Introduction, Sanjay's lament (pdf p.35)"
     },
     {
      "source": "mahabharata-menon",
@@ -4205,16 +4774,16 @@ window.DATA = {
    ]
   },
   {
-   "from": "yudhishthira",
+   "from": "yudhishthir",
    "type": "killed",
    "to": "shalya",
    "source": "mahabharata-menon",
-   "location": "Introduction, Sanjaya's lament (pdf p.35)",
+   "location": "Introduction, Sanjay's lament (pdf p.35)",
    "confidence": "high",
    "checked_in": [
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.35)"
+     "location": "Introduction, Sanjay's lament (pdf p.35)"
     },
     {
      "source": "mahabharata-menon",
@@ -4223,28 +4792,28 @@ window.DATA = {
    ]
   },
   {
-   "from": "karna",
+   "from": "karn",
    "type": "killed",
-   "to": "ghatotkacha",
+   "to": "ghatotkach",
    "source": "mahabharata-menon",
-   "location": "Introduction, Sanjaya's lament (pdf p.34)",
+   "location": "Introduction, Sanjay's lament (pdf p.34)",
    "confidence": "medium",
-   "note": "Uses Indra's Sakti on him; the text lists Ghatotkacha's death in the Drona Parva",
+   "note": "Uses Indra's Sakti on him; the text lists Ghatotkach's death in the Dron Parva",
    "checked_in": [
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.34)"
+     "location": "Introduction, Sanjay's lament (pdf p.34)"
     }
    ]
   },
   {
    "from": "ashwatthama",
    "type": "killed",
-   "to": "dhrishtadyumna",
+   "to": "dhrishtadyumn",
    "source": "mahabharata-menon",
    "location": "Introduction, summary of the Parvas (pdf p.54)",
    "confidence": "high",
-   "note": "With Kripa and Kritavarma, in the night attack on the sleeping camp",
+   "note": "With Krip and Kritavarma, in the night attack on the sleeping camp",
    "checked_in": [
     {
      "source": "mahabharata-menon",
@@ -4253,9 +4822,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "karna",
+   "from": "karn",
    "type": "ally_of",
-   "to": "duryodhana",
+   "to": "duryodhan",
    "source": "mahabharata-menon",
    "location": "Sambhava Parva, Canto 138 (pdf p.553)",
    "confidence": "high",
@@ -4269,7 +4838,7 @@ window.DATA = {
   {
    "from": "shalya",
    "type": "serves",
-   "to": "karna",
+   "to": "karn",
    "source": "mahabharata-menon",
    "location": "Senodyoga Parva, Canto 8 (pdf p.2227)",
    "confidence": "high",
@@ -4282,11 +4851,15 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.53)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Udyoga Parva, Section 18"
     }
    ]
   },
   {
-   "from": "jayadratha",
+   "from": "jayadrath",
    "type": "abducted",
    "to": "draupadi",
    "source": "mahabharata-menon",
@@ -4304,34 +4877,34 @@ window.DATA = {
    "type": "ally_of",
    "to": "krishna",
    "source": "mahabharata-menon",
-   "location": "Introduction, Sanjaya's lament (pdf p.33)",
+   "location": "Introduction, Sanjay's lament (pdf p.33)",
    "confidence": "high",
    "checked_in": [
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.33)"
+     "location": "Introduction, Sanjay's lament (pdf p.33)"
     }
    ]
   },
   {
-   "from": "bhishma",
+   "from": "bhishm",
    "type": "enemy_of",
    "to": "arjun",
    "source": "mahabharata-menon",
-   "location": "Introduction, Sanjaya's lament (pdf p.33)",
+   "location": "Introduction, Sanjay's lament (pdf p.33)",
    "confidence": "medium",
-   "note": "On opposing sides in the war; Arjun fells him with Shikhandin before him",
+   "note": "On opposing sides in the war; Arjun fells him with Shikhandi before him",
    "checked_in": [
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.33)"
+     "location": "Introduction, Sanjay's lament (pdf p.33)"
     }
    ]
   },
   {
-   "from": "dasharatha",
+   "from": "dashrath",
    "type": "parent_of",
-   "to": "rama",
+   "to": "ram",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -4343,9 +4916,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "kausalya",
+   "from": "kaushalya",
    "type": "parent_of",
-   "to": "rama",
+   "to": "ram",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -4357,9 +4930,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "dasharatha",
+   "from": "dashrath",
    "type": "parent_of",
-   "to": "bharata",
+   "to": "bharat",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -4373,7 +4946,7 @@ window.DATA = {
   {
    "from": "kaikeyi",
    "type": "parent_of",
-   "to": "bharata",
+   "to": "bharat",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -4385,9 +4958,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "dasharatha",
+   "from": "dashrath",
    "type": "parent_of",
-   "to": "lakshmana",
+   "to": "lakshman",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -4401,7 +4974,7 @@ window.DATA = {
   {
    "from": "sumitra",
    "type": "parent_of",
-   "to": "lakshmana",
+   "to": "lakshman",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -4413,9 +4986,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "dasharatha",
+   "from": "dashrath",
    "type": "parent_of",
-   "to": "shatrughna",
+   "to": "shatrughn",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -4429,7 +5002,7 @@ window.DATA = {
   {
    "from": "sumitra",
    "type": "parent_of",
-   "to": "shatrughna",
+   "to": "shatrughn",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -4441,9 +5014,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "dasharatha",
+   "from": "dashrath",
    "type": "spouse_of",
-   "to": "kausalya",
+   "to": "kaushalya",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -4455,7 +5028,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "dasharatha",
+   "from": "dashrath",
    "type": "spouse_of",
    "to": "kaikeyi",
    "source": "valmiki",
@@ -4469,7 +5042,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "dasharatha",
+   "from": "dashrath",
    "type": "spouse_of",
    "to": "sumitra",
    "source": "valmiki",
@@ -4483,9 +5056,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "rama",
+   "from": "ram",
    "type": "sibling_of",
-   "to": "lakshmana",
+   "to": "lakshman",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -4497,9 +5070,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "rama",
+   "from": "ram",
    "type": "sibling_of",
-   "to": "bharata",
+   "to": "bharat",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -4511,9 +5084,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "rama",
+   "from": "ram",
    "type": "sibling_of",
-   "to": "shatrughna",
+   "to": "shatrughn",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -4525,9 +5098,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "bharata",
+   "from": "bharat",
    "type": "sibling_of",
-   "to": "shatrughna",
+   "to": "shatrughn",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -4539,9 +5112,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "lakshmana",
+   "from": "lakshman",
    "type": "sibling_of",
-   "to": "shatrughna",
+   "to": "shatrughn",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -4554,9 +5127,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "bharata",
+   "from": "bharat",
    "type": "sibling_of",
-   "to": "lakshmana",
+   "to": "lakshman",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -4582,7 +5155,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "rama",
+   "from": "ram",
    "type": "spouse_of",
    "to": "sita",
    "source": "valmiki",
@@ -4596,7 +5169,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "lakshmana",
+   "from": "lakshman",
    "type": "spouse_of",
    "to": "urmila",
    "source": "valmiki",
@@ -4610,9 +5183,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "rama",
+   "from": "ram",
    "type": "parent_of",
-   "to": "lava",
+   "to": "lav",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
@@ -4627,7 +5200,7 @@ window.DATA = {
   {
    "from": "sita",
    "type": "parent_of",
-   "to": "lava",
+   "to": "lav",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
@@ -4639,9 +5212,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "rama",
+   "from": "ram",
    "type": "parent_of",
-   "to": "kusha",
+   "to": "kush",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
@@ -4655,7 +5228,7 @@ window.DATA = {
   {
    "from": "sita",
    "type": "parent_of",
-   "to": "kusha",
+   "to": "kush",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
@@ -4667,9 +5240,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "lava",
+   "from": "lav",
    "type": "sibling_of",
-   "to": "kusha",
+   "to": "kush",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
@@ -4682,7 +5255,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "janaka",
+   "from": "janak",
    "type": "parent_of",
    "to": "sita",
    "source": "valmiki",
@@ -4697,7 +5270,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "janaka",
+   "from": "janak",
    "type": "parent_of",
    "to": "urmila",
    "source": "valmiki",
@@ -4725,7 +5298,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "janaka",
+   "from": "janak",
    "type": "rules",
    "to": "mithila",
    "source": "valmiki",
@@ -4739,7 +5312,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "dasharatha",
+   "from": "dashrath",
    "type": "rules",
    "to": "ayodhya",
    "source": "valmiki",
@@ -4753,7 +5326,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "rama",
+   "from": "ram",
    "type": "rules",
    "to": "ayodhya",
    "source": "valmiki",
@@ -4769,11 +5342,11 @@ window.DATA = {
   {
    "from": "vishnu",
    "type": "avatar_of",
-   "to": "rama",
+   "to": "ram",
    "source": "valmiki",
    "location": "Bala, Uttara",
    "confidence": "high",
-   "note": "Rama is called Vishnu's avatar in the Bala and Uttara kandas, which many scholars treat as later additions. Core kandas portray him as a human hero.",
+   "note": "Ram is called Vishnu's avatar in the Bala and Uttara kandas, which many scholars treat as later additions. Core kandas portray him as a human hero.",
    "checked_in": [
     {
      "source": "mahabharata-menon",
@@ -4800,9 +5373,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "shesha",
+   "from": "shesh",
    "type": "avatar_of",
-   "to": "lakshmana",
+   "to": "lakshman",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "medium",
@@ -4816,7 +5389,7 @@ window.DATA = {
   {
    "from": "vishnu",
    "type": "avatar_of",
-   "to": "parashurama",
+   "to": "parshuram",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -4838,7 +5411,7 @@ window.DATA = {
   {
    "from": "surya",
    "type": "parent_of",
-   "to": "sugriva",
+   "to": "sugriv",
    "source": "valmiki",
    "location": "Bala, Kishkindha",
    "confidence": "high",
@@ -4896,9 +5469,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "vashishtha",
+   "from": "vashishth",
    "type": "teacher_of",
-   "to": "rama",
+   "to": "ram",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -4910,9 +5483,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "vishvamitra",
+   "from": "vishwamitr",
    "type": "teacher_of",
-   "to": "rama",
+   "to": "ram",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -4929,17 +5502,17 @@ window.DATA = {
    ]
   },
   {
-   "from": "vishvamitra",
+   "from": "vishwamitr",
    "type": "teacher_of",
-   "to": "lakshmana",
+   "to": "lakshman",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high"
   },
   {
-   "from": "rishyasringa",
+   "from": "rishyashring",
    "type": "helped",
-   "to": "dasharatha",
+   "to": "dashrath",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -4952,7 +5525,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "gautama",
+   "from": "gautam",
    "type": "spouse_of",
    "to": "ahalya",
    "source": "valmiki",
@@ -4970,7 +5543,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "gautama",
+   "from": "gautam",
    "type": "cursed",
    "to": "ahalya",
    "source": "valmiki",
@@ -4988,7 +5561,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "rama",
+   "from": "ram",
    "type": "helped",
    "to": "ahalya",
    "source": "valmiki",
@@ -5009,7 +5582,7 @@ window.DATA = {
   {
    "from": "agastya",
    "type": "helped",
-   "to": "rama",
+   "to": "ram",
    "source": "valmiki",
    "location": "Aranya, Yuddha",
    "confidence": "high",
@@ -5023,7 +5596,7 @@ window.DATA = {
   {
    "from": "valmiki",
    "type": "teacher_of",
-   "to": "lava",
+   "to": "lav",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
@@ -5037,7 +5610,7 @@ window.DATA = {
   {
    "from": "valmiki",
    "type": "teacher_of",
-   "to": "kusha",
+   "to": "kush",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
@@ -5064,9 +5637,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "rama",
+   "from": "ram",
    "type": "ally_of",
-   "to": "guha",
+   "to": "guh",
    "source": "valmiki",
    "location": "Ayodhya",
    "confidence": "high",
@@ -5078,7 +5651,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "rama",
+   "from": "ram",
    "type": "helped",
    "to": "shabari",
    "source": "valmiki",
@@ -5094,7 +5667,7 @@ window.DATA = {
   {
    "from": "shabari",
    "type": "helped",
-   "to": "rama",
+   "to": "ram",
    "source": "valmiki",
    "location": "Aranya",
    "confidence": "high",
@@ -5109,7 +5682,7 @@ window.DATA = {
   {
    "from": "vali",
    "type": "sibling_of",
-   "to": "sugriva",
+   "to": "sugriv",
    "source": "valmiki",
    "location": "Kishkindha",
    "confidence": "high",
@@ -5137,7 +5710,7 @@ window.DATA = {
   {
    "from": "vali",
    "type": "parent_of",
-   "to": "angada",
+   "to": "angad",
    "source": "valmiki",
    "location": "Kishkindha",
    "confidence": "high",
@@ -5151,7 +5724,7 @@ window.DATA = {
   {
    "from": "tara",
    "type": "parent_of",
-   "to": "angada",
+   "to": "angad",
    "source": "valmiki",
    "location": "Kishkindha",
    "confidence": "high",
@@ -5163,7 +5736,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "sugriva",
+   "from": "sugriv",
    "type": "spouse_of",
    "to": "tara",
    "source": "valmiki",
@@ -5264,7 +5837,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "sugriva",
+   "from": "sugriv",
    "type": "rules",
    "to": "kishkindha",
    "source": "valmiki",
@@ -5278,7 +5851,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "rama",
+   "from": "ram",
    "type": "killed",
    "to": "vali",
    "source": "valmiki",
@@ -5292,9 +5865,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "rama",
+   "from": "ram",
    "type": "ally_of",
-   "to": "sugriva",
+   "to": "sugriv",
    "source": "valmiki",
    "location": "Kishkindha",
    "confidence": "high",
@@ -5308,7 +5881,7 @@ window.DATA = {
   {
    "from": "hanuman",
    "type": "serves",
-   "to": "sugriva",
+   "to": "sugriv",
    "source": "valmiki",
    "location": "Kishkindha",
    "confidence": "high",
@@ -5322,7 +5895,7 @@ window.DATA = {
   {
    "from": "hanuman",
    "type": "serves",
-   "to": "rama",
+   "to": "ram",
    "source": "valmiki",
    "location": "Kishkindha, Sundara, Yuddha",
    "confidence": "high",
@@ -5351,7 +5924,7 @@ window.DATA = {
   {
    "from": "jambavan",
    "type": "ally_of",
-   "to": "rama",
+   "to": "ram",
    "source": "valmiki",
    "location": "Kishkindha, Yuddha",
    "confidence": "high",
@@ -5363,9 +5936,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "nala",
+   "from": "nal",
    "type": "helped",
-   "to": "rama",
+   "to": "ram",
    "source": "valmiki",
    "location": "Yuddha",
    "confidence": "high",
@@ -5378,13 +5951,13 @@ window.DATA = {
    ]
   },
   {
-   "from": "angada",
+   "from": "angad",
    "type": "serves",
-   "to": "rama",
+   "to": "ram",
    "source": "valmiki",
    "location": "Yuddha",
    "confidence": "high",
-   "note": "Envoy to Ravana",
+   "note": "Envoy to Ravan",
    "checked_in": [
     {
      "source": "mahabharata-menon",
@@ -5409,7 +5982,7 @@ window.DATA = {
   {
    "from": "sampati",
    "type": "helped",
-   "to": "rama",
+   "to": "ram",
    "source": "valmiki",
    "location": "Kishkindha",
    "confidence": "high",
@@ -5424,7 +5997,7 @@ window.DATA = {
   {
    "from": "jatayu",
    "type": "ally_of",
-   "to": "dasharatha",
+   "to": "dashrath",
    "source": "valmiki",
    "location": "Aranya",
    "confidence": "high",
@@ -5442,7 +6015,7 @@ window.DATA = {
    "source": "valmiki",
    "location": "Aranya",
    "confidence": "high",
-   "note": "Fights Ravana during the abduction",
+   "note": "Fights Ravan during the abduction",
    "checked_in": [
     {
      "source": "mahabharata-menon",
@@ -5451,9 +6024,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "kabandha",
+   "from": "kabandh",
    "type": "helped",
-   "to": "rama",
+   "to": "ram",
    "source": "valmiki",
    "location": "Aranya",
    "confidence": "high",
@@ -5467,7 +6040,7 @@ window.DATA = {
   {
    "from": "vishrava",
    "type": "parent_of",
-   "to": "ravana",
+   "to": "ravan",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
@@ -5481,7 +6054,7 @@ window.DATA = {
   {
    "from": "kaikasi",
    "type": "parent_of",
-   "to": "ravana",
+   "to": "ravan",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
@@ -5495,7 +6068,7 @@ window.DATA = {
   {
    "from": "vishrava",
    "type": "parent_of",
-   "to": "kumbhakarna",
+   "to": "kumbhkaran",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
@@ -5509,7 +6082,7 @@ window.DATA = {
   {
    "from": "kaikasi",
    "type": "parent_of",
-   "to": "kumbhakarna",
+   "to": "kumbhkaran",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
@@ -5523,7 +6096,7 @@ window.DATA = {
   {
    "from": "vishrava",
    "type": "parent_of",
-   "to": "vibhishana",
+   "to": "vibhishan",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
@@ -5537,7 +6110,7 @@ window.DATA = {
   {
    "from": "kaikasi",
    "type": "parent_of",
-   "to": "vibhishana",
+   "to": "vibhishan",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
@@ -5579,7 +6152,7 @@ window.DATA = {
   {
    "from": "vishrava",
    "type": "parent_of",
-   "to": "kubera",
+   "to": "kuber",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
@@ -5605,9 +6178,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "ravana",
+   "from": "ravan",
    "type": "sibling_of",
-   "to": "kumbhakarna",
+   "to": "kumbhkaran",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
@@ -5619,9 +6192,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "ravana",
+   "from": "ravan",
    "type": "sibling_of",
-   "to": "vibhishana",
+   "to": "vibhishan",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
@@ -5633,7 +6206,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "ravana",
+   "from": "ravan",
    "type": "sibling_of",
    "to": "shurpanakha",
    "source": "valmiki",
@@ -5647,9 +6220,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "kumbhakarna",
+   "from": "kumbhkaran",
    "type": "sibling_of",
-   "to": "vibhishana",
+   "to": "vibhishan",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
@@ -5661,9 +6234,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "ravana",
+   "from": "ravan",
    "type": "sibling_of",
-   "to": "kubera",
+   "to": "kuber",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
@@ -5680,7 +6253,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "ravana",
+   "from": "ravan",
    "type": "spouse_of",
    "to": "mandodari",
    "source": "valmiki",
@@ -5694,7 +6267,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "ravana",
+   "from": "ravan",
    "type": "parent_of",
    "to": "indrajit",
    "source": "valmiki",
@@ -5722,7 +6295,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "ravana",
+   "from": "ravan",
    "type": "rules",
    "to": "lanka",
    "source": "valmiki",
@@ -5736,13 +6309,13 @@ window.DATA = {
    ]
   },
   {
-   "from": "kubera",
+   "from": "kuber",
    "type": "rules",
    "to": "lanka",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
-   "note": "Ruled before Ravana seized it",
+   "note": "Ruled before Ravan seized it",
    "checked_in": [
     {
      "source": "mahabharata-menon",
@@ -5751,7 +6324,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "vibhishana",
+   "from": "vibhishan",
    "type": "rules",
    "to": "lanka",
    "source": "valmiki",
@@ -5766,9 +6339,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "vibhishana",
+   "from": "vibhishan",
    "type": "ally_of",
-   "to": "rama",
+   "to": "ram",
    "source": "valmiki",
    "location": "Yuddha",
    "confidence": "high",
@@ -5782,7 +6355,7 @@ window.DATA = {
   {
    "from": "brahma",
    "type": "helped",
-   "to": "ravana",
+   "to": "ravan",
    "source": "valmiki",
    "location": "Uttara",
    "confidence": "high",
@@ -5795,9 +6368,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "ravana",
+   "from": "ravan",
    "type": "enemy_of",
-   "to": "rama",
+   "to": "ram",
    "source": "valmiki",
    "location": "Aranya, Yuddha",
    "confidence": "high",
@@ -5809,9 +6382,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "rama",
+   "from": "ram",
    "type": "killed",
-   "to": "ravana",
+   "to": "ravan",
    "source": "valmiki",
    "location": "Yuddha",
    "confidence": "high",
@@ -5823,9 +6396,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "rama",
+   "from": "ram",
    "type": "killed",
-   "to": "kumbhakarna",
+   "to": "kumbhkaran",
    "source": "valmiki",
    "location": "Yuddha",
    "confidence": "high",
@@ -5836,10 +6409,10 @@ window.DATA = {
     }
    ],
    "variant": true,
-   "note": "In the Mahabharata version Lakshmana kills him instead"
+   "note": "In the Mahabharata version Lakshman kills him instead"
   },
   {
-   "from": "lakshmana",
+   "from": "lakshman",
    "type": "killed",
    "to": "indrajit",
    "source": "valmiki",
@@ -5853,9 +6426,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "rama",
+   "from": "ram",
    "type": "killed",
-   "to": "tataka",
+   "to": "tadka",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -5867,9 +6440,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "rama",
+   "from": "ram",
    "type": "killed",
-   "to": "marica",
+   "to": "marich",
    "source": "valmiki",
    "location": "Aranya",
    "confidence": "high",
@@ -5881,9 +6454,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "tataka",
+   "from": "tadka",
    "type": "parent_of",
-   "to": "marica",
+   "to": "marich",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -5895,7 +6468,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "lakshmana",
+   "from": "lakshman",
    "type": "enemy_of",
    "to": "shurpanakha",
    "source": "valmiki",
@@ -5910,9 +6483,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "marica",
+   "from": "marich",
    "type": "serves",
-   "to": "ravana",
+   "to": "ravan",
    "source": "valmiki",
    "location": "Aranya",
    "confidence": "high",
@@ -5924,7 +6497,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "ravana",
+   "from": "ravan",
    "type": "abducted",
    "to": "sita",
    "source": "valmiki",
@@ -5938,9 +6511,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "vishvamitra",
+   "from": "vishwamitr",
    "type": "helped",
-   "to": "rama",
+   "to": "ram",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "high",
@@ -5952,9 +6525,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "parashurama",
+   "from": "parshuram",
    "type": "enemy_of",
-   "to": "rama",
+   "to": "ram",
    "source": "valmiki",
    "location": "Bala",
    "confidence": "medium",
@@ -5971,7 +6544,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "gautama",
+   "from": "gautam",
    "type": "cursed",
    "to": "indra",
    "source": "valmiki",
@@ -5991,7 +6564,7 @@ window.DATA = {
   {
    "from": "pushpotkata",
    "type": "parent_of",
-   "to": "ravana",
+   "to": "ravan",
    "source": "mahabharata-menon",
    "location": "Ramopakhyana Parva, Canto 273 (pdf p.1896)",
    "confidence": "high",
@@ -6007,7 +6580,7 @@ window.DATA = {
   {
    "from": "pushpotkata",
    "type": "parent_of",
-   "to": "kumbhakarna",
+   "to": "kumbhkaran",
    "source": "mahabharata-menon",
    "location": "Ramopakhyana Parva, Canto 273 (pdf p.1896)",
    "confidence": "high",
@@ -6022,7 +6595,7 @@ window.DATA = {
   {
    "from": "malini",
    "type": "parent_of",
-   "to": "vibhishana",
+   "to": "vibhishan",
    "source": "mahabharata-menon",
    "location": "Ramopakhyana Parva, Canto 273 (pdf p.1896)",
    "confidence": "high",
@@ -6037,7 +6610,7 @@ window.DATA = {
   {
    "from": "raka",
    "type": "parent_of",
-   "to": "khara",
+   "to": "khar",
    "source": "mahabharata-menon",
    "location": "Ramopakhyana Parva, Canto 273 (pdf p.1896)",
    "confidence": "high",
@@ -6067,7 +6640,7 @@ window.DATA = {
   {
    "from": "vishrava",
    "type": "parent_of",
-   "to": "khara",
+   "to": "khar",
    "source": "mahabharata-menon",
    "location": "Ramopakhyana Parva, Canto 273 (pdf p.1896)",
    "confidence": "high",
@@ -6079,7 +6652,7 @@ window.DATA = {
    ]
   },
   {
-   "from": "khara",
+   "from": "khar",
    "type": "sibling_of",
    "to": "shurpanakha",
    "source": "mahabharata-menon",
@@ -6094,9 +6667,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "rama",
+   "from": "ram",
    "type": "killed",
-   "to": "khara",
+   "to": "khar",
    "source": "mahabharata-menon",
    "location": "Ramopakhyana Parva, Canto 272 (pdf p.1903)",
    "confidence": "high",
@@ -6108,14 +6681,14 @@ window.DATA = {
    ]
   },
   {
-   "from": "lakshmana",
+   "from": "lakshman",
    "type": "killed",
-   "to": "kumbhakarna",
+   "to": "kumbhkaran",
    "source": "mahabharata-menon",
    "location": "Ramopakhyana Parva, Canto 285 (pdf p.1935)",
    "confidence": "high",
    "variant": true,
-   "note": "With a Brahmastra. The Valmiki tradition has Rama kill him (not checked here)",
+   "note": "With a Brahmastra. The Valmiki tradition has Ram kill him (not checked here)",
    "checked_in": [
     {
      "source": "mahabharata-menon",
@@ -6124,9 +6697,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "kubera",
+   "from": "kuber",
    "type": "cursed",
-   "to": "ravana",
+   "to": "ravan",
    "source": "mahabharata-menon",
    "location": "Ramopakhyana Parva, Canto 274 (pdf p.1898)",
    "confidence": "high",
@@ -6139,9 +6712,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "kubera",
+   "from": "kuber",
    "type": "parent_of",
-   "to": "nalakubara",
+   "to": "nalkuber",
    "source": "mahabharata-menon",
    "location": "Ramopakhyana Parva, Canto 272 (pdf p.1895)",
    "confidence": "high",
@@ -6153,9 +6726,9 @@ window.DATA = {
    ]
   },
   {
-   "from": "nalakubara",
+   "from": "nalkuber",
    "type": "cursed",
-   "to": "ravana",
+   "to": "ravan",
    "source": "mahabharata-menon",
    "location": "Ramopakhyana Parva, Canto 278 (pdf p.1915)",
    "confidence": "high",
@@ -6198,11 +6771,11 @@ window.DATA = {
   {
    "from": "avindhya",
    "type": "serves",
-   "to": "ravana",
+   "to": "ravan",
    "source": "mahabharata-menon",
    "location": "Ramopakhyana Parva, Canto 287 (pdf p.1939)",
    "confidence": "high",
-   "note": "Minister, but wishes Rama well",
+   "note": "Minister, but wishes Ram well",
    "checked_in": [
     {
      "source": "mahabharata-menon",
@@ -6228,14 +6801,14 @@ window.DATA = {
  ],
  "stories": [
   {
-   "id": "bhishma-vow",
-   "title": "Shantanu, Ganga and Bhishma's vow",
+   "id": "bhishm-vow",
+   "title": "Shantanu, Ganga and Bhishm's vow",
    "kanda": "Sambhava Parva",
-   "summary": "Shantanu marries Ganga, who bears Devavrata and then leaves him. Devavrata, later called Bhishma for his solemn vow, helps his father marry Satyavati.",
+   "summary": "Shantanu marries Ganga, who bears Devavrata and then leaves him. Devavrata, later called Bhishm for his solemn vow, helps his father marry Satyavati.",
    "characters": [
     "shantanu",
     "ganga",
-    "bhishma",
+    "bhishm",
     "satyavati"
    ],
    "source": "mahabharata-menon",
@@ -6248,17 +6821,17 @@ window.DATA = {
    "status": "reviewed"
   },
   {
-   "id": "vyasa-widows",
-   "title": "Vyasa fathers the heirs",
+   "id": "vyas-widows",
+   "title": "Vyas fathers the heirs",
    "kanda": "Sambhava Parva",
-   "summary": "After Vichitravirya's death Satyavati asks Vyasa to father heirs on his widows. Ambika bears the blind Dhritarashtra, and Ambalika, who turns pale at the sight of Vyasa, bears Pandu.",
+   "summary": "After Vichitravirya's death Satyavati asks Vyas to father heirs on his widows. Ambika bears the blind Dhritarashtr, and Ambalika, who turns pale at the sight of Vyas, bears Pandu.",
    "characters": [
     "satyavati",
-    "vyasa",
+    "vyas",
     "vichitravirya",
     "ambika",
     "ambalika",
-    "dhritarashtra",
+    "dhritarashtr",
     "pandu"
    ],
    "source": "mahabharata-menon",
@@ -6274,7 +6847,7 @@ window.DATA = {
    "id": "pandavas-birth",
    "title": "The birth of the Pandavas and the death of Pandu",
    "kanda": "Sambhava Parva",
-   "summary": "Under a curse, Pandu asks Kunti to bear sons by gods. She bears Yudhishthira by Dharma, Bhim by Vayu and Arjun by Indra, and Madri bears the twins by the Ashwins. Pandu dies when he embraces Madri, and Madri burns herself on his pyre.",
+   "summary": "Under a curse, Pandu asks Kunti to bear sons by gods. She bears Yudhishthir by Dharma, Bhim by Vayu and Arjun by Indra, and Madri bears the twins by the Ashwins. Pandu dies when he embraces Madri, and Madri burns herself on his pyre.",
    "characters": [
     "pandu",
     "kunti",
@@ -6283,31 +6856,35 @@ window.DATA = {
     "vayu",
     "indra",
     "ashwins",
-    "yudhishthira",
+    "yudhishthir",
     "bhim",
     "arjun",
-    "nakula",
-    "sahadeva"
+    "nakul",
+    "sahdev"
    ],
    "source": "mahabharata-menon",
    "checked_in": [
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 95 (pdf p.391-392)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 95"
     }
    ],
    "status": "reviewed"
   },
   {
-   "id": "karna-secret",
-   "title": "Karna's secret birth",
+   "id": "karn-secret",
+   "title": "Karn's secret birth",
    "kanda": "Sambhava Parva and Stri Parva",
-   "summary": "Kunti, still a maiden, bears Karna to the sun-god Surya, born with natural armour and earrings. Raised as a charioteer's son, he stands with Duryodhana. Only after the war does Kunti reveal that he was her son.",
+   "summary": "Kunti, still a maiden, bears Karn to the sun-god Surya, born with natural armour and earrings. Raised as a charioteer's son, he stands with Duryodhan. Only after the war does Kunti reveal that he was her son.",
    "characters": [
     "kunti",
     "surya",
-    "karna",
-    "duryodhana",
+    "karn",
+    "duryodhan",
     "arjun"
    ],
    "source": "mahabharata-menon",
@@ -6331,17 +6908,17 @@ window.DATA = {
    "id": "draupadi-wedding",
    "title": "Draupadi and her five husbands",
    "kanda": "Adi Parva",
-   "summary": "Draupadi and her brother Dhrishtadyumna come from Drupada's sacrificial fire. Drupada is horrified to learn she will marry five husbands, and Vyasa tells him the story of the five Indras to explain it.",
+   "summary": "Draupadi and her brother Dhrishtadyumn come from Drupad's sacrificial fire. Drupad is horrified to learn she will marry five husbands, and Vyas tells him the story of the five Indras to explain it.",
    "characters": [
-    "drupada",
+    "drupad",
     "draupadi",
-    "dhrishtadyumna",
-    "vyasa",
-    "yudhishthira",
+    "dhrishtadyumn",
+    "vyas",
+    "yudhishthir",
     "bhim",
     "arjun",
-    "nakula",
-    "sahadeva"
+    "nakul",
+    "sahdev"
    ],
    "source": "mahabharata-menon",
    "checked_in": [
@@ -6352,22 +6929,30 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.46-47)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 63"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Adi Parva, Section 2"
     }
    ],
    "status": "reviewed"
   },
   {
-   "id": "jayadratha-abduction",
-   "title": "Jayadratha abducts Draupadi",
+   "id": "jayadrath-abduction",
+   "title": "Jayadrath abducts Draupadi",
    "kanda": "Vana Parva",
-   "summary": "Jayadratha, king of Sindhu, abducts Draupadi from the Pandavas' hermitage. The Pandavas defeat him and rescue her, and he goes home shamed with his head shaved. Yudhishthira asks the sage Markandeya whether anyone has suffered as he has, and Markandeya answers with the story of Rama.",
+   "summary": "Jayadrath, king of Sindhu, abducts Draupadi from the Pandavas' hermitage. The Pandavas defeat him and rescue her, and he goes home shamed with his head shaved. Yudhishthir asks the sage Markandeya whether anyone has suffered as he has, and Markandeya answers with the story of Ram.",
    "characters": [
-    "jayadratha",
+    "jayadrath",
     "draupadi",
-    "yudhishthira",
+    "yudhishthir",
     "bhim",
     "arjun",
-    "rama",
+    "ram",
     "sita"
    ],
    "source": "mahabharata-menon",
@@ -6384,22 +6969,22 @@ window.DATA = {
    "status": "reviewed"
   },
   {
-   "id": "bhishma-falls",
-   "title": "The fall of Bhishma",
+   "id": "bhishm-falls",
+   "title": "The fall of Bhishm",
    "kanda": "Bhishma Parva",
-   "summary": "Bhishma tells the Pandavas how he can be killed. Arjun places Shikhandin before him and pierces him with a storm of arrows, and Bhishma rests upon a bed made of arrows. From it he later teaches Yudhishthira the dharma of kings.",
+   "summary": "Bhishm tells the Pandavas how he can be killed. Arjun places Shikhandi before him and pierces him with a storm of arrows, and Bhishm rests upon a bed made of arrows. From it he later teaches Yudhishthir the dharma of kings.",
    "characters": [
-    "bhishma",
+    "bhishm",
     "arjun",
-    "shikhandin",
-    "yudhishthira",
+    "shikhandi",
+    "yudhishthir",
     "krishna"
    ],
    "source": "mahabharata-menon",
    "checked_in": [
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.33)"
+     "location": "Introduction, Sanjay's lament (pdf p.33)"
     },
     {
      "source": "mahabharata-menon",
@@ -6412,35 +6997,39 @@ window.DATA = {
    "id": "abhimanyu-chakravyuha",
    "title": "Abhimanyu in the chakravyuha",
    "kanda": "Drona Parva",
-   "summary": "The Pandava forces press on the chakravyuha made by Drona. Abhimanyu breaks in alone, is surrounded by the Kaurava maharathas and killed. Arjun then vows to kill Jayadratha, and does.",
+   "summary": "The Pandava forces press on the chakravyuha made by Dron. Abhimanyu breaks in alone, is surrounded by the Kaurava maharathas and killed. Arjun then vows to kill Jayadrath, and does.",
    "characters": [
     "abhimanyu",
-    "drona",
+    "dron",
     "arjun",
-    "jayadratha",
+    "jayadrath",
     "subhadra"
    ],
    "source": "mahabharata-menon",
    "checked_in": [
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.34)"
+     "location": "Introduction, Sanjay's lament (pdf p.34)"
     },
     {
      "source": "mahabharata-menon",
      "location": "Abhimanyu-Vadha Parva, Canto 32 (pdf p.3385)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Drona Parva, Section 31"
     }
    ],
    "status": "reviewed"
   },
   {
-   "id": "karna-falls",
-   "title": "Karna, Ghatotkacha and Arjun",
+   "id": "karn-falls",
+   "title": "Karn, Ghatotkach and Arjun",
    "kanda": "Drona and Karna Parvas",
-   "summary": "Krishna's cunning makes Karna use Indra's Sakti on the rakshasa Ghatotkacha, though it could have killed Arjun. Karna later has Bhim at his mercy and lets him go. At last Arjun kills Karna in single combat.",
+   "summary": "Krishna's cunning makes Karn use Indra's Sakti on the rakshasa Ghatotkach, though it could have killed Arjun. Karn later has Bhim at his mercy and lets him go. At last Arjun kills Karn in single combat.",
    "characters": [
-    "karna",
-    "ghatotkacha",
+    "karn",
+    "ghatotkach",
     "bhim",
     "arjun",
     "krishna"
@@ -6449,11 +7038,11 @@ window.DATA = {
    "checked_in": [
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.34)"
+     "location": "Introduction, Sanjay's lament (pdf p.34)"
     },
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.35)"
+     "location": "Introduction, Sanjay's lament (pdf p.35)"
     },
     {
      "source": "mahabharata-menon",
@@ -6466,14 +7055,14 @@ window.DATA = {
    "id": "mace-duel",
    "title": "The mace duel",
    "kanda": "Shalya Parva",
-   "summary": "With the Kaurava army destroyed, Duryodhana hides in a lake. The Pandavas taunt him out, and in a mace duel Bhim breaks his thighs while Balarama looks on.",
+   "summary": "With the Kaurava army destroyed, Duryodhan hides in a lake. The Pandavas taunt him out, and in a mace duel Bhim breaks his thighs while Balram looks on.",
    "characters": [
-    "duryodhana",
+    "duryodhan",
     "bhim",
-    "yudhishthira",
-    "balarama",
+    "yudhishthir",
+    "balram",
     "krishna",
-    "sahadeva",
+    "sahdev",
     "shakuni",
     "shalya"
    ],
@@ -6485,7 +7074,7 @@ window.DATA = {
     },
     {
      "source": "mahabharata-menon",
-     "location": "Introduction, Sanjaya's lament (pdf p.35)"
+     "location": "Introduction, Sanjay's lament (pdf p.35)"
     }
    ],
    "status": "reviewed"
@@ -6494,14 +7083,14 @@ window.DATA = {
    "id": "night-massacre",
    "title": "The night massacre",
    "kanda": "Sauptika Parva",
-   "summary": "Ashwatthama, with Kripa and Kritavarma, enters the Pandava camp at night and kills Dhrishtadyumna, the Panchalas and Draupadi's sons while they sleep. The five Pandavas and Satyaki survive because Krishna told them to sleep elsewhere. Vyasa and Krishna curse Ashwatthama.",
+   "summary": "Ashwatthama, with Krip and Kritavarma, enters the Pandava camp at night and kills Dhrishtadyumn, the Panchalas and Draupadi's sons while they sleep. The five Pandavas and Satyaki survive because Krishna told them to sleep elsewhere. Vyas and Krishna curse Ashwatthama.",
    "characters": [
     "ashwatthama",
-    "kripa",
-    "dhrishtadyumna",
+    "krip",
+    "dhrishtadyumn",
     "draupadi",
     "krishna",
-    "vyasa",
+    "vyas",
     "arjun",
     "bhim"
    ],
@@ -6518,17 +7107,17 @@ window.DATA = {
    "id": "putrakameshti",
    "title": "The sacrifice for sons",
    "kanda": "Bala",
-   "summary": "Childless Dasharatha holds a great sacrifice with Rishyasringa and Vasishtha officiating. The gods ask Vishnu to be born as his sons, and his three queens bear Rama, Bharata, Lakshmana and Shatrughna.",
+   "summary": "Childless Dashrath holds a great sacrifice with Rishyashring and Vasishtha officiating. The gods ask Vishnu to be born as his sons, and his three queens bear Ram, Bharat, Lakshman and Shatrughn.",
    "characters": [
-    "dasharatha",
-    "rishyasringa",
-    "kausalya",
+    "dashrath",
+    "rishyashring",
+    "kaushalya",
     "kaikeyi",
     "sumitra",
-    "rama",
-    "bharata",
-    "lakshmana",
-    "shatrughna"
+    "ram",
+    "bharat",
+    "lakshman",
+    "shatrughn"
    ],
    "source": "valmiki",
    "checked_in": [
@@ -6552,16 +7141,16 @@ window.DATA = {
    "status": "reviewed"
   },
   {
-   "id": "tataka-vadha",
-   "title": "Rama kills Tataka",
+   "id": "tadka-vadha",
+   "title": "Ram kills Tadka",
    "kanda": "Bala",
-   "summary": "Vishvamitra takes Rama and Lakshmana to guard his sacrifice and asks Rama to kill the Yakshini Taraka. He then gives Rama divine weapons and the mantras to withdraw them.",
+   "summary": "Vishwamitr takes Ram and Lakshman to guard his sacrifice and asks Ram to kill the Yakshini Taraka. He then gives Ram divine weapons and the mantras to withdraw them.",
    "characters": [
-    "vishvamitra",
-    "rama",
-    "lakshmana",
-    "tataka",
-    "marica"
+    "vishwamitr",
+    "ram",
+    "lakshman",
+    "tadka",
+    "marich"
    ],
    "source": "valmiki",
    "checked_in": [
@@ -6592,20 +7181,20 @@ window.DATA = {
    "id": "ahalya-redeemed",
    "title": "Ahalya freed from her curse",
    "kanda": "Bala",
-   "summary": "On the way to Mithila, Rama arrives at the abandoned hermitage of Gautama. Ahalya, cursed after Indra's trick, is freed by his presence.",
+   "summary": "On the way to Mithila, Ram arrives at the abandoned hermitage of Gautam. Ahalya, cursed after Indra's trick, is freed by his presence.",
    "characters": [
-    "rama",
-    "lakshmana",
-    "vishvamitra",
+    "ram",
+    "lakshman",
+    "vishwamitr",
     "ahalya",
-    "gautama",
+    "gautam",
     "indra"
    ],
    "source": "valmiki",
    "variants": [
     {
      "source": "valmiki",
-     "note": "Ahalya is restored by Rama's arrival and hospitality"
+     "note": "Ahalya is restored by Ram's arrival and hospitality"
     }
    ],
    "checked_in": [
@@ -6624,17 +7213,17 @@ window.DATA = {
    "id": "shiva-bow",
    "title": "The breaking of Shiva's bow",
    "kanda": "Bala",
-   "summary": "Janaka offers Sita, whom he found while ploughing, to whoever can pass the test of the great bow of the god of gods. Rama breaks it, and he and his brothers marry Sita, Urmila and Janaka's niece. Parashurama then challenges Rama, is overcome, and withdraws to Mount Mahendra.",
+   "summary": "Janak offers Sita, whom he found while ploughing, to whoever can pass the test of the great bow of the god of gods. Ram breaks it, and he and his brothers marry Sita, Urmila and Janak's niece. Parshuram then challenges Ram, is overcome, and withdraws to Mount Mahendra.",
    "characters": [
-    "janaka",
+    "janak",
     "sita",
-    "rama",
-    "lakshmana",
-    "bharata",
-    "shatrughna",
+    "ram",
+    "lakshman",
+    "bharat",
+    "shatrughn",
     "urmila",
-    "vishvamitra",
-    "parashurama"
+    "vishwamitr",
+    "parshuram"
    ],
    "source": "valmiki",
    "checked_in": [
@@ -6671,17 +7260,17 @@ window.DATA = {
   },
   {
    "id": "kaikeyi-boons",
-   "title": "Kaikeyi's two boons and Rama's exile",
+   "title": "Kaikeyi's two boons and Ram's exile",
    "kanda": "Ayodhya",
-   "summary": "Manthara turns Kaikeyi against Rama's coronation. She holds Dasharatha to an old promise and demands Rama's fourteen-year exile and Bharata's throne. Rama, Sita and Lakshmana leave for the forest, and Dasharatha dies after Rama leaves.",
+   "summary": "Manthara turns Kaikeyi against Ram's coronation. She holds Dashrath to an old promise and demands Ram's fourteen-year exile and Bharat's throne. Ram, Sita and Lakshman leave for the forest, and Dashrath dies after Ram leaves.",
    "characters": [
     "manthara",
     "kaikeyi",
-    "dasharatha",
-    "rama",
+    "dashrath",
+    "ram",
     "sita",
-    "lakshmana",
-    "bharata"
+    "lakshman",
+    "bharat"
    ],
    "source": "valmiki",
    "checked_in": [
@@ -6705,15 +7294,15 @@ window.DATA = {
    "status": "reviewed"
   },
   {
-   "id": "bharata-sandals",
-   "title": "Bharata and the sandals",
+   "id": "bharat-sandals",
+   "title": "Bharat and the sandals",
    "kanda": "Ayodhya",
-   "summary": "Bharata condemns his mother's plan, follows Rama to Chitrakuta with Shatrughna, the queens and Vasishtha, and, when Rama will not return, rules from Nandigrama with Rama's sandals before him.",
+   "summary": "Bharat condemns his mother's plan, follows Ram to Chitrakuta with Shatrughn, the queens and Vasishtha, and, when Ram will not return, rules from Nandigrama with Ram's sandals before him.",
    "characters": [
-    "bharata",
-    "rama",
+    "bharat",
+    "ram",
     "kaikeyi",
-    "vashishtha"
+    "vashishth"
    ],
    "source": "valmiki",
    "checked_in": [
@@ -6736,13 +7325,13 @@ window.DATA = {
    "id": "golden-deer",
    "title": "The golden deer and the abduction",
    "kanda": "Aranya",
-   "summary": "After Shurpanakha's humiliation, Ravana has his friend Marica take the shape of a golden deer to lure Rama away from Sita. Marica's mimicked cry makes Sita send Lakshmana after him, and Ravana carries her off. Jatayu is cut down trying to stop him.",
+   "summary": "After Shurpanakha's humiliation, Ravan has his friend Marich take the shape of a golden deer to lure Ram away from Sita. Marich's mimicked cry makes Sita send Lakshman after him, and Ravan carries her off. Jatayu is cut down trying to stop him.",
    "characters": [
     "shurpanakha",
-    "ravana",
-    "marica",
-    "rama",
-    "lakshmana",
+    "ravan",
+    "marich",
+    "ram",
+    "lakshman",
     "sita",
     "jatayu"
    ],
@@ -6750,15 +7339,15 @@ window.DATA = {
    "variants": [
     {
      "source": "valmiki",
-     "note": "Sita sends Lakshmana after hearing a cry she takes to be Rama's; there is no drawn line of protection"
+     "note": "Sita sends Lakshman after hearing a cry she takes to be Ram's; there is no drawn line of protection"
     },
     {
      "source": "mahabharata-menon",
-     "note": "Sita angrily sends Lakshmana after the mimicked cry. No protective line is drawn here either."
+     "note": "Sita angrily sends Lakshman after the mimicked cry. No protective line is drawn here either."
     },
     {
      "source": "valmiki-dutt",
-     "note": "A text search of the Dutt translation of the Aranya Kanda finds no protective line drawn by Lakshmana."
+     "note": "A text search of the Dutt translation of the Aranya Kanda finds no protective line drawn by Lakshman."
     }
    ],
    "checked_in": [
@@ -6783,15 +7372,15 @@ window.DATA = {
   },
   {
    "id": "kishkindha-alliance",
-   "title": "Rama and Sugriva",
+   "title": "Ram and Sugriv",
    "kanda": "Kishkindha",
-   "summary": "Rama and Sugriva pledge friendship. Rama kills Vali during his duel with Sugriva, Sugriva becomes king and takes Tara, and he sends search parties for Sita.",
+   "summary": "Ram and Sugriv pledge friendship. Ram kills Vali during his duel with Sugriv, Sugriv becomes king and takes Tara, and he sends search parties for Sita.",
    "characters": [
-    "rama",
-    "sugriva",
+    "ram",
+    "sugriv",
     "vali",
     "tara",
-    "angada",
+    "angad",
     "hanuman"
    ],
    "source": "valmiki",
@@ -6823,7 +7412,7 @@ window.DATA = {
    "characters": [
     "sampati",
     "jatayu",
-    "angada",
+    "angad",
     "hanuman",
     "vayu"
    ],
@@ -6844,12 +7433,12 @@ window.DATA = {
    "id": "lanka-search",
    "title": "Hanuman in Lanka",
    "kanda": "Sundara",
-   "summary": "Hanuman crosses the sea, finds Sita in Ravana's ashoka grove, takes her jewel as proof, and sets fire to Lanka before returning.",
+   "summary": "Hanuman crosses the sea, finds Sita in Ravan's ashoka grove, takes her jewel as proof, and sets fire to Lanka before returning.",
    "characters": [
     "hanuman",
     "sita",
-    "ravana",
-    "rama"
+    "ravan",
+    "ram"
    ],
    "source": "valmiki",
    "checked_in": [
@@ -6865,26 +7454,26 @@ window.DATA = {
    "variants": [
     {
      "source": "valmiki-dutt",
-     "note": "In Valmiki, Rama has given Hanuman his ring to show Sita (Bala III, summary of the epic)."
+     "note": "In Valmiki, Ram has given Hanuman his ring to show Sita (Bala III, summary of the epic)."
     }
    ],
    "status": "reviewed"
   },
   {
-   "id": "vibhishana-defects",
-   "title": "Vibhishana joins Rama",
+   "id": "vibhishan-defects",
+   "title": "Vibhishan joins Ram",
    "kanda": "Yuddha",
-   "summary": "Vibhishana comes to Rama before the crossing. Sugriva fears a spy, but Rama accepts him and installs him as sovereign of the rakshasas.",
+   "summary": "Vibhishan comes to Ram before the crossing. Sugriv fears a spy, but Ram accepts him and installs him as sovereign of the rakshasas.",
    "characters": [
-    "vibhishana",
-    "ravana",
-    "rama"
+    "vibhishan",
+    "ravan",
+    "ram"
    ],
    "source": "valmiki",
    "variants": [
     {
      "source": "valmiki-dutt",
-     "note": "In Valmiki he first urges Ravana to give Sita back (Yuddha XV) and then comes to Rama (Yuddha XVII)."
+     "note": "In Valmiki he first urges Ravan to give Sita back (Yuddha XV) and then comes to Ram (Yuddha XVII)."
     }
    ],
    "checked_in": [
@@ -6907,11 +7496,11 @@ window.DATA = {
    "id": "setu",
    "title": "The bridge to Lanka",
    "kanda": "Yuddha",
-   "summary": "Rama fasts on the shore. The Ocean appears and tells him that Nala, son of the gods' architect, can build a bridge that the water will bear. The vanaras build it, and the army crosses into Lanka.",
+   "summary": "Ram fasts on the shore. The Ocean appears and tells him that Nal, son of the gods' architect, can build a bridge that the water will bear. The vanaras build it, and the army crosses into Lanka.",
    "characters": [
-    "rama",
-    "nala",
-    "sugriva",
+    "ram",
+    "nal",
+    "sugriv",
     "hanuman"
    ],
    "source": "valmiki",
@@ -6931,23 +7520,23 @@ window.DATA = {
    "id": "war-lanka",
    "title": "The war in Lanka",
    "kanda": "Yuddha",
-   "summary": "Rama's army fights Ravana's. Lakshmana kills Kumbhakarna and Indrajit, and Rama kills Ravana with the Brahmastra from Indra's chariot, driven by Matali. Rama gives Lanka to Vibhishana.",
+   "summary": "Ram's army fights Ravan's. Lakshman kills Kumbhkaran and Indrajit, and Ram kills Ravan with the Brahmastra from Indra's chariot, driven by Matali. Ram gives Lanka to Vibhishan.",
    "characters": [
-    "rama",
-    "lakshmana",
-    "ravana",
-    "kumbhakarna",
+    "ram",
+    "lakshman",
+    "ravan",
+    "kumbhkaran",
     "indrajit",
     "hanuman",
-    "vibhishana",
-    "sugriva",
-    "angada"
+    "vibhishan",
+    "sugriv",
+    "angad"
    ],
    "source": "valmiki",
    "variants": [
     {
      "source": "valmiki-dutt",
-     "note": "In Valmiki Rama kills Kumbhakarna (Yuddha LXVIII), Hanuman fetches the healing herbs (Yuddha LXXIV), and Agastya teaches Rama the Aditya Hridayam (Yuddha CVI)."
+     "note": "In Valmiki Ram kills Kumbhkaran (Yuddha LXVIII), Hanuman fetches the healing herbs (Yuddha LXXIV), and Agastya teaches Ram the Aditya Hridayam (Yuddha CVI)."
     }
    ],
    "checked_in": [
@@ -6986,17 +7575,17 @@ window.DATA = {
    "id": "sita-trial",
    "title": "Sita's trial by fire",
    "kanda": "Yuddha",
-   "summary": "After the war Rama harshly refuses to take Sita back, doubting her. Sita swears to her purity, and the gods Vayu, Agni, Varuna and Brahma, and Dasharatha, vouch for her. Rama accepts her.",
+   "summary": "After the war Ram harshly refuses to take Sita back, doubting her. Sita swears to her purity, and the gods Vayu, Agni, Varuna and Brahma, and Dashrath, vouch for her. Ram accepts her.",
    "characters": [
     "sita",
-    "rama",
-    "lakshmana"
+    "ram",
+    "lakshman"
    ],
    "source": "mahabharata-menon",
    "variants": [
     {
      "source": "valmiki",
-     "note": "Sita herself enters the flames, and the gods protest to Rama (Yuddha CXVIII-CXIX)"
+     "note": "Sita herself enters the flames, and the gods protest to Ram (Yuddha CXVIII-CXIX)"
     },
     {
      "source": "mahabharata-menon",
@@ -7028,16 +7617,16 @@ window.DATA = {
    "status": "reviewed"
   },
   {
-   "id": "lava-kusha",
+   "id": "lav-kush",
    "title": "Sita in Valmiki's hermitage",
    "kanda": "Uttara",
-   "summary": "Banished while pregnant, Sita lives at Valmiki's hermitage, where Lava and Kusha are born and educated. She later returns into the earth.",
+   "summary": "Banished while pregnant, Sita lives at Valmiki's hermitage, where Lav and Kush are born and educated. She later returns into the earth.",
    "characters": [
     "sita",
     "valmiki",
-    "lava",
-    "kusha",
-    "rama"
+    "lav",
+    "kush",
+    "ram"
    ],
    "source": "valmiki",
    "note": "Uttara Kanda is regarded by many scholars as a later addition.",
@@ -7053,7 +7642,7 @@ window.DATA = {
    "id": "hanuman-bhim",
    "title": "Hanuman meets Bhim",
    "kanda": "Mahabharata (Vana Parva)",
-   "summary": "In the Mahabharata, Bhim meets an old monkey blocking his path who turns out to be his elder half-brother Hanuman. Hanuman tells him of his birth to Vayu and of Rama's story.",
+   "summary": "In the Mahabharata, Bhim meets an old monkey blocking his path who turns out to be his elder half-brother Hanuman. Hanuman tells him of his birth to Vayu and of Ram's story.",
    "characters": [
     "hanuman",
     "bhim",
