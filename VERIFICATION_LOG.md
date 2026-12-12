@@ -3,6 +3,23 @@
 Verification means: checked against the text of a book we hold or a public-domain translation we downloaded. Page and section references are given in each entry.
 It does **not** mean checked against the Sanskrit original. Translations follow one recension each and can differ from other editions.
 
+## Round 9: Epigraphia Indica (2026-12-12)
+
+**Source:** *Epigraphia Indica*, the Archaeological Survey of India's series of inscription editions. The plain-text copies of 37 volumes (1-37, 40 and 42; about 61 MB) were downloaded from the Internet Archive into the private `local/sources/` folder. Volumes 24, 35, 38, 39, 41 and 43 could not be found there. The text is machine-read, so names and dates were checked against the surrounding entry and never taken from a garbled word alone.
+
+**What the inscriptions confirm**
+
+| King | Confirmed in Epigraphia Indica |
+|---|---|
+| Kirttivarman I (566-598) | A Badami cave inscription of Saka 500 (578 CE) is dated in the 12th year of his reign, which fits an accession about 566. It calls him the elder brother of Mangalesa (Vol. 7 appendix). |
+| Mangalesh (c. 597-609) | The Mahakuta pillar inscription is dated to his fifth year, 12 April 602 CE, which fits an accession about 597 (Vol. 7). |
+| Pulakeshin II (c. 609-642) | The Aihole inscription of Ravikirti is dated Saka 556 (634 CE), within his reign (Vol. 7 list; Vol. 23). A Chalukya grant issued from Vatapi is dated 2 August 612 (Vol. 7). |
+| Bhoj (1000-55) | The Ujjain plates, issued from Dhara, are dated Vikrama 1078, Sunday 24 December 1021, and name the line Siyaka, Vakpatiraja, Sindhuraja, Bhoj (Vol. 5 appendix, no. 57). |
+| Rajasimha (700-c. 728) | Inscriptions at Panamalai and Conjeeveram name Rajasimha as Narasimhavarman II, son of Paramesvaravarman I and father of Mahendravarman III (Vol. 7 appendix). |
+| Chandragupta II (c. 376-415) | Two articles give 376-414, one year shorter than Hardy. Both are recorded on the entry. |
+
+**Not yet checked in the inscriptions:** the exact end dates of Rajasimha's and Bhoj's reigns (each rests on Hardy alone beyond the dated records above), and the earlier Chalukya line before Kirttivarman I. The list of Kielhorn's appendices (Vols. 5 and 7 here) is a promising source for more dated rulers, including Rashtrakutas, Hoysalas and Chandellas, which can be added in a later round.
+
 ## Round 8: late temple terms, Puranic stories, history (2026-12-12)
 
 **Temple terms (11):** monolithic temple, ratha, dvi-tala, chatus-tala, stellate plan, prati-bhadra, panjara-stambha, prati, double-staggered shala, mishraka and the Hoysala style. Source: Hardy, with dated examples (the rathas at Mahabalipuram, the Kailasanatha at Kanchipuram, Dambal, Sudi, Chaurasi, Halebid). *Not yet covered:* Rashtrakuta-specific terms beyond the monolithic Kailasa, and a fuller Hoysala vocabulary (mouldings, bracket figures, lathe-turned pillars), because the local books describe these without naming them.

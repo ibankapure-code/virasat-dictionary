@@ -89,3 +89,9 @@
   kind: book
   note: Short study of the Dravida temple chapters of Bhoja's Samarangana Sutradhara; it also dates the Mayamata.
 
+
+- id: epigraphia-indica
+  local: true
+  title: Epigraphia Indica, volumes 1-37, 40 and 42 (Archaeological Survey of India, from 1892), text copies from the Internet Archive
+  kind: book
+  note: Primary-source editions of inscriptions. Volumes 5 and 7 carry Kielhorn's dated lists of northern and southern inscriptions. Locations give the volume and the entry. The scanned text has OCR errors, so names and dates were read against the surrounding entry.

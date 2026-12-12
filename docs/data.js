@@ -226,6 +226,13 @@ window.DATA = {
    "title": "Dravida Temples in the Samarangana Sutradhara, Adam Hardy (article)",
    "kind": "book",
    "note": "Short study of the Dravida temple chapters of Bhoja's Samarangana Sutradhara; it also dates the Mayamata."
+  },
+  "epigraphia-indica": {
+   "id": "epigraphia-indica",
+   "local": true,
+   "title": "Epigraphia Indica, volumes 1-37, 40 and 42 (Archaeological Survey of India, from 1892), text copies from the Internet Archive",
+   "kind": "book",
+   "note": "Primary-source editions of inscriptions. Volumes 5 and 7 carry Kielhorn's dated lists of northern and southern inscriptions. Locations give the volume and the entry. The scanned text has OCR errors, so names and dates were read against the surrounding entry."
   }
  },
  "entities": [
@@ -240,11 +247,19 @@ window.DATA = {
     "from": 376,
     "to": 415
    },
-   "summary": "Gupta emperor (c. 376-415). The iron pillar now at Mehrauli, Delhi, is ascribed to him.",
+   "summary": "Gupta emperor (c. 376-415; two Epigraphia Indica articles give 376-414). The iron pillar now at Mehrauli, Delhi, is ascribed to him.",
    "attestations": [
     {
      "source": "hardy",
      "location": "pdf p.154"
+    },
+    {
+     "source": "epigraphia-indica",
+     "location": "Vol. 33, article on Gupta coinage (Chandragupta II, c. 376-414)"
+    },
+    {
+     "source": "epigraphia-indica",
+     "location": "Vol. 31, article on the Gupta hold on Kalinga (Chandragupta II, 376-414)"
     }
    ],
    "status": "reviewed",
@@ -264,11 +279,15 @@ window.DATA = {
     "from": 700,
     "to": 728
    },
-   "summary": "Pallava king (700 to c. 728) who built the Kailasanatha temple at Kanchipuram as the ritual centre of his realm.",
+   "summary": "Pallava king (700 to c. 728) who built the Kailasanatha temple at Kanchipuram as the ritual centre of his realm. Inscriptions name Rajasimha as Narasimhavarman II, son of Paramesvaravarman I and father of Mahendravarman III.",
    "attestations": [
     {
      "source": "hardy",
      "location": "pdf p.214"
+    },
+    {
+     "source": "epigraphia-indica",
+     "location": "Vol. 7, appendix, Kielhorn's list of southern inscriptions (Panamalai and Conjeeveram inscriptions)"
     }
    ],
    "status": "reviewed",
@@ -287,11 +306,15 @@ window.DATA = {
     "from": 566,
     "to": 598
    },
-   "summary": "Chalukya king of Badami (566-598), who subjugated the Kadambas.",
+   "summary": "Chalukya king of Badami (566-598), who subjugated the Kadambas. A Badami cave inscription dated Saka 500 (578 CE) is of the 12th year of his reign and names his younger brother Mangalesh.",
    "attestations": [
     {
      "source": "eita-south",
      "location": "pdf p.20"
+    },
+    {
+     "source": "epigraphia-indica",
+     "location": "Vol. 7, appendix, Kielhorn's list of southern inscriptions (Badami cave inscription, Saka 500)"
     }
    ],
    "status": "reviewed",
@@ -310,7 +333,7 @@ window.DATA = {
     "from": 597,
     "to": 609
    },
-   "summary": "Chalukya king of Badami (c. 597-609). The earliest surviving Chalukya stone temples do not seem to be older than his later years.",
+   "summary": "Chalukya king of Badami (c. 597-609), the younger brother of Kirttivarman I. His Mahakuta pillar inscription is dated to the fifth year of his reign, 12 April 602 CE. The earliest surviving Chalukya stone temples do not seem to be older than his later years.",
    "attestations": [
     {
      "source": "eita-south",
@@ -319,6 +342,10 @@ window.DATA = {
     {
      "source": "eita-south",
      "location": "pdf p.26"
+    },
+    {
+     "source": "epigraphia-indica",
+     "location": "Vol. 7, appendix, Kielhorn's list of southern inscriptions (Mahakuta pillar inscription of Mangalesa; Badami cave inscription)"
     }
    ],
    "status": "reviewed",
@@ -337,7 +364,7 @@ window.DATA = {
     "from": 609,
     "to": 642
    },
-   "summary": "Chalukya king of Badami (c. 609-642). The earliest Chalukya stone temples date from the end of Mangalesh's reign and from his own.",
+   "summary": "Chalukya king of Badami (c. 609-642). The Aihole inscription of Ravikirti, dated Saka 556 (634 CE), belongs to his reign, and a Chalukya grant issued from Vatapi is dated 2 August 612. The earliest Chalukya stone temples date from the end of Mangalesh's reign and from his own.",
    "attestations": [
     {
      "source": "eita-south",
@@ -346,6 +373,14 @@ window.DATA = {
     {
      "source": "eita-south",
      "location": "pdf p.26"
+    },
+    {
+     "source": "epigraphia-indica",
+     "location": "Vol. 7, appendix, Kielhorn's list of southern inscriptions (Aihole inscription of Ravikirti, Saka 556)"
+    },
+    {
+     "source": "epigraphia-indica",
+     "location": "Vol. 23, discussion of the Aihole prasasti of Pulakesin II, Saka 556"
     }
    ],
    "status": "reviewed",
@@ -364,7 +399,7 @@ window.DATA = {
     "from": 1000,
     "to": 1055
    },
-   "summary": "Paramara king (1000-55) of Malwa, to whom the unfinished temple at Bhojpur is ascribed. The Samarangana Sutradhara is attributed to him.",
+   "summary": "Paramara king (1000-55) of Malwa, to whom the unfinished temple at Bhojpur is ascribed. His Ujjain plates, issued from Dhara and dated Vikrama 1078 (24 December 1021), name his line as Siyaka, Vakpatiraja, Sindhuraja, Bhoj. The Samarangana Sutradhara is attributed to him.",
    "attestations": [
     {
      "source": "hardy",
@@ -373,6 +408,10 @@ window.DATA = {
     {
      "source": "elements-indian-art",
      "location": "pdf p.54"
+    },
+    {
+     "source": "epigraphia-indica",
+     "location": "Vol. 5, appendix, Kielhorn's list of northern inscriptions, no. 57 (Ujjain plates, V.S. 1078)"
     }
    ],
    "status": "reviewed",
@@ -7097,6 +7136,20 @@ window.DATA = {
     {
      "source": "elements-indian-art",
      "location": "pdf p.54"
+    }
+   ]
+  },
+  {
+   "from": "kirttivarman-i",
+   "type": "sibling_of",
+   "to": "mangalesh",
+   "source": "epigraphia-indica",
+   "location": "Vol. 7, appendix, Kielhorn's list of southern inscriptions (Badami cave inscription)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "epigraphia-indica",
+     "location": "Vol. 7, appendix, Kielhorn's list of southern inscriptions (Badami cave inscription)"
     }
    ]
   },

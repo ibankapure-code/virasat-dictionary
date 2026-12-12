@@ -4,3 +4,4 @@
 - {from: someshvar-iii, type: authored, to: abhilashitartha-chintamani, source: elements-indian-art, location: "pdf p.54", confidence: high, checked_in: [{source: elements-indian-art, location: "pdf p.54"}]}
 - {from: bhuvandev, type: authored, to: aparajitaprccha, source: elements-indian-art, location: "pdf p.54", confidence: high, checked_in: [{source: elements-indian-art, location: "pdf p.54"}]}
 - {from: hemadri, type: authored, to: chaturvarga-chintamani, source: elements-indian-art, location: "pdf p.54", confidence: high, checked_in: [{source: elements-indian-art, location: "pdf p.54"}]}
+- {from: kirttivarman-i, type: sibling_of, to: mangalesh, source: epigraphia-indica, location: "Vol. 7, appendix, Kielhorn's list of southern inscriptions (Badami cave inscription)", confidence: high, checked_in: [{source: epigraphia-indica, location: "Vol. 7, appendix, Kielhorn's list of southern inscriptions (Badami cave inscription)"}]}
