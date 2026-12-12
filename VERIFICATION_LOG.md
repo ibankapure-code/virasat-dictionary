@@ -73,8 +73,7 @@ Confirmed in a later pass (2026-12-12): Tara as mother of Angada (Kishkindha XXI
 Other limits:
 
 - Lakshmana as an incarnation of Shesha rests on a single line in temple ritual notes. The Valmiki translation does not say it.
-- Ramcharitmanas and Adhyatma Ramayan variants (Ahalya turned to stone, Maya-Sita) are noted in the stories but **not checked**: neither text is in the collection.
-- The Marathi *Lokageet Ramayan* has not been OCR'd.
+- **Scope change (2026-12-12):** the project now stops at the 13th century CE (see `SCOPE.md`). Variants taken from the *Ramcharitmanas* (16th century) and the *Adhyatma Ramayan* (later medieval), and the undated Marathi *Lokageet Ramayan*, were removed from the data because they fall outside that limit.
 
 ## Round 1: Mahabharata and iconography (2026-12-12)
 

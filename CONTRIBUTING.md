@@ -4,6 +4,8 @@ Thank you for helping. Corrections are as valuable as new entries.
 
 ## Quick rules
 
+0. **Time limit:** nothing dated after 1300 CE. Historical people need a `period` (years CE). Ancient text sources need `dated_to`. See `SCOPE.md`.
+
 1. Every fact needs a **source** (from `data/sources.yaml`) and a **location** (kanda, chapter, verse or page).
 2. Write summaries **in your own words**. Do not paste from copyrighted translations or commentaries.
 3. Run `python scripts/validate.py` before submitting. It must print `OK - no errors`.

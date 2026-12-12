@@ -1,8 +1,10 @@
-# Characters of the Hindu Epics and Texts
+# Virasat Dictionary
 
-An open database of the characters of ancient Hindu texts: who they are, how they are related, which stories they appear in, and exactly where each fact comes from.
+*Virasat* means heritage. An open, source-cited dictionary of India's early cultural heritage. It starts with the characters of the Hindu epics (who they are, how they are related, which stories they appear in, and exactly where each fact comes from). Later additions will cover temple architecture nomenclature and the kings, queens, sages, scholars, poets and writers of the tradition.
 
-**Pilot:** the Ramayan (66 entries) and a first Mahabharat core (48 more: the Kuru line, Pandavas, Kauravas and Krishna's family), 114 characters, 230 relationships and 27 stories in all. Puranas, Upanishads, Darshanas, Sutras and Agamas follow in later phases.
+**Timeline:** nothing dated after the 13th century CE (the year 1300) is included. See `SCOPE.md`.
+
+**Pilot:** the Ramayan (66 entries) and a first Mahabharat core (48 more: the Kuru line, Pandavas, Kauravas and Krishna's family), 114 characters, 230 relationships and 27 stories in all. Temple architecture terms, historical people, and the Puranas, Upanishads, Darshanas, Sutras and Agamas follow in later phases (see `SCOPE.md`).
 
 > **Status.** Every entry has been checked against a text. For the Ramayan these are the Valmiki Ramayan (Dutt's public-domain prose translation), the Mahabharata's retelling (Menon's translation), and Rao's *Elements of Hindu Iconography*. "Reviewed" means checked in a translation, not against the Sanskrit original. The Mahabharat set rests on one translation (Menon's). Each relationship shows whether it was confirmed, and two Ramayan ones are still unchecked. See `VERIFICATION_LOG.md`.
 

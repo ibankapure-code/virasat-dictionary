@@ -1,5 +1,8 @@
 window.DATA = {
  "vocab": {
+  "scope": {
+   "latest_year_ce": 1300
+  },
   "texts": {
    "ramayan": "Ramayan",
    "mahabharat": "Mahabharat"
@@ -13,7 +16,13 @@ window.DATA = {
    "rakshasa": "A rakshasa (including those friendly to Rama)",
    "bird": "A divine or speaking bird",
    "tribal": "A forest-dweller or tribal king",
-   "place": "A place that matters to the stories"
+   "place": "A place that matters to the stories",
+   "king": "A historical king (needs a period)",
+   "queen": "A historical queen (needs a period)",
+   "scholar": "A historical scholar or teacher (needs a period)",
+   "poet": "A historical poet (needs a period)",
+   "writer": "A historical author or compiler (needs a period)",
+   "term": "A temple-architecture or iconography term (planned)"
   },
   "relation_types": {
    "parent_of": {
@@ -90,6 +99,7 @@ window.DATA = {
    "id": "valmiki",
    "title": "Valmiki Ramayan",
    "kind": "text",
+   "dated_to": 200,
    "note": "Oldest surviving Ramayan. Seven kandas. Bala and Uttara kandas are considered by many scholars to be later additions, so facts found only there carry \"variant\" or lower confidence.",
    "kandas": [
     "Bala",
@@ -100,24 +110,6 @@ window.DATA = {
     "Yuddha",
     "Uttara"
    ]
-  },
-  "ramcharitmanas": {
-   "id": "ramcharitmanas",
-   "title": "Ramcharitmanas (Tulsidas)",
-   "kind": "text",
-   "note": "16th-century Awadhi retelling. Devotional; differs from Valmiki on several episodes."
-  },
-  "adhyatma": {
-   "id": "adhyatma",
-   "title": "Adhyatma Ramayan",
-   "kind": "text",
-   "note": "Medieval Sanskrit retelling inside the Brahmanda Purana tradition. Source of several later variants (for example Maya-Sita)."
-  },
-  "lokageet": {
-   "id": "lokageet",
-   "title": "Lokageet Ramayan (Marathi folk songs)",
-   "kind": "book",
-   "note": "Marathi folk-song version of the Ramayan. Not yet read for this database."
   },
   "draft-seed": {
    "id": "draft-seed",
@@ -150,7 +142,7 @@ window.DATA = {
    "id": "valmiki-dutt",
    "local": true,
    "title": "The Ramayana of Valmiki, translated into English prose by Manmatha Nath Dutt (1891-1894), Vols 1-4",
-   "kind": "text",
+   "kind": "book",
    "note": "Public-domain prose translation (Project Gutenberg eBooks 57265, 57826, 60188 and 62496). Locations give the kanda and section number as printed in that translation. Dutt follows one recension of the Valmiki text, so numbering and some details differ in other editions.\n"
   }
  },
@@ -6614,10 +6606,6 @@ window.DATA = {
     {
      "source": "valmiki",
      "note": "Ahalya is restored by Rama's arrival and hospitality"
-    },
-    {
-     "source": "ramcharitmanas",
-     "note": "Ahalya is turned to stone and is freed by the touch of Rama's foot dust"
     }
    ],
    "checked_in": [
@@ -6763,10 +6751,6 @@ window.DATA = {
     {
      "source": "valmiki",
      "note": "Sita sends Lakshmana after hearing a cry she takes to be Rama's; there is no drawn line of protection"
-    },
-    {
-     "source": "draft-seed",
-     "note": "Later regional and popular retellings add the Lakshmana rekha, a protective line Sita crosses. Which specific texts first add it is still to be verified."
     },
     {
      "source": "mahabharata-menon",
@@ -7013,10 +6997,6 @@ window.DATA = {
     {
      "source": "valmiki",
      "note": "Sita herself enters the flames, and the gods protest to Rama (Yuddha CXVIII-CXIX)"
-    },
-    {
-     "source": "adhyatma",
-     "note": "The real Sita had been hidden in fire and a Maya-Sita was abducted instead; the trial restores her (not checked here)"
     },
     {
      "source": "mahabharata-menon",

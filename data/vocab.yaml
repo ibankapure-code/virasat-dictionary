@@ -1,3 +1,7 @@
+# Project scope. Nothing dated after this year may be added (see SCOPE.md).
+scope:
+  latest_year_ce: 1300
+
 # Allowed words. The checker (scripts/validate.py) rejects anything not listed here,
 # which keeps the database tidy as many people contribute.
 
@@ -15,6 +19,12 @@ categories:
   bird: A divine or speaking bird
   tribal: A forest-dweller or tribal king
   place: A place that matters to the stories
+  king: A historical king (needs a period)
+  queen: A historical queen (needs a period)
+  scholar: A historical scholar or teacher (needs a period)
+  poet: A historical poet (needs a period)
+  writer: A historical author or compiler (needs a period)
+  term: A temple-architecture or iconography term (planned)
 
 relation_types:
   parent_of:   {label: "parent of",   inverse: "child of"}

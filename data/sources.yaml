@@ -5,23 +5,9 @@
 - id: valmiki
   title: Valmiki Ramayan
   kind: text
+  dated_to: 200
   note: Oldest surviving Ramayan. Seven kandas. Bala and Uttara kandas are considered by many scholars to be later additions, so facts found only there carry "variant" or lower confidence.
   kandas: [Bala, Ayodhya, Aranya, Kishkindha, Sundara, Yuddha, Uttara]
-
-- id: ramcharitmanas
-  title: Ramcharitmanas (Tulsidas)
-  kind: text
-  note: 16th-century Awadhi retelling. Devotional; differs from Valmiki on several episodes.
-
-- id: adhyatma
-  title: Adhyatma Ramayan
-  kind: text
-  note: Medieval Sanskrit retelling inside the Brahmanda Purana tradition. Source of several later variants (for example Maya-Sita).
-
-- id: lokageet
-  title: Lokageet Ramayan (Marathi folk songs)
-  kind: book
-  note: Marathi folk-song version of the Ramayan. Not yet read for this database.
 
 - id: draft-seed
   title: Draft seed from general knowledge of the Valmiki Ramayan
@@ -54,7 +40,7 @@
 - id: valmiki-dutt
   local: true
   title: The Ramayana of Valmiki, translated into English prose by Manmatha Nath Dutt (1891-1894), Vols 1-4
-  kind: text
+  kind: book
   note: >
     Public-domain prose translation (Project Gutenberg eBooks 57265, 57826, 60188 and 62496). Locations give the kanda and section number
     as printed in that translation. Dutt follows one recension of the Valmiki text, so numbering and some details differ in other editions.

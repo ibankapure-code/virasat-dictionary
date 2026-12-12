@@ -27,7 +27,6 @@
   source: valmiki
   variants:
     - {source: valmiki, note: "Ahalya is restored by Rama's arrival and hospitality"}
-    - {source: ramcharitmanas, note: "Ahalya is turned to stone and is freed by the touch of Rama's foot dust"}
   checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section XLVIII (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XLIX (Dutt)"}]
   status: reviewed
 
@@ -66,7 +65,6 @@
   source: valmiki
   variants:
     - {source: valmiki, note: "Sita sends Lakshmana after hearing a cry she takes to be Rama's; there is no drawn line of protection"}
-    - {source: draft-seed, note: "Later regional and popular retellings add the Lakshmana rekha, a protective line Sita crosses. Which specific texts first add it is still to be verified."}
     - {source: mahabharata-menon, note: "Sita angrily sends Lakshmana after the mimicked cry. No protective line is drawn here either."}
     - {source: valmiki-dutt, note: "A text search of the Dutt translation of the Aranya Kanda finds no protective line drawn by Lakshmana."}
   checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 276 (pdf p.1905)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 276 (pdf p.1906)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 277 (pdf p.1908)"}, {source: valmiki-dutt, location: "Aranya Kanda, Section LVII (Dutt)"}]
@@ -140,7 +138,6 @@
   source: mahabharata-menon
   variants:
     - {source: valmiki, note: "Sita herself enters the flames, and the gods protest to Rama (Yuddha CXVIII-CXIX)"}
-    - {source: adhyatma, note: "The real Sita had been hidden in fire and a Maya-Sita was abducted instead; the trial restores her (not checked here)"}
     - {source: mahabharata-menon, note: "Sita is vindicated by the gods' words, with no ordeal by fire in this version."}
   checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1943)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1944)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1945)"}, {source: valmiki-dutt, location: "Yuddha Kanda, Section CXVIII (Dutt)"}, {source: valmiki-dutt, location: "Yuddha Kanda, Section CXIX (Dutt)"}]
   status: reviewed

@@ -9,6 +9,9 @@ d = load_all()
 vocab = d["vocab"]
 source_ids = {s["id"] for s in d["sources"]}
 errors, warnings = [], []
+LATEST = (vocab.get("scope") or {}).get("latest_year_ce", 1300)   # nothing dated after this year (CE) is allowed
+HISTORICAL = {"king", "queen", "scholar", "poet", "writer"}   # real people: must carry a dated period
+
 
 
 def err(msg):
@@ -18,6 +21,14 @@ def err(msg):
 def warn(msg):
     warnings.append(msg)
 
+
+# --- sources: ancient texts must be dated, and no later than the cut-off ---
+for s_ in d["sources"]:
+    if s_.get("kind") == "text":
+        if s_.get("dated_to") is None:
+            err(f"source {s_['id']}: a text source needs dated_to (year CE of its latest layer)")
+        elif s_["dated_to"] > LATEST:
+            err(f"source {s_['id']}: dated {s_['dated_to']} CE, after the {LATEST} CE limit")
 
 # --- entities ---
 ids = {}
@@ -31,6 +42,18 @@ for e in d["entities"]:
     ids[e.get("id")] = e.get("_file")
     if e.get("category") not in vocab["categories"]:
         err(f"{where}: unknown category '{e.get('category')}'")
+    per = e.get("period")
+    if e.get("category") in HISTORICAL and not per:
+        err(f"{where}: historical people need a 'period' like {{from: 600, to: 650}} (years CE, negative for BCE)")
+    if per:
+        a_, b_ = per.get("from"), per.get("to")
+        if not isinstance(a_, int) or not isinstance(b_, int):
+            err(f"{where}: period needs whole-number years for 'from' and 'to'")
+        else:
+            if a_ > b_:
+                err(f"{where}: period starts after it ends")
+            if b_ > LATEST or a_ > LATEST:
+                err(f"{where}: period ends {b_} CE, after the {LATEST} CE limit")
     for t_ in e.get("texts") or []:
         if t_ not in vocab["texts"]:
             err(f"{where}: unknown text '{t_}'")
