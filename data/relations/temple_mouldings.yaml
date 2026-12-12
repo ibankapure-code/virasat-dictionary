@@ -1,0 +1,17 @@
+# Relationships for the moulding terms. Each is checked in Hardy.
+
+- {from: kumbha, type: part_of, to: vedibandha, source: hardy, location: "pdf p.148", confidence: high, checked_in: [{source: hardy, location: "pdf p.148"}]}
+- {from: kalasha, type: part_of, to: vedibandha, source: hardy, location: "pdf p.148", confidence: high, checked_in: [{source: hardy, location: "pdf p.148"}]}
+- {from: kapotali, type: part_of, to: vedibandha, source: hardy, location: "pdf p.148", confidence: high, checked_in: [{source: hardy, location: "pdf p.148"}]}
+- {from: khura, type: part_of, to: kumbha, source: hardy, location: "pdf p.149", confidence: high, checked_in: [{source: hardy, location: "pdf p.149"}]}
+- {from: chippika, type: part_of, to: varandika, source: hardy, location: "pdf p.149", confidence: high, checked_in: [{source: hardy, location: "pdf p.149"}]}
+- {from: pattika, type: part_of, to: varandika, source: hardy, location: "pdf p.149", confidence: high, checked_in: [{source: hardy, location: "pdf p.149"}]}
+- {from: tula-pitha, type: part_of, to: varandika, source: hardy, location: "pdf p.149", confidence: high, checked_in: [{source: hardy, location: "pdf p.149"}]}
+- {from: kapotali, type: part_of, to: varandika, source: hardy, location: "pdf p.149", confidence: high, checked_in: [{source: hardy, location: "pdf p.149"}]}
+- {from: chippika, type: equivalent_to, to: vedika, source: hardy, location: "pdf p.149", confidence: high, note: "Hardy: the chippika matches the Dravida vedika", checked_in: [{source: hardy, location: "pdf p.149"}]}
+- {from: antarapatta, type: part_of, to: pitha, source: hardy, location: "pdf p.149", confidence: high, checked_in: [{source: hardy, location: "pdf p.149"}]}
+- {from: grasa-mukha, type: part_of, to: pitha, source: hardy, location: "pdf p.149", confidence: high, checked_in: [{source: hardy, location: "pdf p.149"}]}
+- {from: gaja-pitha, type: part_of, to: pitha, source: hardy, location: "pdf p.149", confidence: high, checked_in: [{source: hardy, location: "pdf p.149"}]}
+- {from: nara-pitha, type: part_of, to: pitha, source: hardy, location: "pdf p.149", confidence: high, checked_in: [{source: hardy, location: "pdf p.149"}]}
+- {from: jangha, type: used_in, to: nagara, source: hardy, location: "pdf p.149", confidence: high, checked_in: [{source: hardy, location: "pdf p.149"}]}
+- {from: bhitta, type: part_of, to: vedibandha, source: hardy, location: "pdf p.148", confidence: high, note: "The plain course beneath the three standard mouldings", checked_in: [{source: hardy, location: "pdf p.148"}]}

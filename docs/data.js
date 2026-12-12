@@ -4862,6 +4862,438 @@ window.DATA = {
    "texts": [
     "temple"
    ]
+  },
+  {
+   "id": "kumbha",
+   "name": "Kumbha",
+   "aliases": [
+    "Kumbha",
+    "pot"
+   ],
+   "category": "term",
+   "summary": "The 'pot': the lowest of the three standard mouldings of a Nagara base (vedibandha).",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.148"
+    }
+   ],
+   "attested": {
+    "by": 500,
+    "evidence": "Gupta-period temple at Deogarh, c. 500, with a vedibandha of kumbha, kalasha and kapotali"
+   },
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "kapotali",
+   "name": "Kapotali",
+   "aliases": [
+    "Kapotālī",
+    "abode of doves"
+   ],
+   "category": "term",
+   "summary": "The 'abode of doves': a double-curved eave moulding of Nagara temples. It tops the base, caps the wall cornice, and starts each tier of the tower.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.148"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ],
+   "attested": {
+    "by": 500,
+    "evidence": "Gupta-period temple at Deogarh, c. 500, with a vedibandha of kumbha, kalasha and kapotali"
+   },
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "khura",
+   "name": "Khura",
+   "aliases": [
+    "Khura",
+    "hoof"
+   ],
+   "category": "term",
+   "summary": "The 'hoof': the foot of the kumbha moulding, which by the 12th century had become a separate course.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ],
+   "attested": {
+    "by": 1200,
+    "evidence": "Gondeshvara temple, Sinnar, 12th century"
+   },
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "varandika",
+   "name": "Varandika",
+   "aliases": [
+    "Varaṇḍikā",
+    "cornice zone"
+   ],
+   "category": "term",
+   "summary": "The cornice zone: the band of mouldings between the wall and the tower of a Nagara temple, beginning with a kapotali.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ],
+   "attested": {
+    "by": 750,
+    "evidence": "Rameshvara Mahadeva temple, Amrol, c. 725-50"
+   },
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "chippika",
+   "name": "Chippika",
+   "aliases": [
+    "Cippikā"
+   ],
+   "category": "term",
+   "summary": "A minor cyma moulding, often carved with lotus petals, in the Nagara wall cornice. It matches the Dravida vedika.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ],
+   "attested": {
+    "by": 750,
+    "evidence": "Rameshvara Mahadeva temple, Amrol, c. 725-50"
+   },
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "vedika",
+   "name": "Vedika",
+   "aliases": [
+    "Vedikā",
+    "railing"
+   ],
+   "category": "term",
+   "summary": "A railing, or the moulding that imitates one. In 12th-century Nagara work it is a double-curved rail moulding.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ],
+   "attested": {
+    "by": 1200,
+    "evidence": "Gondeshvara temple, Sinnar, 12th century"
+   },
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "pattika",
+   "name": "Pattika",
+   "aliases": [
+    "Paṭṭikā",
+    "fillet"
+   ],
+   "category": "term",
+   "summary": "A plain fillet moulding.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ],
+   "attested": {
+    "by": 750,
+    "evidence": "Rameshvara Mahadeva temple, Amrol, c. 725-50"
+   },
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "tula-pitha",
+   "name": "Tula-pitha",
+   "aliases": [
+    "Tulāpīṭha"
+   ],
+   "category": "term",
+   "summary": "A moulding that represents the ends of floor joists, set under the upper kapotali of the cornice.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ],
+   "attested": {
+    "by": 750,
+    "evidence": "Rameshvara Mahadeva temple, Amrol, c. 725-50"
+   },
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "kinkinika-mala",
+   "name": "Kinkinika-mala",
+   "aliases": [
+    "Kiṅkiṇikāmālā"
+   ],
+   "category": "term",
+   "summary": "A band of swags at the head of a wall, named after the small bells (kinkinikas) it imitates.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ],
+   "attested": {
+    "by": 750,
+    "evidence": "Rameshvara Mahadeva temple, Amrol, c. 725-50"
+   },
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "jangha",
+   "name": "Jangha",
+   "aliases": [
+    "Jaṅghā",
+    "thigh"
+   ],
+   "category": "term",
+   "summary": "The 'thigh': the wall of a Nagara temple above its base. Its projections can take the form of pillars.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ],
+   "attested": {
+    "by": 1200,
+    "evidence": "Gondeshvara temple, Sinnar, 12th century"
+   },
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "chhadya",
+   "name": "Chhadya",
+   "aliases": [
+    "Chādya",
+    "chadya",
+    "stone canopy"
+   ],
+   "category": "term",
+   "summary": "A stone canopy: a continuous projecting band that shelters the wall and separates it from the cornice.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ],
+   "attested": {
+    "by": 1200,
+    "evidence": "Gondeshvara temple, Sinnar, 12th century"
+   },
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "bhadra",
+   "name": "Bhadra",
+   "aliases": [
+    "Bhadra",
+    "central projection"
+   ],
+   "category": "term",
+   "summary": "The main projection of a temple wall and tower, normally centred on a cardinal axis.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ],
+   "attested": {
+    "by": 750,
+    "evidence": "Rameshvara Mahadeva temple, Amrol, c. 725-50"
+   },
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "bhitta",
+   "name": "Bhitta",
+   "aliases": [
+    "Bhitta"
+   ],
+   "category": "term",
+   "summary": "The plain base course of a wall, beneath the mouldings of the base.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.148"
+    }
+   ],
+   "attested": {
+    "by": 500,
+    "evidence": "Gupta-period temple at Deogarh, c. 500, with a vedibandha of kumbha, kalasha and kapotali"
+   },
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "antarapatta",
+   "name": "Antarapatta",
+   "aliases": [
+    "Antarapaṭṭa",
+    "antara-patta"
+   ],
+   "category": "term",
+   "summary": "A recessed band under the eave in the mouldings of a sub-base (pitha).",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ],
+   "attested": {
+    "by": 1200,
+    "evidence": "Navalakha temple, Sejakpur, 12th century"
+   },
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "grasa-mukha",
+   "name": "Grasa-mukha",
+   "aliases": [
+    "Grāsamukha",
+    "kirti-mukha",
+    "monster face"
+   ],
+   "category": "term",
+   "summary": "The 'monster face': a frieze of fantastic faces in a temple base, also called kirti-mukha. A frieze of them is a grasa-patti.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.253"
+    }
+   ],
+   "attested": {
+    "by": 1200,
+    "evidence": "Navalakha temple, Sejakpur, 12th century"
+   },
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "gaja-pitha",
+   "name": "Gaja-pitha",
+   "aliases": [
+    "Gajapīṭha"
+   ],
+   "category": "term",
+   "summary": "A band of carved elephants in the sub-base of a temple.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ],
+   "attested": {
+    "by": 1200,
+    "evidence": "Navalakha temple, Sejakpur, 12th century"
+   },
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "nara-pitha",
+   "name": "Nara-pitha",
+   "aliases": [
+    "Narapīṭha"
+   ],
+   "category": "term",
+   "summary": "A band of carved men, set above the elephants in the sub-base of a temple.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ],
+   "attested": {
+    "by": 1200,
+    "evidence": "Navalakha temple, Sejakpur, 12th century"
+   },
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
   }
  ],
  "relations": [
@@ -9248,6 +9680,218 @@ window.DATA = {
     {
      "source": "hardy",
      "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "kumbha",
+   "type": "part_of",
+   "to": "vedibandha",
+   "source": "hardy",
+   "location": "pdf p.148",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.148"
+    }
+   ]
+  },
+  {
+   "from": "kalasha",
+   "type": "part_of",
+   "to": "vedibandha",
+   "source": "hardy",
+   "location": "pdf p.148",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.148"
+    }
+   ]
+  },
+  {
+   "from": "kapotali",
+   "type": "part_of",
+   "to": "vedibandha",
+   "source": "hardy",
+   "location": "pdf p.148",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.148"
+    }
+   ]
+  },
+  {
+   "from": "khura",
+   "type": "part_of",
+   "to": "kumbha",
+   "source": "hardy",
+   "location": "pdf p.149",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ]
+  },
+  {
+   "from": "chippika",
+   "type": "part_of",
+   "to": "varandika",
+   "source": "hardy",
+   "location": "pdf p.149",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ]
+  },
+  {
+   "from": "pattika",
+   "type": "part_of",
+   "to": "varandika",
+   "source": "hardy",
+   "location": "pdf p.149",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ]
+  },
+  {
+   "from": "tula-pitha",
+   "type": "part_of",
+   "to": "varandika",
+   "source": "hardy",
+   "location": "pdf p.149",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ]
+  },
+  {
+   "from": "kapotali",
+   "type": "part_of",
+   "to": "varandika",
+   "source": "hardy",
+   "location": "pdf p.149",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ]
+  },
+  {
+   "from": "chippika",
+   "type": "equivalent_to",
+   "to": "vedika",
+   "source": "hardy",
+   "location": "pdf p.149",
+   "confidence": "high",
+   "note": "Hardy: the chippika matches the Dravida vedika",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ]
+  },
+  {
+   "from": "antarapatta",
+   "type": "part_of",
+   "to": "pitha",
+   "source": "hardy",
+   "location": "pdf p.149",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ]
+  },
+  {
+   "from": "grasa-mukha",
+   "type": "part_of",
+   "to": "pitha",
+   "source": "hardy",
+   "location": "pdf p.149",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ]
+  },
+  {
+   "from": "gaja-pitha",
+   "type": "part_of",
+   "to": "pitha",
+   "source": "hardy",
+   "location": "pdf p.149",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ]
+  },
+  {
+   "from": "nara-pitha",
+   "type": "part_of",
+   "to": "pitha",
+   "source": "hardy",
+   "location": "pdf p.149",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ]
+  },
+  {
+   "from": "jangha",
+   "type": "used_in",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.149",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ]
+  },
+  {
+   "from": "bhitta",
+   "type": "part_of",
+   "to": "vedibandha",
+   "source": "hardy",
+   "location": "pdf p.148",
+   "confidence": "high",
+   "note": "The plain course beneath the three standard mouldings",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.148"
     }
    ]
   }

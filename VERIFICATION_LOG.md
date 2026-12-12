@@ -5,7 +5,7 @@ It does **not** mean checked against the Sanskrit original. Translations follow 
 
 ## Round 6: temple-architecture terms (2026-12-12)
 
-**Added:** 49 terms and 59 relationships: the three styles (Nagara, Dravida, Vesara), the five Nagara modes (Latina, Shekhari, Bhumija, Phamsana, Valabhi), plan elements (garbhagriha, antarala, the mandapas, ambulatory, platform, enclosure, gateways), towers and their parts (shikhara, amalaka, bhumi, lata and others), Dravida pavilions (vimana, tala, hara, kuta, shala, panjara), and bases and mouldings.
+**Added:** 66 terms and 74 relationships (49 terms in part 1, then 17 wall and base moulding terms in part 2: kumbha, kapotali, khura, varandika, chippika, vedika, jangha, chhadya, bhadra and others, from Hardy's pages 148-149 with the Deogarh, Amrol, Sinnar and Sejakpur examples): the three styles (Nagara, Dravida, Vesara), the five Nagara modes (Latina, Shekhari, Bhumija, Phamsana, Valabhi), plan elements (garbhagriha, antarala, the mandapas, ambulatory, platform, enclosure, gateways), towers and their parts (shikhara, amalaka, bhumi, lata and others), Dravida pavilions (vimana, tala, hara, kuta, shala, panjara), and bases and mouldings.
 
 **Sources:** Adam Hardy's *The Temple Architecture of India* (the glossary on pdf p.248 and the dated examples in the text), the *Encyclopaedia of Indian Temple Architecture* (south, early phase, p.26; north, period of early maturity, p.39), Gravely's *Outline* (p.6), and *Elements of Indian Art* (pp.31 and 54, which also dates the main shilpa texts: Manasara 7th century, Mayamata 8th, Samarangana Sutradhara 11th).
 
