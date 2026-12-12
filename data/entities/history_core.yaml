@@ -1,0 +1,137 @@
+# Historical people and works up to 1300 CE. Every record carries a dated period, taken from the cited source.
+# Where a source gives only a century, the period is that whole century and the summary says so.
+
+- id: chandragupta-ii
+  name: "Chandragupta II"
+  aliases: ["Chandragupta II"]
+  category: king
+  period: {from: 376, to: 415}
+  summary: "Gupta emperor (c. 376-415). The iron pillar now at Mehrauli, Delhi, is ascribed to him."
+  attestations: [{source: hardy, location: "pdf p.154"}]
+  status: reviewed
+
+- id: rajasimha
+  name: Rajasimha
+  aliases: ["Narasimhavarman II", "Narasimhavarma II"]
+  category: king
+  period: {from: 700, to: 728}
+  summary: "Pallava king (700 to c. 728) who built the Kailasanatha temple at Kanchipuram as the ritual centre of his realm."
+  attestations: [{source: hardy, location: "pdf p.214"}]
+  status: reviewed
+
+- id: kirttivarman-i
+  name: "Kirttivarman I"
+  aliases: ["Kirttivarma I"]
+  category: king
+  period: {from: 566, to: 598}
+  summary: "Chalukya king of Badami (566-598), who subjugated the Kadambas."
+  attestations: [{source: eita-south, location: "pdf p.20"}]
+  status: reviewed
+
+- id: mangalesh
+  name: Mangalesh
+  aliases: [Mangalesa]
+  category: king
+  period: {from: 597, to: 609}
+  summary: "Chalukya king of Badami (c. 597-609). The earliest surviving Chalukya stone temples do not seem to be older than his later years."
+  attestations: [{source: eita-south, location: "pdf p.19"}, {source: eita-south, location: "pdf p.26"}]
+  status: reviewed
+
+- id: pulakeshin-ii
+  name: "Pulakeshin II"
+  aliases: ["Pulakesi II"]
+  category: king
+  period: {from: 609, to: 642}
+  summary: "Chalukya king of Badami (c. 609-642). The earliest Chalukya stone temples date from the end of Mangalesh's reign and from his own."
+  attestations: [{source: eita-south, location: "pdf p.19"}, {source: eita-south, location: "pdf p.26"}]
+  status: reviewed
+
+- id: bhoj
+  name: Bhoj
+  aliases: [Bhoja]
+  category: king
+  period: {from: 1000, to: 1055}
+  summary: "Paramara king (1000-55) of Malwa, to whom the unfinished temple at Bhojpur is ascribed. The Samarangana Sutradhara is attributed to him."
+  attestations: [{source: hardy, location: "pdf p.192"}, {source: elements-indian-art, location: "pdf p.54"}]
+  status: reviewed
+
+- id: someshvar-iii
+  name: "Someshvar III"
+  aliases: ["Someshvaradeva III", "Somesvaradeva III"]
+  category: writer
+  period: {from: 1100, to: 1199}
+  summary: "Author of the Abhilashitartha Chintamani. The source gives only the century, the twelfth."
+  attestations: [{source: elements-indian-art, location: "pdf p.54"}]
+  status: reviewed
+
+- id: bhuvandev
+  name: Bhuvandev
+  aliases: [Bhuvanadeva]
+  category: writer
+  period: {from: 1100, to: 1299}
+  summary: "Author of the Aparajitaprccha. The source gives the span as the twelfth or thirteenth century."
+  attestations: [{source: elements-indian-art, location: "pdf p.54"}]
+  status: reviewed
+
+- id: hemadri
+  name: Hemadri
+  aliases: ["Hemādri"]
+  category: writer
+  period: {from: 1200, to: 1299}
+  summary: "Author of the Chaturvarga Chintamani. The source gives only the century, the thirteenth."
+  attestations: [{source: elements-indian-art, location: "pdf p.54"}]
+  status: reviewed
+
+- id: manasara
+  name: Manasara
+  aliases: ["Mānasāra"]
+  category: work
+  period: {from: 600, to: 699}
+  summary: "A text of the shilpa tradition, dated to the seventh century and listed among the prominent texts on temple and image making."
+  attestations: [{source: elements-indian-art, location: "pdf p.54"}]
+  status: reviewed
+
+- id: mayamata
+  name: Mayamata
+  aliases: [Mayamata]
+  category: work
+  period: {from: 700, to: 799}
+  summary: "A south Indian vastushastra, dated to the eighth century by one source and placed by Hardy no later than the close of the tenth century. Its range of one to twelve storeys matches the Samarangana Sutradhara."
+  attestations: [{source: elements-indian-art, location: "pdf p.54"}, {source: hardy-samarangana, location: "pdf p.6"}]
+  status: reviewed
+
+- id: samarangana-sutradhara
+  name: "Samarangana Sutradhara"
+  aliases: ["Samarāṅgaṇasūtradhāra"]
+  category: work
+  period: {from: 1000, to: 1099}
+  summary: "The eleventh-century treatise attributed to King Bhoj. Its chapters on Dravida temples are the subject of a study by Hardy."
+  attestations: [{source: elements-indian-art, location: "pdf p.54"}, {source: hardy-samarangana, location: "pdf p.6"}]
+  status: reviewed
+
+- id: abhilashitartha-chintamani
+  name: "Abhilashitartha Chintamani"
+  aliases: ["Abhilaṣitārthacintāmaṇi"]
+  category: work
+  period: {from: 1100, to: 1199}
+  summary: "A twelfth-century work by Someshvar III, listed among the prominent shilpa texts."
+  attestations: [{source: elements-indian-art, location: "pdf p.54"}]
+  status: reviewed
+
+- id: aparajitaprccha
+  name: Aparajitaprccha
+  aliases: ["Aparājitapṛcchā"]
+  category: work
+  period: {from: 1100, to: 1299}
+  summary: "A work by Bhuvandev of the twelfth or thirteenth century, listed among the texts that govern the northern schools of temple building."
+  attestations: [{source: elements-indian-art, location: "pdf p.54"}, {source: elements-indian-art, location: "pdf p.118"}]
+  status: reviewed
+
+- id: chaturvarga-chintamani
+  name: "Chaturvarga Chintamani"
+  aliases: ["Caturvargacintāmaṇi"]
+  category: work
+  period: {from: 1200, to: 1299}
+  summary: "A thirteenth-century work by Hemadri, listed among the prominent texts."
+  attestations: [{source: elements-indian-art, location: "pdf p.54"}]
+  status: reviewed

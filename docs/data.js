@@ -6,7 +6,8 @@ window.DATA = {
   "texts": {
    "ramayan": "Ramayan",
    "mahabharat": "Mahabharat",
-   "temple": "Temple architecture"
+   "temple": "Temple architecture",
+   "history": "Historical figures and works"
   },
   "categories": {
    "deity": "A god or goddess",
@@ -18,6 +19,8 @@ window.DATA = {
    "bird": "A divine or speaking bird",
    "tribal": "A forest-dweller or tribal king",
    "place": "A place that matters to the stories",
+   "asura": "An asura, daitya or danava",
+   "work": "A text or treatise (needs a period)",
    "king": "A historical king (needs a period)",
    "queen": "A historical queen (needs a period)",
    "scholar": "A historical scholar or teacher (needs a period)",
@@ -81,6 +84,10 @@ window.DATA = {
    "abducted": {
     "label": "abducted",
     "inverse": "abducted by"
+   },
+   "authored": {
+    "label": "wrote",
+    "inverse": "written by"
    },
    "reborn_as": {
     "label": "reborn as",
@@ -212,9 +219,387 @@ window.DATA = {
    "title": "Elements of Indian Art, including Temple Architecture, Iconography and Iconometry (2002)",
    "kind": "book",
    "note": "Lists the main shilpa texts and their dates, and describes the three styles."
+  },
+  "hardy-samarangana": {
+   "id": "hardy-samarangana",
+   "local": true,
+   "title": "Dravida Temples in the Samarangana Sutradhara, Adam Hardy (article)",
+   "kind": "book",
+   "note": "Short study of the Dravida temple chapters of Bhoja's Samarangana Sutradhara; it also dates the Mayamata."
   }
  },
  "entities": [
+  {
+   "id": "chandragupta-ii",
+   "name": "Chandragupta II",
+   "aliases": [
+    "Chandragupta II"
+   ],
+   "category": "king",
+   "period": {
+    "from": 376,
+    "to": 415
+   },
+   "summary": "Gupta emperor (c. 376-415). The iron pillar now at Mehrauli, Delhi, is ascribed to him.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.154"
+    }
+   ],
+   "status": "reviewed",
+   "texts": [
+    "history"
+   ]
+  },
+  {
+   "id": "rajasimha",
+   "name": "Rajasimha",
+   "aliases": [
+    "Narasimhavarman II",
+    "Narasimhavarma II"
+   ],
+   "category": "king",
+   "period": {
+    "from": 700,
+    "to": 728
+   },
+   "summary": "Pallava king (700 to c. 728) who built the Kailasanatha temple at Kanchipuram as the ritual centre of his realm.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.214"
+    }
+   ],
+   "status": "reviewed",
+   "texts": [
+    "history"
+   ]
+  },
+  {
+   "id": "kirttivarman-i",
+   "name": "Kirttivarman I",
+   "aliases": [
+    "Kirttivarma I"
+   ],
+   "category": "king",
+   "period": {
+    "from": 566,
+    "to": 598
+   },
+   "summary": "Chalukya king of Badami (566-598), who subjugated the Kadambas.",
+   "attestations": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.20"
+    }
+   ],
+   "status": "reviewed",
+   "texts": [
+    "history"
+   ]
+  },
+  {
+   "id": "mangalesh",
+   "name": "Mangalesh",
+   "aliases": [
+    "Mangalesa"
+   ],
+   "category": "king",
+   "period": {
+    "from": 597,
+    "to": 609
+   },
+   "summary": "Chalukya king of Badami (c. 597-609). The earliest surviving Chalukya stone temples do not seem to be older than his later years.",
+   "attestations": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.19"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    }
+   ],
+   "status": "reviewed",
+   "texts": [
+    "history"
+   ]
+  },
+  {
+   "id": "pulakeshin-ii",
+   "name": "Pulakeshin II",
+   "aliases": [
+    "Pulakesi II"
+   ],
+   "category": "king",
+   "period": {
+    "from": 609,
+    "to": 642
+   },
+   "summary": "Chalukya king of Badami (c. 609-642). The earliest Chalukya stone temples date from the end of Mangalesh's reign and from his own.",
+   "attestations": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.19"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    }
+   ],
+   "status": "reviewed",
+   "texts": [
+    "history"
+   ]
+  },
+  {
+   "id": "bhoj",
+   "name": "Bhoj",
+   "aliases": [
+    "Bhoja"
+   ],
+   "category": "king",
+   "period": {
+    "from": 1000,
+    "to": 1055
+   },
+   "summary": "Paramara king (1000-55) of Malwa, to whom the unfinished temple at Bhojpur is ascribed. The Samarangana Sutradhara is attributed to him.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.192"
+    },
+    {
+     "source": "elements-indian-art",
+     "location": "pdf p.54"
+    }
+   ],
+   "status": "reviewed",
+   "texts": [
+    "history"
+   ]
+  },
+  {
+   "id": "someshvar-iii",
+   "name": "Someshvar III",
+   "aliases": [
+    "Someshvaradeva III",
+    "Somesvaradeva III"
+   ],
+   "category": "writer",
+   "period": {
+    "from": 1100,
+    "to": 1199
+   },
+   "summary": "Author of the Abhilashitartha Chintamani. The source gives only the century, the twelfth.",
+   "attestations": [
+    {
+     "source": "elements-indian-art",
+     "location": "pdf p.54"
+    }
+   ],
+   "status": "reviewed",
+   "texts": [
+    "history"
+   ]
+  },
+  {
+   "id": "bhuvandev",
+   "name": "Bhuvandev",
+   "aliases": [
+    "Bhuvanadeva"
+   ],
+   "category": "writer",
+   "period": {
+    "from": 1100,
+    "to": 1299
+   },
+   "summary": "Author of the Aparajitaprccha. The source gives the span as the twelfth or thirteenth century.",
+   "attestations": [
+    {
+     "source": "elements-indian-art",
+     "location": "pdf p.54"
+    }
+   ],
+   "status": "reviewed",
+   "texts": [
+    "history"
+   ]
+  },
+  {
+   "id": "hemadri",
+   "name": "Hemadri",
+   "aliases": [
+    "Hemādri"
+   ],
+   "category": "writer",
+   "period": {
+    "from": 1200,
+    "to": 1299
+   },
+   "summary": "Author of the Chaturvarga Chintamani. The source gives only the century, the thirteenth.",
+   "attestations": [
+    {
+     "source": "elements-indian-art",
+     "location": "pdf p.54"
+    }
+   ],
+   "status": "reviewed",
+   "texts": [
+    "history"
+   ]
+  },
+  {
+   "id": "manasara",
+   "name": "Manasara",
+   "aliases": [
+    "Mānasāra"
+   ],
+   "category": "work",
+   "period": {
+    "from": 600,
+    "to": 699
+   },
+   "summary": "A text of the shilpa tradition, dated to the seventh century and listed among the prominent texts on temple and image making.",
+   "attestations": [
+    {
+     "source": "elements-indian-art",
+     "location": "pdf p.54"
+    }
+   ],
+   "status": "reviewed",
+   "texts": [
+    "history"
+   ]
+  },
+  {
+   "id": "mayamata",
+   "name": "Mayamata",
+   "aliases": [
+    "Mayamata"
+   ],
+   "category": "work",
+   "period": {
+    "from": 700,
+    "to": 799
+   },
+   "summary": "A south Indian vastushastra, dated to the eighth century by one source and placed by Hardy no later than the close of the tenth century. Its range of one to twelve storeys matches the Samarangana Sutradhara.",
+   "attestations": [
+    {
+     "source": "elements-indian-art",
+     "location": "pdf p.54"
+    },
+    {
+     "source": "hardy-samarangana",
+     "location": "pdf p.6"
+    }
+   ],
+   "status": "reviewed",
+   "texts": [
+    "history"
+   ]
+  },
+  {
+   "id": "samarangana-sutradhara",
+   "name": "Samarangana Sutradhara",
+   "aliases": [
+    "Samarāṅgaṇasūtradhāra"
+   ],
+   "category": "work",
+   "period": {
+    "from": 1000,
+    "to": 1099
+   },
+   "summary": "The eleventh-century treatise attributed to King Bhoj. Its chapters on Dravida temples are the subject of a study by Hardy.",
+   "attestations": [
+    {
+     "source": "elements-indian-art",
+     "location": "pdf p.54"
+    },
+    {
+     "source": "hardy-samarangana",
+     "location": "pdf p.6"
+    }
+   ],
+   "status": "reviewed",
+   "texts": [
+    "history"
+   ]
+  },
+  {
+   "id": "abhilashitartha-chintamani",
+   "name": "Abhilashitartha Chintamani",
+   "aliases": [
+    "Abhilaṣitārthacintāmaṇi"
+   ],
+   "category": "work",
+   "period": {
+    "from": 1100,
+    "to": 1199
+   },
+   "summary": "A twelfth-century work by Someshvar III, listed among the prominent shilpa texts.",
+   "attestations": [
+    {
+     "source": "elements-indian-art",
+     "location": "pdf p.54"
+    }
+   ],
+   "status": "reviewed",
+   "texts": [
+    "history"
+   ]
+  },
+  {
+   "id": "aparajitaprccha",
+   "name": "Aparajitaprccha",
+   "aliases": [
+    "Aparājitapṛcchā"
+   ],
+   "category": "work",
+   "period": {
+    "from": 1100,
+    "to": 1299
+   },
+   "summary": "A work by Bhuvandev of the twelfth or thirteenth century, listed among the texts that govern the northern schools of temple building.",
+   "attestations": [
+    {
+     "source": "elements-indian-art",
+     "location": "pdf p.54"
+    },
+    {
+     "source": "elements-indian-art",
+     "location": "pdf p.118"
+    }
+   ],
+   "status": "reviewed",
+   "texts": [
+    "history"
+   ]
+  },
+  {
+   "id": "chaturvarga-chintamani",
+   "name": "Chaturvarga Chintamani",
+   "aliases": [
+    "Caturvargacintāmaṇi"
+   ],
+   "category": "work",
+   "period": {
+    "from": 1200,
+    "to": 1299
+   },
+   "summary": "A thirteenth-century work by Hemadri, listed among the prominent texts.",
+   "attestations": [
+    {
+     "source": "elements-indian-art",
+     "location": "pdf p.54"
+    }
+   ],
+   "status": "reviewed",
+   "texts": [
+    "history"
+   ]
+  },
   {
    "id": "shantanu",
    "name": "Shantanu",
@@ -1685,6 +2070,240 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 95 (pdf p.393)"
+    }
+   ],
+   "texts": [
+    "mahabharat"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "varaha",
+   "name": "Varaha",
+   "aliases": [
+    "Varāha",
+    "boar"
+   ],
+   "category": "avatar",
+   "summary": "The boar form of Vishnu. In the Mahabharat's telling he takes it to raise the submerged Earth from the flood and set her back in place on his tusk.",
+   "attestations": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"
+    }
+   ],
+   "texts": [
+    "mahabharat"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "narasimha",
+   "name": "Narasimha",
+   "aliases": [
+    "Narasiṃha",
+    "man-lion"
+   ],
+   "category": "avatar",
+   "summary": "The man-lion form of Vishnu, who tears the Daitya king Hiranyakashipu apart with his claws.",
+   "attestations": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"
+    }
+   ],
+   "texts": [
+    "mahabharat"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "hiranyakashipu",
+   "name": "Hiranyakashipu",
+   "aliases": [
+    "Hiraṇyakaśipu"
+   ],
+   "category": "asura",
+   "summary": "King of the Daityas and enemy of the gods. He rushes at the man-lion with his trident and is torn apart.",
+   "attestations": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"
+    }
+   ],
+   "texts": [
+    "mahabharat"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "vamana",
+   "name": "Vamana",
+   "aliases": [
+    "Vāmana",
+    "dwarf"
+   ],
+   "category": "avatar",
+   "summary": "The dwarf form of Vishnu, born from Aditi as the son of Kashyap. He asks the Danava king Bali for as much land as three paces cover, then grows to cover the Earth and gives it to Indra.",
+   "attestations": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1890)"
+    }
+   ],
+   "texts": [
+    "mahabharat"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "bali",
+   "name": "Bali",
+   "aliases": [
+    "Bali"
+   ],
+   "category": "asura",
+   "summary": "King of the Danavas, who holds a sacrifice and gladly grants the dwarf Vamana's request for three paces of land.",
+   "attestations": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1890)"
+    }
+   ],
+   "texts": [
+    "mahabharat"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "kashyap",
+   "name": "Kashyap",
+   "aliases": [
+    "Kaśyapa",
+    "Kasyapa"
+   ],
+   "category": "sage",
+   "summary": "Sage, father of Vamana by Aditi.",
+   "attestations": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"
+    }
+   ],
+   "texts": [
+    "mahabharat"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "aditi",
+   "name": "Aditi",
+   "aliases": [
+    "Aditi"
+   ],
+   "category": "deity",
+   "summary": "Mother of the gods. Vishnu is born from her womb as the dwarf Vamana.",
+   "attestations": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"
+    }
+   ],
+   "texts": [
+    "mahabharat"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "brihaspati",
+   "name": "Brihaspati",
+   "aliases": [
+    "Bṛhaspati"
+   ],
+   "category": "deity",
+   "summary": "Teacher of the gods, who helps the dwarf Vamana enter Bali's sacrificial hall.",
+   "attestations": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1890)"
+    }
+   ],
+   "texts": [
+    "mahabharat"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "savitri",
+   "name": "Savitri",
+   "aliases": [
+    "Sāvitrī"
+   ],
+   "category": "human",
+   "summary": "Daughter of King Aswapati of Madra. She follows Yama when he takes her husband Satyavan, and her devotion wins Satyavan's life back along with other boons.",
+   "attestations": [
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Vana Parva, Section 293"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Vana Parva, Section 295"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Pativrata Mahatmya Parva, Canto 291 (pdf p.1950)"
+    }
+   ],
+   "texts": [
+    "mahabharat"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "satyavan",
+   "name": "Satyavan",
+   "aliases": [
+    "Satyavān"
+   ],
+   "category": "human",
+   "summary": "Son of a royal sage and husband of Savitri. His allotted days run out, and Yama takes his life, but Savitri wins it back.",
+   "attestations": [
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Vana Parva, Section 293"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Vana Parva, Section 295"
+    }
+   ],
+   "texts": [
+    "mahabharat"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "aswapati",
+   "name": "Aswapati",
+   "aliases": [
+    "Aśvapati",
+    "Ashvapati"
+   ],
+   "category": "human",
+   "summary": "King of Madra, devoted to dharma and long without children, who recited mantras to Savitri Devi. His daughter is named Savitri.",
+   "attestations": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Pativrata Mahatmya Parva, Canto 291 (pdf p.1950)"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Vana Parva, Section 293"
     }
    ],
    "texts": [
@@ -5452,6 +6071,331 @@ window.DATA = {
    "status": "reviewed"
   },
   {
+   "id": "monolithic-temple",
+   "name": "Monolithic temple",
+   "aliases": [
+    "rock-cut shrine in the round"
+   ],
+   "category": "term",
+   "summary": "A temple carved completely in the round out of a single boulder or mountain. The most spectacular is the Kailasa at Ellora. Hardy counts these among Dravida and Nagara temples, not among caves.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.91"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.33"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.214"
+    }
+   ],
+   "attested": {
+    "by": 799,
+    "evidence": "Monolithic temple at Masrur, c. late 8th century, and the Kailasa at Ellora, among the major Dravida temples of the 8th century"
+   },
+   "tags": [
+    "late"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "ratha",
+   "name": "Ratha",
+   "aliases": [
+    "Ratha",
+    "ratha of Mahabalipuram"
+   ],
+   "category": "term",
+   "summary": "A shrine carved from a single rock at Mahabalipuram. The 'five rathas', named for Draupadi, Arjun, Bhim, Dharmaraja and Nakul-Sahdev, show early Dravida roof forms: a plain hut, domed square shrines of two and three tiers, and barrel-roofed ones.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.212"
+    }
+   ],
+   "attested": {
+    "by": 700,
+    "evidence": "The five rathas at Mahabalipuram, c. late 7th century"
+   },
+   "tags": [
+    "late"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "dvi-tala",
+   "name": "Dvi-tala",
+   "aliases": [
+    "two-tier shrine"
+   ],
+   "category": "term",
+   "summary": "A two-storey Dravida shrine. The Iravataneshvara at Kanchipuram is a typical early example.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.214"
+    }
+   ],
+   "attested": {
+    "by": 750,
+    "evidence": "Iravataneshvara temple, Kanchipuram, early 8th century"
+   },
+   "tags": [
+    "late"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "chatus-tala",
+   "name": "Chatus-tala",
+   "aliases": [
+    "four-tier shrine"
+   ],
+   "category": "term",
+   "summary": "A four-tier Dravida shrine. The Kailasanatha at Kanchipuram was the first Dravida monument with as many as four tiers, and a five-projection, four-tier design became the grand temple type of the 11th and 12th centuries.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.216"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.229"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.215"
+    }
+   ],
+   "attested": {
+    "by": 725,
+    "evidence": "Kailasanatha temple, Kanchipuram, early 8th century, with four tiers"
+   },
+   "tags": [
+    "late"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "stellate-plan",
+   "name": "Stellate plan",
+   "aliases": [
+    "star-shaped plan"
+   ],
+   "category": "term",
+   "summary": "A star-shaped temple plan with many pointed projections. In Karnataka it appears around the 11th century. At Dambal the shrine is built on a 24-point star and its hall on a 32-point star.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.229"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.231"
+    }
+   ],
+   "attested": {
+    "by": 1125,
+    "evidence": "Doddabasappa temple, Dambal, early 12th century"
+   },
+   "tags": [
+    "late"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "prati-bhadra",
+   "name": "Prati-bhadra",
+   "aliases": [
+    "Pratibhadra",
+    "intermediate projection"
+   ],
+   "category": "term",
+   "summary": "The intermediate projection of a wall, between the central bhadra and the corner. In one 11th-century Karnata temple it takes the form of a panjara-stambha.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.228"
+    }
+   ],
+   "attested": {
+    "by": 1060,
+    "evidence": "Jodu-Kalashada temple, Sudi, c. 1060"
+   },
+   "tags": [
+    "late"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "panjara-stambha",
+   "name": "Panjara-stambha",
+   "aliases": [
+    "Pañjarastambha"
+   ],
+   "category": "term",
+   "summary": "A pillar or pilaster topped by a panjara.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.228"
+    }
+   ],
+   "attested": {
+    "by": 1060,
+    "evidence": "Jodu-Kalashada temple, Sudi, c. 1060"
+   },
+   "tags": [
+    "late"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "prati",
+   "name": "Prati",
+   "aliases": [
+    "Prati"
+   ],
+   "category": "term",
+   "summary": "A Dravida floor moulding. In the 10th-century Varahi temple at Chaurasi it is carved with makara heads, and later Karnata builders sometimes replaced it with a row of tiny kuta and panjara pavilions.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.230"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.201"
+    }
+   ],
+   "attested": {
+    "by": 930,
+    "evidence": "Varahi temple, Chaurasi, c. 930, with a prati moulding carved with makara heads"
+   },
+   "tags": [
+    "late"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "double-staggered-shala",
+   "name": "Double-staggered shala",
+   "aliases": [
+    "dvi-shala"
+   ],
+   "category": "term",
+   "summary": "A central shala pavilion in which five barrel-roofed forms emerge one from another. In the 11th century it became the standard central feature of Karnata Dravida temples.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.229"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.228"
+    }
+   ],
+   "attested": {
+    "by": 1050,
+    "evidence": "Yellama Gudi, Badami, c. early 11th century; the form became standard in the 11th century"
+   },
+   "tags": [
+    "late"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "mishraka",
+   "name": "Mishraka",
+   "aliases": [
+    "Miśraka",
+    "mixed form"
+   ],
+   "category": "term",
+   "summary": "A 'mixed' form: in the 11th and 12th centuries Karnata builders deliberately combined Nagara and Dravida parts, for example by projecting a Nagara tower from the body of a Dravida shrine.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.230"
+    }
+   ],
+   "attested": {
+    "by": 1100,
+    "evidence": "Karnata Dravida experiments with mixed forms in the 11th and 12th centuries"
+   },
+   "tags": [
+    "late"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "hoysala-style",
+   "name": "Hoysala style",
+   "aliases": [
+    "Hoysala temples"
+   ],
+   "category": "term",
+   "summary": "The temple style of the Hoysalas of southern Karnataka, an offshoot of the Karnata Dravida tradition. About 300 temples survive. They are usually simpler in design than those of northern Karnataka but richly carved in soapstone, often with stellate plans, on a platform (jagati).",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.231"
+    }
+   ],
+   "attested": {
+    "by": 1160,
+    "evidence": "Hoysaleshvara temple, Halebid, completed c. 1160"
+   },
+   "tags": [
+    "late"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
    "id": "kumbha",
    "name": "Kumbha",
    "aliases": [
@@ -6100,6 +7044,62 @@ window.DATA = {
   }
  ],
  "relations": [
+  {
+   "from": "bhoj",
+   "type": "authored",
+   "to": "samarangana-sutradhara",
+   "source": "elements-indian-art",
+   "location": "pdf p.54",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "elements-indian-art",
+     "location": "pdf p.54"
+    }
+   ]
+  },
+  {
+   "from": "someshvar-iii",
+   "type": "authored",
+   "to": "abhilashitartha-chintamani",
+   "source": "elements-indian-art",
+   "location": "pdf p.54",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "elements-indian-art",
+     "location": "pdf p.54"
+    }
+   ]
+  },
+  {
+   "from": "bhuvandev",
+   "type": "authored",
+   "to": "aparajitaprccha",
+   "source": "elements-indian-art",
+   "location": "pdf p.54",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "elements-indian-art",
+     "location": "pdf p.54"
+    }
+   ]
+  },
+  {
+   "from": "hemadri",
+   "type": "authored",
+   "to": "chaturvarga-chintamani",
+   "source": "elements-indian-art",
+   "location": "pdf p.54",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "elements-indian-art",
+     "location": "pdf p.54"
+    }
+   ]
+  },
   {
    "from": "shantanu",
    "type": "parent_of",
@@ -7821,6 +8821,147 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Sambhava Parva, Canto 95 (pdf p.393)"
+    }
+   ]
+  },
+  {
+   "from": "vishnu",
+   "type": "avatar_of",
+   "to": "varaha",
+   "source": "mahabharata-menon",
+   "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"
+    }
+   ]
+  },
+  {
+   "from": "vishnu",
+   "type": "avatar_of",
+   "to": "narasimha",
+   "source": "mahabharata-menon",
+   "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"
+    }
+   ]
+  },
+  {
+   "from": "vishnu",
+   "type": "avatar_of",
+   "to": "vamana",
+   "source": "mahabharata-menon",
+   "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"
+    }
+   ]
+  },
+  {
+   "from": "narasimha",
+   "type": "killed",
+   "to": "hiranyakashipu",
+   "source": "mahabharata-menon",
+   "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"
+    }
+   ]
+  },
+  {
+   "from": "kashyap",
+   "type": "parent_of",
+   "to": "vamana",
+   "source": "mahabharata-menon",
+   "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"
+    }
+   ]
+  },
+  {
+   "from": "aditi",
+   "type": "parent_of",
+   "to": "vamana",
+   "source": "mahabharata-menon",
+   "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"
+    }
+   ]
+  },
+  {
+   "from": "brihaspati",
+   "type": "helped",
+   "to": "vamana",
+   "source": "mahabharata-menon",
+   "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1890)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1890)"
+    }
+   ]
+  },
+  {
+   "from": "aswapati",
+   "type": "parent_of",
+   "to": "savitri",
+   "source": "mahabharata-ganguli",
+   "location": "Vana Parva, Section 293",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Vana Parva, Section 293"
+    }
+   ]
+  },
+  {
+   "from": "savitri",
+   "type": "spouse_of",
+   "to": "satyavan",
+   "source": "mahabharata-ganguli",
+   "location": "Vana Parva, Section 295",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Vana Parva, Section 295"
+    }
+   ]
+  },
+  {
+   "from": "dharma",
+   "type": "helped",
+   "to": "draupadi",
+   "source": "mahabharata-ganguli",
+   "location": "Sabha Parva, Section 66",
+   "confidence": "high",
+   "note": "Unseen, he covers her with clothes as hers are dragged off",
+   "checked_in": [
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Sabha Parva, Section 66"
     }
    ]
   },
@@ -10573,6 +11714,220 @@ window.DATA = {
    ]
   },
   {
+   "from": "ratha",
+   "type": "used_in",
+   "to": "dravida",
+   "source": "hardy",
+   "location": "pdf p.212",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.212"
+    }
+   ]
+  },
+  {
+   "from": "dvi-tala",
+   "type": "used_in",
+   "to": "dravida",
+   "source": "hardy",
+   "location": "pdf p.214",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.214"
+    }
+   ]
+  },
+  {
+   "from": "chatus-tala",
+   "type": "used_in",
+   "to": "dravida",
+   "source": "hardy",
+   "location": "pdf p.216",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.216"
+    }
+   ]
+  },
+  {
+   "from": "prati",
+   "type": "used_in",
+   "to": "dravida",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "monolithic-temple",
+   "type": "used_in",
+   "to": "dravida",
+   "source": "hardy",
+   "location": "pdf p.91",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.91"
+    }
+   ]
+  },
+  {
+   "from": "monolithic-temple",
+   "type": "used_in",
+   "to": "nagara",
+   "source": "hardy",
+   "location": "pdf p.91",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.91"
+    }
+   ]
+  },
+  {
+   "from": "stellate-plan",
+   "type": "used_in",
+   "to": "karnata-dravida",
+   "source": "hardy",
+   "location": "pdf p.229",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.229"
+    }
+   ]
+  },
+  {
+   "from": "stellate-plan",
+   "type": "used_in",
+   "to": "bhumija",
+   "source": "hardy",
+   "location": "pdf p.229",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.229"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.231"
+    }
+   ]
+  },
+  {
+   "from": "stellate-plan",
+   "type": "used_in",
+   "to": "hoysala-style",
+   "source": "hardy",
+   "location": "pdf p.231",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.231"
+    }
+   ]
+  },
+  {
+   "from": "jagati",
+   "type": "used_in",
+   "to": "hoysala-style",
+   "source": "hardy",
+   "location": "pdf p.231",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.231"
+    }
+   ]
+  },
+  {
+   "from": "prati-bhadra",
+   "type": "used_in",
+   "to": "karnata-dravida",
+   "source": "hardy",
+   "location": "pdf p.228",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.228"
+    }
+   ]
+  },
+  {
+   "from": "panjara-stambha",
+   "type": "type_of",
+   "to": "stambha",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "double-staggered-shala",
+   "type": "type_of",
+   "to": "shala",
+   "source": "hardy",
+   "location": "pdf p.229",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.229"
+    }
+   ]
+  },
+  {
+   "from": "mishraka",
+   "type": "used_in",
+   "to": "karnata-dravida",
+   "source": "hardy",
+   "location": "pdf p.230",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.230"
+    }
+   ]
+  },
+  {
+   "from": "hoysala-style",
+   "type": "type_of",
+   "to": "karnata-dravida",
+   "source": "hardy",
+   "location": "pdf p.231",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.231"
+    }
+   ]
+  },
+  {
    "from": "kumbha",
    "type": "part_of",
    "to": "vedibandha",
@@ -11507,6 +12862,207 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.50)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "narayan-creation",
+   "title": "Narayan on Shesh, and the first lotus",
+   "kanda": "Vana Parva",
+   "summary": "At the end of an age the universe is one ocean, and the serpent Shesh serves as the couch on which Narayan rests. When the urge to create stirs in him he wakes, and a lotus grows from his navel. Four-faced Brahma comes out of it and, finding the world empty, creates nine great sages, among them Marichi, through whom beings of every kind come into the world.",
+   "characters": [
+    "vishnu",
+    "shesh",
+    "brahma"
+   ],
+   "source": "mahabharata-menon",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1888)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "varaha-earth",
+   "title": "Varaha lifts the Earth",
+   "kanda": "Vana Parva",
+   "summary": "When the world is one vast sea, Vishnu searches for firm ground from which to begin creation. He takes the form of a huge boar, dives deep, raises the submerged Earth on one tusk, and sets her back in her place.",
+   "characters": [
+    "vishnu",
+    "varaha"
+   ],
+   "source": "mahabharata-menon",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "narasimha-hiranyakashipu",
+   "title": "Narasimha and Hiranyakashipu",
+   "kanda": "Vana Parva",
+   "summary": "Vishnu takes the form of a half-man, half-lion and approaches the Daitya king Hiranyakashipu in his hall. The king, enemy of the gods, takes up his trident and charges at the strange creature. Narasimha leaps into the air and tears him apart with his claws.",
+   "characters": [
+    "vishnu",
+    "narasimha",
+    "hiranyakashipu"
+   ],
+   "source": "mahabharata-menon",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "vamana-bali",
+   "title": "Vamana and Bali's three paces",
+   "kanda": "Vana Parva",
+   "summary": "Vishnu is born again from Aditi as the dwarf Vamana, a son of Kashyap. With Brihaspati's help he enters the sacrificial hall of the Danava king Bali, and asks for land that three paces will cover. Bali agrees gladly. Vamana takes on his universal form, covers the Earth in three steps, and gives it to Indra.",
+   "characters": [
+    "vamana",
+    "bali",
+    "brihaspati",
+    "aditi",
+    "kashyap",
+    "indra",
+    "vishnu"
+   ],
+   "source": "mahabharata-menon",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1890)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "dice-game",
+   "title": "The dice game and Draupadi in the assembly",
+   "kanda": "Sabha Parva",
+   "summary": "Urged on by gamblers, Yudhishthir loses everything, then himself, and then stakes Draupadi. Dushasan drags her by the hair into the assembly. As her clothes are pulled away, new ones appear one after another. She calls on Krishna, but the text says that Dharma, unseen, covers her.",
+   "characters": [
+    "yudhishthir",
+    "draupadi",
+    "dushasan",
+    "dharma",
+    "krishna"
+   ],
+   "source": "mahabharata-ganguli",
+   "checked_in": [
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Sabha Parva, Section 66"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "karn-armour",
+   "title": "Karn gives his armour to Indra",
+   "kanda": "Vana Parva",
+   "summary": "Surya warns Karn in a dream that Indra will come to him disguised as a Brahmin to beg for his natural armour and ear-rings, which make him invincible, and tells him to ask in return for a dart that never fails. When Indra comes, Karn cuts the armour and ear-rings from his own body and gives them away, and receives the dart.",
+   "characters": [
+    "karn",
+    "surya",
+    "indra",
+    "arjun"
+   ],
+   "source": "mahabharata-ganguli",
+   "checked_in": [
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Vana Parva, Section 298"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Vana Parva, Section 299"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Vana Parva, Section 300"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Vana Parva, Section 308"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Kundala Harana Parva, Canto 298 (pdf p.1974)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Kundala Harana Parva, Canto 300 (pdf p.1979)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "savitri-satyavan",
+   "title": "Savitri and Satyavan",
+   "kanda": "Vana Parva",
+   "summary": "Aswapati of Madra offers his daughter Savitri as bride to a royal sage's son, Satyavan. When Satyavan's days run out, Yama draws out his life and binds it in a noose. Savitri follows Yama south and, by her devotion and wise words, wins boon after boon. Yama releases Satyavan, promising him four hundred years of life and a hundred sons by Savitri.",
+   "characters": [
+    "savitri",
+    "satyavan",
+    "aswapati",
+    "dharma"
+   ],
+   "source": "mahabharata-ganguli",
+   "checked_in": [
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Vana Parva, Section 293"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Vana Parva, Section 295"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Pativrata Mahatmya Parva, Canto 291 (pdf p.1950)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "yaksha-prashna",
+   "title": "The Yaksha's questions",
+   "kanda": "Vana Parva",
+   "summary": "The Pandavas, tormented by thirst, come to a lake guarded by an unseen Yaksha. He tells them that anyone who drinks without first answering his questions will die, and Arjun shoots blindly at the voice. Yudhishthir answers the Yaksha's questions, about what makes a person happy, what is most wonderful, what the path is and what the news is, and the Yaksha offers to revive his dead brothers.",
+   "characters": [
+    "yudhishthir",
+    "arjun",
+    "bhim",
+    "nakul",
+    "sahdev"
+   ],
+   "source": "mahabharata-ganguli",
+   "checked_in": [
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Vana Parva, Section 310"
+    },
+    {
+     "source": "mahabharata-ganguli",
+     "location": "Vana Parva, Section 311"
     }
    ],
    "status": "reviewed"

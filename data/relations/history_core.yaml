@@ -1,0 +1,6 @@
+# Relationships among the historical people and works.
+
+- {from: bhoj, type: authored, to: samarangana-sutradhara, source: elements-indian-art, location: "pdf p.54", confidence: high, checked_in: [{source: elements-indian-art, location: "pdf p.54"}]}
+- {from: someshvar-iii, type: authored, to: abhilashitartha-chintamani, source: elements-indian-art, location: "pdf p.54", confidence: high, checked_in: [{source: elements-indian-art, location: "pdf p.54"}]}
+- {from: bhuvandev, type: authored, to: aparajitaprccha, source: elements-indian-art, location: "pdf p.54", confidence: high, checked_in: [{source: elements-indian-art, location: "pdf p.54"}]}
+- {from: hemadri, type: authored, to: chaturvarga-chintamani, source: elements-indian-art, location: "pdf p.54", confidence: high, checked_in: [{source: elements-indian-art, location: "pdf p.54"}]}

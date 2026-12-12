@@ -10,7 +10,7 @@ vocab = d["vocab"]
 source_ids = {s["id"] for s in d["sources"]}
 errors, warnings = [], []
 LATEST = (vocab.get("scope") or {}).get("latest_year_ce", 1300)   # nothing dated after this year (CE) is allowed
-HISTORICAL = {"king", "queen", "scholar", "poet", "writer"}   # real people: must carry a dated period
+HISTORICAL = {"king", "queen", "scholar", "poet", "writer", "work"}   # real people: must carry a dated period
 
 
 

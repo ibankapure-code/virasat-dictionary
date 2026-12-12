@@ -9,6 +9,7 @@ texts:
   ramayan: Ramayan
   mahabharat: Mahabharat
   temple: Temple architecture
+  history: Historical figures and works
 
 categories:
   deity: A god or goddess
@@ -20,6 +21,8 @@ categories:
   bird: A divine or speaking bird
   tribal: A forest-dweller or tribal king
   place: A place that matters to the stories
+  asura: An asura, daitya or danava
+  work: A text or treatise (needs a period)
   king: A historical king (needs a period)
   queen: A historical queen (needs a period)
   scholar: A historical scholar or teacher (needs a period)
@@ -41,6 +44,7 @@ relation_types:
   rules:       {label: "rules",       inverse: "ruled by"}
   cursed:      {label: "cursed",      inverse: "cursed by"}
   abducted:    {label: "abducted",    inverse: "abducted by"}
+  authored:    {label: "wrote",       inverse: "written by"}
   reborn_as:   {label: "reborn as",   inverse: "reborn from"}
   part_of:     {label: "part of",     inverse: "has part"}
   type_of:     {label: "a kind of",   inverse: "has kind"}

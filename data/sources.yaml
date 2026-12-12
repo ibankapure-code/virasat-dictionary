@@ -82,3 +82,10 @@
   title: Elements of Indian Art, including Temple Architecture, Iconography and Iconometry (2002)
   kind: book
   note: Lists the main shilpa texts and their dates, and describes the three styles.
+
+- id: hardy-samarangana
+  local: true
+  title: Dravida Temples in the Samarangana Sutradhara, Adam Hardy (article)
+  kind: book
+  note: Short study of the Dravida temple chapters of Bhoja's Samarangana Sutradhara; it also dates the Mayamata.
+

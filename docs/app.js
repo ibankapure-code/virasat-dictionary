@@ -18,10 +18,12 @@
   });
   D.stories.forEach(function (s) { s.characters.forEach(function (c) { (storiesOf[c] = storiesOf[c] || []).push(s); }); });
   var storyById = {}; D.stories.forEach(function (s) { storyById[s.id] = s; });
-  var TEXTS = V.texts, CATC = { deity: '#c0501a', avatar: '#b8761a', sage: '#1f7a72', human: '#3f5bb0', vanara: '#5f8a2c', rakshasa: '#a3324a', bird: '#7b5aa6', tribal: '#8d7a2e', place: '#7a7a7a', term: '#b08224', king: '#3f5bb0', queen: '#3f5bb0', scholar: '#1f7a72', poet: '#1f7a72', writer: '#1f7a72' };
+  var TEXTS = V.texts, CATC = { deity: '#c0501a', avatar: '#b8761a', sage: '#1f7a72', human: '#3f5bb0', vanara: '#5f8a2c', rakshasa: '#a3324a', bird: '#7b5aa6', tribal: '#8d7a2e', place: '#7a7a7a', term: '#b08224', king: '#3f5bb0', queen: '#3f5bb0', scholar: '#1f7a72', poet: '#1f7a72', writer: '#1f7a72', asura: '#a3324a', work: '#7b5aa6' };
   var isTerm = function (e) { return e.category === 'term'; };
   var catColor = function (e) { return CATC[e.category] || '#888'; };
-  var people = D.entities.filter(function (e) { return !isTerm(e); });
+  var isHist = function (e) { return (e.texts || []).indexOf('history') >= 0; };
+  var people = D.entities.filter(function (e) { return !isTerm(e) && !isHist(e); });
+  var hist = D.entities.filter(isHist);
   var terms = D.entities.filter(isTerm);
 
   // style of each term (Nagara, Dravida, Orissan, Karnata, General) found by following used_in / type_of / part_of edges
@@ -98,6 +100,7 @@
       tile('#/people', epic, 'Characters', 'Epic people, gods and creatures') +
       tile('#/stories', D.stories.length, 'Stories', 'Episodes, with where retellings differ') +
       tile('#/terms', terms.length, 'Temple terms', 'Nagara, Dravida, Orissan, Karnata') +
+      tile('#/history', hist.length, 'History', 'Kings, writers and works, to 1300 CE') +
       tile('#/explore', D.relations.length, 'Relationships', 'Explore the whole web') + '</div>';
     h += '<div class="split"><div class="panel" id="storyPanel">' + storyPanel(randStory) + '</div>' +
       '<div class="panel"><div class="eyebrow">Term of the day</div><h2 style="margin-top:0">' + esc(tod.name) + '</h2>' +
@@ -223,6 +226,7 @@
       '<div class="entry-head">' + catBadge(e) + textBadges(e) + verBadge(e) + '</div><h1>' + esc(e.name) + '</h1>' +
       (e.aliases && e.aliases.length ? '<div class="aka">Also known as: ' + esc(e.aliases.join(', ')) + '</div>' : '') +
       '<p class="lede">' + esc(e.summary) + '</p>';
+    if (e.period) h += '<div class="callout ok"><b>' + (e.category === 'work' ? 'Composed' : 'Active') + ': ' + periodLabel(e) + '.</b> Dates are as given in the source; where it names only a century, the whole century is shown. <a href="#/timeline">See the timeline</a></div>';
     if (e.attested) h += '<div class="callout ok"><b>Earliest dated evidence: by ' + yearLabel(e.attested.by) + '.</b> ' + esc(e.attested.evidence) + '. <a href="#/timeline">See the timeline</a></div>';
     if (e.status === 'partly_reviewed') h += '<div class="callout"><b>Partly checked.</b> Still unchecked: ' + esc(e.todo || '') + '</div>';
     if (e.status === 'draft') h += '<div class="callout">Draft entry: not yet checked against a book.</div>';
@@ -269,7 +273,7 @@
   /* ---------- EXPLORER ---------- */
   function vExplore(set, focus) {
     setTitle('Explore'); set = set || 'ramayan';
-    var sets = { ramayan: 'Ramayan', mahabharat: 'Mahabharat', temple: 'Temple terms', all: 'Everything' };
+    var sets = { ramayan: 'Ramayan', mahabharat: 'Mahabharat', temple: 'Temple terms', history: 'History', all: 'Everything' };
     var types = Object.keys(V.relation_types), activeTypes = {}; types.forEach(function (t) { activeTypes[t] = true; });
     var h = '<h1>Explore the network</h1><p class="lead">Every character, god and term is a dot; every recorded relationship a line. Drag to move, scroll to zoom, click a dot to read about it, double-click to open it.</p>' +
       '<div class="tabs">' + Object.keys(sets).map(function (k) { return '<a class="btn' + (k === set ? ' on' : '') + '" href="#/explore/' + k + '">' + sets[k] + '</a>'; }).join('') + '</div>' +
@@ -382,27 +386,51 @@
   function vTimeline() {
     setTitle('Timeline');
     var rows = ['Nagara', 'Dravida', 'Vesara', 'Orissan', 'Karnata', 'General'].filter(function (s) { return terms.some(function (t) { return termStyle[t.id] === s && t.attested; }); });
-    var x0 = -150, x1 = 1330, W = 1200, L = 110, rowH = 96, H = 70 + rows.length * rowH;
+    var x0 = -150, x1 = 1330, W = 1200, L = 110, rowH = 96;
     function X(y) { return L + (y - x0) / (x1 - x0) * (W - L - 20); }
-    var s = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Timeline of temple terms by earliest dated evidence">';
+    var hs = hist.filter(function (e) { return e.period; }).sort(function (a, b) { return a.period.from - b.period.from; }), lanesEnd = [], placed = [];
+    hs.forEach(function (e) { var l = 0, xs = X(e.period.from); while (lanesEnd[l] != null && lanesEnd[l] > xs - 6) l++; var xe = Math.max(X(e.period.to), xs + 8); var lab = e.name.length * 7.2 + 14; lanesEnd[l] = xe + (xe - xs < lab ? lab : 0); placed.push({ e: e, lane: l, xs: xs, xe: xe }); });
+    var histH = hs.length ? 60 + lanesEnd.length * 22 : 0, H = 70 + rows.length * rowH + histH;
+    var s = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Timeline of temple terms and historical people by date">';
     for (var y = -100; y <= 1300; y += 100) { s += '<line x1="' + X(y) + '" y1="34" x2="' + X(y) + '" y2="' + (H - 10) + '" stroke="var(--line)" stroke-width="1"/><text x="' + X(y) + '" y="22" text-anchor="middle">' + (y === 0 ? '1 CE' : y < 0 ? (-y) + ' BCE' : y) + '</text>'; }
     s += '<line x1="' + X(1300) + '" y1="30" x2="' + X(1300) + '" y2="' + (H - 6) + '" stroke="var(--accent)" stroke-width="2.5"/><text x="' + (X(1300) - 6) + '" y="' + (H - 14) + '" text-anchor="end" style="fill:var(--accent);font-weight:700">limit of this dictionary: 1300 CE</text>';
+    var col = { Nagara: '#c0501a', Dravida: '#3f5bb0', Orissan: '#a3324a', Karnata: '#1f7a72', Vesara: '#7b5aa6', General: '#b08224' };
     rows.forEach(function (st, ri) {
       var y0 = 44 + ri * rowH; if (ri % 2 === 0) s += '<rect x="0" y="' + y0 + '" width="' + W + '" height="' + rowH + '" fill="var(--surface2)" opacity=".4"/>';
       s += '<text class="rowlab" x="10" y="' + (y0 + rowH / 2 + 4) + '">' + st + '</text>';
       var items = terms.filter(function (t) { return termStyle[t.id] === st && t.attested; }).sort(function (a, b) { return a.attested.by - b.attested.by; });
-      var lastX = []; items.forEach(function (t, i) {
+      var lastX = []; items.forEach(function (t) {
         var cx = X(t.attested.by), lane = 0; while (lane < 5 && lastX[lane] != null && cx - lastX[lane] < 16) lane++; lastX[lane] = cx;
-        s += '<circle class="dot" data-id="' + t.id + '" cx="' + cx + '" cy="' + (y0 + 16 + lane * 15) + '" r="6.5" fill="' + (st === 'Nagara' ? '#c0501a' : st === 'Dravida' ? '#3f5bb0' : st === 'Orissan' ? '#a3324a' : st === 'Karnata' ? '#1f7a72' : st === 'Vesara' ? '#7b5aa6' : '#b08224') + '" stroke="var(--surface)" stroke-width="2"><title>' + esc(t.name + ' — by ' + yearLabel(t.attested.by)) + '</title></circle>';
+        s += '<circle class="dot" data-id="' + t.id + '" cx="' + cx + '" cy="' + (y0 + 16 + lane * 15) + '" r="6.5" fill="' + col[st] + '" stroke="var(--surface)" stroke-width="2"><title>' + esc(t.name + ' — by ' + yearLabel(t.attested.by)) + '</title></circle>';
       });
     });
+    if (hs.length) {
+      var hy = 44 + rows.length * rowH; s += '<rect x="0" y="' + hy + '" width="' + W + '" height="' + histH + '" fill="var(--surface2)" opacity=".4"/><text class="rowlab" x="10" y="' + (hy + 26) + '">People</text><text class="rowlab" x="10" y="' + (hy + 42) + '">and works</text>';
+      placed.forEach(function (p) {
+        var yy = hy + 16 + p.lane * 22, w = p.xe - p.xs, c = CATC[p.e.category] || '#888', inside = w > p.e.name.length * 7 + 14;
+        s += '<g class="dot" data-id="' + p.e.id + '"><rect x="' + p.xs + '" y="' + yy + '" width="' + w + '" height="16" rx="8" fill="' + c + '" opacity=".85"><title>' + esc(p.e.name + ' — ' + periodLabel(p.e)) + '</title></rect><text x="' + (inside ? p.xs + 8 : (p.xe > X(1150) ? p.xs - 6 : p.xe + 6)) + '" y="' + (yy + 12) + '" text-anchor="' + (inside || p.xe <= X(1150) ? 'start' : 'end') + '" style="' + (inside ? 'fill:#fff' : '') + ';font-size:11px;pointer-events:none">' + esc(p.e.name) + '</text></g>';
+      });
+    }
     s += '</svg>';
-    var h = '<h1>Timeline of temple terms</h1><p class="lead">Each dot is a term, placed at the earliest dated evidence we found for the feature: a dated monument or a text of known date. Everything sits at or before the 1300 CE limit. Click a dot to open its entry.</p><div class="tl">' + s + '</div>' +
-      '<p class="note" style="color:var(--muted);font-size:.9rem;margin-top:10px">The dating is of the feature, not of the first time its name was written down. Rows group terms by the style they belong to.</p>';
+    var h = '<h1>Timeline</h1><p class="lead">Temple terms are placed at the earliest dated evidence we found for the feature. Kings, writers and works are shown as bars covering the span given in their source. Everything sits at or before the 1300 CE limit. Click anything to open it.</p><div class="tl">' + s + '</div>' +
+      '<p class="note" style="color:var(--muted);font-size:.9rem;margin-top:10px">The dating of a term is of the feature, not of the first time its name was written down. Where a source gives only a century for a person or work, the bar covers that whole century.</p>';
     var v = view(h);
     $$('.dot', v).forEach(function (d) { d.addEventListener('click', function () { location.hash = '#/e/' + d.dataset.id; }); });
   }
-
+  function periodLabel(e) { var p = e.period; if (!p) return ''; function f(y) { return y < 0 ? (-y) + ' BCE' : y; } return f(p.from) + '–' + f(p.to) + ' CE'; }
+  function vHistory() {
+    setTitle('History');
+    var st = { q: '', cat: '' }, cats = {}; hist.forEach(function (e) { cats[e.category] = 1; });
+    var h = '<h1>History</h1><p class="lead">Kings, writers and works of the early period, each with a dated span taken from its source. Nothing here is later than 1300 CE. <a href="#/timeline">See them on the timeline →</a></p><div class="filters"><input class="field" id="q" type="search" placeholder="Filter…" aria-label="Filter">' +
+      '<div class="grp"><span class="lab">Kind</span><button class="chip on" data-f="cat" data-v="">All</button>' + Object.keys(cats).sort().map(function (c) { return '<button class="chip" data-f="cat" data-v="' + c + '"><span class="dot" style="--c:' + (CATC[c] || '#888') + '"></span>' + Cap(c) + '</button>'; }).join('') + '</div><span class="count" id="cnt"></span></div><div class="grid" id="grid"></div>';
+    var v = view(h);
+    function draw() {
+      var q = fold(st.q), rows = hist.filter(function (e) { return (!st.cat || e.category === st.cat) && (!q || enames(e).some(function (n) { return fold(n).indexOf(q) >= 0; })); }).sort(function (a, b) { return a.period.from - b.period.from; });
+      $('#grid').innerHTML = rows.map(function (e) { return '<a class="card" href="#/e/' + e.id + '"><div class="chips">' + catBadge(e) + '<span class="badge plain">' + esc(periodLabel(e)) + '</span></div><h3>' + esc(e.name) + '</h3><p>' + esc(e.summary) + '</p></a>'; }).join('') || '<div class="empty">No match.</div>';
+      $('#cnt').textContent = rows.length + ' shown';
+    }
+    wireFilters(v, st, draw); draw();
+  }
   /* ---------- ABOUT ---------- */
   function vAbout() {
     setTitle('About');
@@ -471,8 +499,8 @@
     killGraphs(); tipHide(); $('#nav').classList.remove('open');
     var raw = location.hash.replace(/^#\/?/, ''), p = raw.split('/').map(function (x) { try { return decodeURIComponent(x); } catch (e) { return x; } });
     var name = p[0] || '';
-    if (name && !p[1] && byId[name] && ['people', 'terms', 'stories', 'temple', 'explore', 'timeline', 'about'].indexOf(name) < 0) { location.replace('#/e/' + name); return; }  // old-style links
-    ({ '': vHome, people: vPeople, terms: vTerms, stories: vStories, story: function () { vStory(p[1]); }, e: function () { vEntry(p[1]); }, explore: function () { vExplore(p[1], p[2]); }, tree: function () { vTree(p[1]); }, temple: function () { vTemple(p[1]); }, timeline: vTimeline, about: vAbout }[name] || vNotFound)();
+    if (name && !p[1] && byId[name] && ['people', 'terms', 'stories', 'temple', 'explore', 'timeline', 'history', 'about'].indexOf(name) < 0) { location.replace('#/e/' + name); return; }  // old-style links
+    ({ '': vHome, people: vPeople, terms: vTerms, stories: vStories, story: function () { vStory(p[1]); }, e: function () { vEntry(p[1]); }, explore: function () { vExplore(p[1], p[2]); }, tree: function () { vTree(p[1]); }, temple: function () { vTemple(p[1]); }, timeline: vTimeline, history: vHistory, about: vAbout }[name] || vNotFound)();
     $$('nav a').forEach(function (a) { a.classList.toggle('on', a.dataset.nav === (name === 'e' || name === 'tree' ? '' : name === 'story' ? 'stories' : name)); });
     window.scrollTo(0, 0); var v = $('#view'); v.focus({ preventScroll: true });
   }

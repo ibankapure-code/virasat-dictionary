@@ -3,6 +3,18 @@
 Verification means: checked against the text of a book we hold or a public-domain translation we downloaded. Page and section references are given in each entry.
 It does **not** mean checked against the Sanskrit original. Translations follow one recension each and can differ from other editions.
 
+## Round 8: late temple terms, Puranic stories, history (2026-12-12)
+
+**Temple terms (11):** monolithic temple, ratha, dvi-tala, chatus-tala, stellate plan, prati-bhadra, panjara-stambha, prati, double-staggered shala, mishraka and the Hoysala style. Source: Hardy, with dated examples (the rathas at Mahabalipuram, the Kailasanatha at Kanchipuram, Dambal, Sudi, Chaurasi, Halebid). *Not yet covered:* Rashtrakuta-specific terms beyond the monolithic Kailasa, and a fuller Hoysala vocabulary (mouldings, bracket figures, lathe-turned pillars), because the local books describe these without naming them.
+
+**Stories (8):** Narayan on Shesh and the first lotus, Varaha lifts the Earth, Narasimha and Hiranyakashipu, Vamana and Bali (all from Menon, pdf pp.1888-1890, where they are recited in the Mahabharat), the dice game and Draupadi in the assembly (Ganguli, Sabha Parva Sec 66), Karn gives his armour to Indra (Ganguli Vana Parva Secs 298-300 and 308), Savitri and Satyavan (Ganguli Vana Parva Secs 293 and 295), and the Yaksha's questions (Ganguli Vana Parva Secs 310-311). The dice-game story records that in Ganguli's version Dharma, unseen, covers Draupadi, though she calls on Krishna. Eleven characters were added for them.
+
+**History (15):** nine people and six works, each with a dated span.
+- Kings: Chandragupta II (c. 376-415; Hardy p.154), Rajasimha of the Pallavas (700-c. 728; Hardy p.214), the Chalukyas Kirttivarman I (566-598), Mangalesh (c. 597-609) and Pulakeshin II (c. 609-642; EITA pp.19-20), and Bhoj of the Paramaras (1000-55; Hardy p.192).
+- Writers and works: Someshvar III, Bhuvandev and Hemadri, and the Manasara, Mayamata, Samarangana Sutradhara, Abhilashitartha Chintamani, Aparajitaprccha and Chaturvarga Chintamani (centuries from *Elements of Indian Art* p.54; the Mayamata and Samarangana Sutradhara also from Hardy's article).
+- Where the source gives only a century, the period is that century, and the summary says so.
+- **Left out because the dates could not be read reliably:** Krishna I and Dantidurga of the Rashtrakutas (the page scan is garbled; Hardy gives c. 754 for Dantidurga's rise).
+
 ## Round 7: Orissan and Karnata terms, and 17 more stories (2026-12-12)
 
 **Orissan terms (7):** rekha deul, pidha deul, jagamohana, khakhara, ghanta, samvarana, ghata-pallava. Source: Hardy, with dated examples (Parasurameshvara c. 650, Vaital Deul c. 750, Mukteshvara c. 960, Varahi at Chaurasi c. 930). These are Orissan names for forms already in the dictionary under their Nagara names; each is linked to its counterpart.

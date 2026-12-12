@@ -1,0 +1,122 @@
+# Temple architecture terms, part 5: Pallava, Rashtrakuta, later Chalukya and Hoysala forms. Source: Hardy.
+
+- id: monolithic-temple
+  name: "Monolithic temple"
+  aliases: ["rock-cut shrine in the round"]
+  category: term
+  summary: "A temple carved completely in the round out of a single boulder or mountain. The most spectacular is the Kailasa at Ellora. Hardy counts these among Dravida and Nagara temples, not among caves."
+  attestations: [{source: hardy, location: "pdf p.91"}, {source: hardy, location: "pdf p.33"}, {source: hardy, location: "pdf p.214"}]
+  attested: {by: 799, evidence: "Monolithic temple at Masrur, c. late 8th century, and the Kailasa at Ellora, among the major Dravida temples of the 8th century"}
+  tags: [late]
+  texts: [temple]
+  status: reviewed
+
+- id: ratha
+  name: Ratha
+  aliases: [Ratha, "ratha of Mahabalipuram"]
+  category: term
+  summary: "A shrine carved from a single rock at Mahabalipuram. The 'five rathas', named for Draupadi, Arjun, Bhim, Dharmaraja and Nakul-Sahdev, show early Dravida roof forms: a plain hut, domed square shrines of two and three tiers, and barrel-roofed ones."
+  attestations: [{source: hardy, location: "pdf p.212"}]
+  attested: {by: 700, evidence: "The five rathas at Mahabalipuram, c. late 7th century"}
+  tags: [late]
+  texts: [temple]
+  status: reviewed
+
+- id: dvi-tala
+  name: Dvi-tala
+  aliases: ["two-tier shrine"]
+  category: term
+  summary: "A two-storey Dravida shrine. The Iravataneshvara at Kanchipuram is a typical early example."
+  attestations: [{source: hardy, location: "pdf p.214"}]
+  attested: {by: 750, evidence: "Iravataneshvara temple, Kanchipuram, early 8th century"}
+  tags: [late]
+  texts: [temple]
+  status: reviewed
+
+- id: chatus-tala
+  name: Chatus-tala
+  aliases: ["four-tier shrine"]
+  category: term
+  summary: "A four-tier Dravida shrine. The Kailasanatha at Kanchipuram was the first Dravida monument with as many as four tiers, and a five-projection, four-tier design became the grand temple type of the 11th and 12th centuries."
+  attestations: [{source: hardy, location: "pdf p.216"}, {source: hardy, location: "pdf p.229"}, {source: hardy, location: "pdf p.215"}]
+  attested: {by: 725, evidence: "Kailasanatha temple, Kanchipuram, early 8th century, with four tiers"}
+  tags: [late]
+  texts: [temple]
+  status: reviewed
+
+- id: stellate-plan
+  name: "Stellate plan"
+  aliases: ["star-shaped plan"]
+  category: term
+  summary: "A star-shaped temple plan with many pointed projections. In Karnataka it appears around the 11th century. At Dambal the shrine is built on a 24-point star and its hall on a 32-point star."
+  attestations: [{source: hardy, location: "pdf p.229"}, {source: hardy, location: "pdf p.231"}]
+  attested: {by: 1125, evidence: "Doddabasappa temple, Dambal, early 12th century"}
+  tags: [late]
+  texts: [temple]
+  status: reviewed
+
+- id: prati-bhadra
+  name: Prati-bhadra
+  aliases: [Pratibhadra, "intermediate projection"]
+  category: term
+  summary: "The intermediate projection of a wall, between the central bhadra and the corner. In one 11th-century Karnata temple it takes the form of a panjara-stambha."
+  attestations: [{source: hardy, location: "pdf p.228"}]
+  attested: {by: 1060, evidence: "Jodu-Kalashada temple, Sudi, c. 1060"}
+  tags: [late]
+  texts: [temple]
+  status: reviewed
+
+- id: panjara-stambha
+  name: Panjara-stambha
+  aliases: ["Pañjarastambha"]
+  category: term
+  summary: "A pillar or pilaster topped by a panjara."
+  attestations: [{source: hardy, location: "pdf p.248 (glossary)"}, {source: hardy, location: "pdf p.228"}]
+  attested: {by: 1060, evidence: "Jodu-Kalashada temple, Sudi, c. 1060"}
+  tags: [late]
+  texts: [temple]
+  status: reviewed
+
+- id: prati
+  name: Prati
+  aliases: [Prati]
+  category: term
+  summary: "A Dravida floor moulding. In the 10th-century Varahi temple at Chaurasi it is carved with makara heads, and later Karnata builders sometimes replaced it with a row of tiny kuta and panjara pavilions."
+  attestations: [{source: hardy, location: "pdf p.248 (glossary)"}, {source: hardy, location: "pdf p.230"}, {source: hardy, location: "pdf p.201"}]
+  attested: {by: 930, evidence: "Varahi temple, Chaurasi, c. 930, with a prati moulding carved with makara heads"}
+  tags: [late]
+  texts: [temple]
+  status: reviewed
+
+- id: double-staggered-shala
+  name: "Double-staggered shala"
+  aliases: [dvi-shala]
+  category: term
+  summary: "A central shala pavilion in which five barrel-roofed forms emerge one from another. In the 11th century it became the standard central feature of Karnata Dravida temples."
+  attestations: [{source: hardy, location: "pdf p.229"}, {source: hardy, location: "pdf p.228"}]
+  attested: {by: 1050, evidence: "Yellama Gudi, Badami, c. early 11th century; the form became standard in the 11th century"}
+  tags: [late]
+  texts: [temple]
+  status: reviewed
+
+- id: mishraka
+  name: Mishraka
+  aliases: ["Miśraka", "mixed form"]
+  category: term
+  summary: "A 'mixed' form: in the 11th and 12th centuries Karnata builders deliberately combined Nagara and Dravida parts, for example by projecting a Nagara tower from the body of a Dravida shrine."
+  attestations: [{source: hardy, location: "pdf p.230"}]
+  attested: {by: 1100, evidence: "Karnata Dravida experiments with mixed forms in the 11th and 12th centuries"}
+  tags: [late]
+  texts: [temple]
+  status: reviewed
+
+- id: hoysala-style
+  name: "Hoysala style"
+  aliases: ["Hoysala temples"]
+  category: term
+  summary: "The temple style of the Hoysalas of southern Karnataka, an offshoot of the Karnata Dravida tradition. About 300 temples survive. They are usually simpler in design than those of northern Karnataka but richly carved in soapstone, often with stellate plans, on a platform (jagati)."
+  attestations: [{source: hardy, location: "pdf p.231"}]
+  attested: {by: 1160, evidence: "Hoysaleshvara temple, Halebid, completed c. 1160"}
+  tags: [late]
+  texts: [temple]
+  status: reviewed

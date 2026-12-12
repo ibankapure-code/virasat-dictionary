@@ -1,0 +1,17 @@
+# Relationships for the late terms. Each is checked in Hardy.
+
+- {from: ratha, type: used_in, to: dravida, source: hardy, location: "pdf p.212", confidence: high, checked_in: [{source: hardy, location: "pdf p.212"}]}
+- {from: dvi-tala, type: used_in, to: dravida, source: hardy, location: "pdf p.214", confidence: high, checked_in: [{source: hardy, location: "pdf p.214"}]}
+- {from: chatus-tala, type: used_in, to: dravida, source: hardy, location: "pdf p.216", confidence: high, checked_in: [{source: hardy, location: "pdf p.216"}]}
+- {from: prati, type: used_in, to: dravida, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: monolithic-temple, type: used_in, to: dravida, source: hardy, location: "pdf p.91", confidence: high, checked_in: [{source: hardy, location: "pdf p.91"}]}
+- {from: monolithic-temple, type: used_in, to: nagara, source: hardy, location: "pdf p.91", confidence: high, checked_in: [{source: hardy, location: "pdf p.91"}]}
+- {from: stellate-plan, type: used_in, to: karnata-dravida, source: hardy, location: "pdf p.229", confidence: high, checked_in: [{source: hardy, location: "pdf p.229"}]}
+- {from: stellate-plan, type: used_in, to: bhumija, source: hardy, location: "pdf p.229", confidence: high, checked_in: [{source: hardy, location: "pdf p.229"}, {source: hardy, location: "pdf p.231"}]}
+- {from: stellate-plan, type: used_in, to: hoysala-style, source: hardy, location: "pdf p.231", confidence: high, checked_in: [{source: hardy, location: "pdf p.231"}]}
+- {from: jagati, type: used_in, to: hoysala-style, source: hardy, location: "pdf p.231", confidence: high, checked_in: [{source: hardy, location: "pdf p.231"}]}
+- {from: prati-bhadra, type: used_in, to: karnata-dravida, source: hardy, location: "pdf p.228", confidence: high, checked_in: [{source: hardy, location: "pdf p.228"}]}
+- {from: panjara-stambha, type: type_of, to: stambha, source: hardy, location: "pdf p.248 (glossary)", confidence: high, checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: double-staggered-shala, type: type_of, to: shala, source: hardy, location: "pdf p.229", confidence: high, checked_in: [{source: hardy, location: "pdf p.229"}]}
+- {from: mishraka, type: used_in, to: karnata-dravida, source: hardy, location: "pdf p.230", confidence: high, checked_in: [{source: hardy, location: "pdf p.230"}]}
+- {from: hoysala-style, type: type_of, to: karnata-dravida, source: hardy, location: "pdf p.231", confidence: high, checked_in: [{source: hardy, location: "pdf p.231"}]}

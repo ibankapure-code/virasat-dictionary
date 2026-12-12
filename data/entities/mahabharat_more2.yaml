@@ -1,0 +1,100 @@
+# Puranic avatar stories told in the Mahabharat, and the Savitri and Satyavan episode. Facts checked in Menon and Ganguli.
+
+- id: varaha
+  name: Varaha
+  aliases: ["Varāha", boar]
+  category: avatar
+  summary: "The boar form of Vishnu. In the Mahabharat's telling he takes it to raise the submerged Earth from the flood and set her back in place on his tusk."
+  attestations: [{source: mahabharata-menon, location: "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"}]
+  texts: [mahabharat]
+  status: reviewed
+
+- id: narasimha
+  name: Narasimha
+  aliases: ["Narasiṃha", man-lion]
+  category: avatar
+  summary: "The man-lion form of Vishnu, who tears the Daitya king Hiranyakashipu apart with his claws."
+  attestations: [{source: mahabharata-menon, location: "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"}]
+  texts: [mahabharat]
+  status: reviewed
+
+- id: hiranyakashipu
+  name: Hiranyakashipu
+  aliases: ["Hiraṇyakaśipu"]
+  category: asura
+  summary: "King of the Daityas and enemy of the gods. He rushes at the man-lion with his trident and is torn apart."
+  attestations: [{source: mahabharata-menon, location: "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"}]
+  texts: [mahabharat]
+  status: reviewed
+
+- id: vamana
+  name: Vamana
+  aliases: ["Vāmana", dwarf]
+  category: avatar
+  summary: "The dwarf form of Vishnu, born from Aditi as the son of Kashyap. He asks the Danava king Bali for as much land as three paces cover, then grows to cover the Earth and gives it to Indra."
+  attestations: [{source: mahabharata-menon, location: "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"}, {source: mahabharata-menon, location: "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1890)"}]
+  texts: [mahabharat]
+  status: reviewed
+
+- id: bali
+  name: Bali
+  aliases: [Bali]
+  category: asura
+  summary: "King of the Danavas, who holds a sacrifice and gladly grants the dwarf Vamana's request for three paces of land."
+  attestations: [{source: mahabharata-menon, location: "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1890)"}]
+  texts: [mahabharat]
+  status: reviewed
+
+- id: kashyap
+  name: Kashyap
+  aliases: ["Kaśyapa", Kasyapa]
+  category: sage
+  summary: "Sage, father of Vamana by Aditi."
+  attestations: [{source: mahabharata-menon, location: "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"}]
+  texts: [mahabharat]
+  status: reviewed
+
+- id: aditi
+  name: Aditi
+  aliases: [Aditi]
+  category: deity
+  summary: "Mother of the gods. Vishnu is born from her womb as the dwarf Vamana."
+  attestations: [{source: mahabharata-menon, location: "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"}]
+  texts: [mahabharat]
+  status: reviewed
+
+- id: brihaspati
+  name: Brihaspati
+  aliases: ["Bṛhaspati"]
+  category: deity
+  summary: "Teacher of the gods, who helps the dwarf Vamana enter Bali's sacrificial hall."
+  attestations: [{source: mahabharata-menon, location: "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1890)"}]
+  texts: [mahabharat]
+  status: reviewed
+
+- id: savitri
+  name: Savitri
+  aliases: ["Sāvitrī"]
+  category: human
+  summary: "Daughter of King Aswapati of Madra. She follows Yama when he takes her husband Satyavan, and her devotion wins Satyavan's life back along with other boons."
+  attestations: [{source: mahabharata-ganguli, location: "Vana Parva, Section 293"}, {source: mahabharata-ganguli, location: "Vana Parva, Section 295"}, {source: mahabharata-menon, location: "Pativrata Mahatmya Parva, Canto 291 (pdf p.1950)"}]
+  texts: [mahabharat]
+  status: reviewed
+
+- id: satyavan
+  name: Satyavan
+  aliases: ["Satyavān"]
+  category: human
+  summary: "Son of a royal sage and husband of Savitri. His allotted days run out, and Yama takes his life, but Savitri wins it back."
+  attestations: [{source: mahabharata-ganguli, location: "Vana Parva, Section 293"}, {source: mahabharata-ganguli, location: "Vana Parva, Section 295"}]
+  texts: [mahabharat]
+  status: reviewed
+
+- id: aswapati
+  name: Aswapati
+  aliases: ["Aśvapati", Ashvapati]
+  category: human
+  summary: "King of Madra, devoted to dharma and long without children, who recited mantras to Savitri Devi. His daughter is named Savitri."
+  attestations: [{source: mahabharata-menon, location: "Pativrata Mahatmya Parva, Canto 291 (pdf p.1950)"}, {source: mahabharata-ganguli, location: "Vana Parva, Section 293"}]
+  texts: [mahabharat]
+  status: reviewed

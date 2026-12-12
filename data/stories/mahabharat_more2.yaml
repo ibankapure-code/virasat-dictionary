@@ -1,0 +1,73 @@
+# More Mahabharat and Puranic stories. Each is checked in the cited translation; summaries are in our own words.
+
+- id: narayan-creation
+  title: "Narayan on Shesh, and the first lotus"
+  kanda: "Vana Parva"
+  summary: "At the end of an age the universe is one ocean, and the serpent Shesh serves as the couch on which Narayan rests. When the urge to create stirs in him he wakes, and a lotus grows from his navel. Four-faced Brahma comes out of it and, finding the world empty, creates nine great sages, among them Marichi, through whom beings of every kind come into the world."
+  characters: [vishnu, shesh, brahma]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1888)"}, {source: mahabharata-menon, location: "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"}]
+  status: reviewed
+
+- id: varaha-earth
+  title: "Varaha lifts the Earth"
+  kanda: "Vana Parva"
+  summary: "When the world is one vast sea, Vishnu searches for firm ground from which to begin creation. He takes the form of a huge boar, dives deep, raises the submerged Earth on one tusk, and sets her back in her place."
+  characters: [vishnu, varaha]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"}]
+  status: reviewed
+
+- id: narasimha-hiranyakashipu
+  title: "Narasimha and Hiranyakashipu"
+  kanda: "Vana Parva"
+  summary: "Vishnu takes the form of a half-man, half-lion and approaches the Daitya king Hiranyakashipu in his hall. The king, enemy of the gods, takes up his trident and charges at the strange creature. Narasimha leaps into the air and tears him apart with his claws."
+  characters: [vishnu, narasimha, hiranyakashipu]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"}]
+  status: reviewed
+
+- id: vamana-bali
+  title: "Vamana and Bali's three paces"
+  kanda: "Vana Parva"
+  summary: "Vishnu is born again from Aditi as the dwarf Vamana, a son of Kashyap. With Brihaspati's help he enters the sacrificial hall of the Danava king Bali, and asks for land that three paces will cover. Bali agrees gladly. Vamana takes on his universal form, covers the Earth in three steps, and gives it to Indra."
+  characters: [vamana, bali, brihaspati, aditi, kashyap, indra, vishnu]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1889)"}, {source: mahabharata-menon, location: "Vana Parva, Jayadrath episode just before Canto 271 (pdf p.1890)"}]
+  status: reviewed
+
+- id: dice-game
+  title: "The dice game and Draupadi in the assembly"
+  kanda: "Sabha Parva"
+  summary: "Urged on by gamblers, Yudhishthir loses everything, then himself, and then stakes Draupadi. Dushasan drags her by the hair into the assembly. As her clothes are pulled away, new ones appear one after another. She calls on Krishna, but the text says that Dharma, unseen, covers her."
+  characters: [yudhishthir, draupadi, dushasan, dharma, krishna]
+  source: mahabharata-ganguli
+  checked_in: [{source: mahabharata-ganguli, location: "Sabha Parva, Section 66"}]
+  status: reviewed
+
+- id: karn-armour
+  title: "Karn gives his armour to Indra"
+  kanda: "Vana Parva"
+  summary: "Surya warns Karn in a dream that Indra will come to him disguised as a Brahmin to beg for his natural armour and ear-rings, which make him invincible, and tells him to ask in return for a dart that never fails. When Indra comes, Karn cuts the armour and ear-rings from his own body and gives them away, and receives the dart."
+  characters: [karn, surya, indra, arjun]
+  source: mahabharata-ganguli
+  checked_in: [{source: mahabharata-ganguli, location: "Vana Parva, Section 298"}, {source: mahabharata-ganguli, location: "Vana Parva, Section 299"}, {source: mahabharata-ganguli, location: "Vana Parva, Section 300"}, {source: mahabharata-ganguli, location: "Vana Parva, Section 308"}, {source: mahabharata-menon, location: "Kundala Harana Parva, Canto 298 (pdf p.1974)"}, {source: mahabharata-menon, location: "Kundala Harana Parva, Canto 300 (pdf p.1979)"}]
+  status: reviewed
+
+- id: savitri-satyavan
+  title: "Savitri and Satyavan"
+  kanda: "Vana Parva"
+  summary: "Aswapati of Madra offers his daughter Savitri as bride to a royal sage's son, Satyavan. When Satyavan's days run out, Yama draws out his life and binds it in a noose. Savitri follows Yama south and, by her devotion and wise words, wins boon after boon. Yama releases Satyavan, promising him four hundred years of life and a hundred sons by Savitri."
+  characters: [savitri, satyavan, aswapati, dharma]
+  source: mahabharata-ganguli
+  checked_in: [{source: mahabharata-ganguli, location: "Vana Parva, Section 293"}, {source: mahabharata-ganguli, location: "Vana Parva, Section 295"}, {source: mahabharata-menon, location: "Pativrata Mahatmya Parva, Canto 291 (pdf p.1950)"}]
+  status: reviewed
+
+- id: yaksha-prashna
+  title: "The Yaksha's questions"
+  kanda: "Vana Parva"
+  summary: "The Pandavas, tormented by thirst, come to a lake guarded by an unseen Yaksha. He tells them that anyone who drinks without first answering his questions will die, and Arjun shoots blindly at the voice. Yudhishthir answers the Yaksha's questions, about what makes a person happy, what is most wonderful, what the path is and what the news is, and the Yaksha offers to revive his dead brothers."
+  characters: [yudhishthir, arjun, bhim, nakul, sahdev]
+  source: mahabharata-ganguli
+  checked_in: [{source: mahabharata-ganguli, location: "Vana Parva, Section 310"}, {source: mahabharata-ganguli, location: "Vana Parva, Section 311"}]
+  status: reviewed
