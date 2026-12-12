@@ -1,0 +1,161 @@
+# Royal houses of Ayodhya (Ikshvaku dynasty) and Mithila (Videha), plus their sages.
+# Summaries are short and in our own words. Status "draft" = not yet checked against a real edition.
+
+- id: dasharatha
+  name: Dasharatha
+  aliases: [Dasaratha]
+  category: human
+  summary: "King of Ayodhya in the Ikshvaku line, son of Aja, and father of Rama, Lakshmana, Bharata and Shatrughna. Held to an old promise to Kaikeyi, he lets Rama be exiled and dies after Rama leaves."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 275 (pdf p.1902)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1944)"}]
+  status: reviewed
+
+- id: kausalya
+  name: Kausalya
+  category: human
+  summary: "Queen of Dasharatha and mother of Rama."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]
+  status: reviewed
+
+- id: kaikeyi
+  name: Kaikeyi
+  category: human
+  summary: "Queen of Dasharatha and mother of Bharata. Prompted by her maid Manthara, she holds Dasharatha to an old promise and demands Bharata's coronation and Rama's fourteen-year exile."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 275 (pdf p.1902)"}, {source: valmiki-dutt, location: "Ayodhya Kanda, Section IX (Dutt)"}]
+  variants: [{source: mahabharata-menon, note: "Told here as one old promise with two demands. Valmiki tells of two boons that Dasharatha granted her long before (Ayodhya IX)."}]
+  status: reviewed
+
+- id: sumitra
+  name: Sumitra
+  category: human
+  summary: "Queen of Dasharatha and mother of the twins Lakshmana and Shatrughna."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]
+  status: reviewed
+
+- id: manthara
+  name: Manthara
+  category: human
+  summary: "Kaikeyi's hunchbacked maid, who turns the queen against Rama's coronation."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 274 (pdf p.1899)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 275 (pdf p.1902)"}]
+  variants: [{source: mahabharata-menon, note: "Brahma sends the Gandharvi Dundubhi to earth, where she is born as the hunchbacked Manthara to stir up the quarrel that brings about Ravana's fall."}]
+  status: reviewed
+
+- id: rama
+  name: Rama
+  aliases: [Ramachandra, Raghava, Dasharathi, Kakutstha, Raghunatha]
+  category: avatar
+  summary: "Eldest son of Dasharatha and hero of the Ramayan. Goes into forest exile, loses Sita to Ravana, and kills Ravana with the help of the vanara army. Regarded as an avatar of Vishnu."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 274 (pdf p.1899)"}, {source: rao-iconography, location: "Dasavatara chapter (pdf p.371-372)"}]
+  status: reviewed
+
+- id: lakshmana
+  name: Lakshmana
+  aliases: [Lakshman, Saumitri]
+  category: human
+  summary: "Rama's devoted younger brother and companion in exile, twin of Shatrughna. Kills Indrajit. Traditionally regarded as an incarnation of Shesha."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 287 (pdf p.1939)"}, {source: temple-rituals-murty, location: "Tirunakshatra Utsavas (pdf p.21)"}]
+  status: reviewed
+
+- id: bharata
+  name: Bharata
+  category: human
+  summary: "Son of Kaikeyi. Condemns his mother's plan, follows Rama to Chitrakuta, and when Rama will not return, rules from Nandigrama with Rama's sandals before him until Rama comes back."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1903)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1946)"}]
+  status: reviewed
+
+- id: shatrughna
+  name: Shatrughna
+  category: human
+  summary: "Twin brother of Lakshmana, who goes with Bharata to Chitrakuta and stays with him."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1903)"}]
+  status: reviewed
+
+- id: janaka
+  name: Janaka
+  aliases: [Seeradhwaja]
+  category: human
+  summary: "King of Mithila in Videha and father of Sita, whom he found while ploughing and raised as his daughter. He offers her hand to whoever can pass the test of the great bow of the god of gods."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XIII (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section LXVI (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section LXVII (Dutt)"}]
+  variants: [{source: mahabharata-menon, note: "Sita is said to have been created by Tvashta to be Rama's wife."}]
+  status: reviewed
+
+- id: sita
+  name: Sita
+  aliases: [Janaki, Vaidehi, Maithili, Bhumija]
+  category: avatar
+  summary: "Wife of Rama and daughter of Janaka, who found her while ploughing. Abducted by Ravana and held in Lanka, she is rescued after his death and proves her purity. In the Uttara Kanda she is later banished, bears twin sons in Valmiki's care, and returns into the earth. In the gods' praise of Rama after the war she is named Lakshmi."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 276 (pdf p.1907)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1944)"}, {source: rao-iconography, location: "Dasavatara chapter (pdf p.373)"}, {source: valmiki-dutt, location: "Bala Kanda, Section LXVI (Dutt)"}, {source: valmiki-dutt, location: "Yuddha Kanda, Section CXVIII (Dutt)"}, {source: valmiki-dutt, location: "Yuddha Kanda, Section CXIX (Dutt)"}]
+  variants: [{source: mahabharata-menon, note: "Created by Tvashta to be Rama's wife."}, {source: mahabharata-menon, note: "After the war Rama harshly doubts her, and the gods Vayu, Agni, Varuna and Brahma vouch for her purity."}]
+  status: reviewed
+
+- id: urmila
+  name: Urmila
+  category: human
+  summary: "Daughter of Janaka, younger sister of Sita, and wife of Lakshmana."
+  attestations: [{source: valmiki-dutt, location: "Bala Kanda, Section LXXI (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section LXXII (Dutt)"}, {source: valmiki-dutt, location: "Ayodhya Kanda, Section CXVIII (Dutt)"}]
+  status: reviewed
+
+- id: lava
+  name: Lava
+  category: human
+  summary: "One of the twin sons of Rama and Sita, born under Valmiki's care and raised and educated by him."
+  attestations: [{source: rao-iconography, location: "Dasavatara chapter (pdf p.373)"}]
+  status: reviewed
+
+- id: kusha
+  name: Kusha
+  category: human
+  summary: "The other twin son of Rama and Sita, born under Valmiki's care and raised and educated by him."
+  attestations: [{source: rao-iconography, location: "Dasavatara chapter (pdf p.373)"}]
+  status: reviewed
+
+- id: vashishtha
+  name: Vashishtha
+  aliases: [Vasishtha]
+  category: sage
+  summary: "Royal preceptor (kulaguru) of the Ikshvaku house, who helps crown Rama."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 275 (pdf p.1901)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1946)"}]
+  status: reviewed
+
+- id: vishvamitra
+  name: Vishvamitra
+  aliases: [Visvamitra]
+  category: sage
+  summary: "Sage who takes the young Rama and Lakshmana to protect his sacrifice from rakshasas, teaches them divine weapons, and takes them to Mithila."
+  attestations: [{source: valmiki-dutt, location: "Bala Kanda, Section XXVII (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XXVIII (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section L (Dutt)"}]
+  status: reviewed
+
+- id: rishyasringa
+  name: Rishyasringa
+  aliases: [Rishyashringa, Rhishyasringa]
+  category: sage
+  summary: "Young sage, son of Vibhandaka, brought to Dasharatha's court as the husband of Santa. With Vasishtha he officiates at the sacrifice that brings Dasharatha his sons."
+  attestations: [{source: valmiki-dutt, location: "Bala Kanda, Section IX (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section X (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XIII (Dutt)"}]
+  status: reviewed
+
+- id: gautama
+  name: Gautama
+  category: sage
+  summary: "Sage, husband of Ahalya, who curses her and Indra after Indra's deception."
+  attestations: [{source: valmiki-dutt, location: "Bala Kanda, Section XLVIII (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XLIX (Dutt)"}]
+  status: reviewed
+
+- id: ahalya
+  name: Ahalya
+  category: human
+  summary: "Wife of Gautama, cursed after Indra's deception and delivered from the curse when Rama and Lakshmana enter the hermitage."
+  attestations: [{source: valmiki-dutt, location: "Bala Kanda, Section XLVIII (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XLIX (Dutt)"}]
+  status: reviewed
+
+- id: parashurama
+  name: Parashurama
+  category: avatar
+  summary: "Warrior-sage of Bhrigu's line and an avatar of Vishnu, who confronts Rama after the bow is broken and withdraws to Mount Mahendra."
+  attestations: [{source: rao-iconography, location: "Dasavatara chapter (pdf p.371)"}, {source: valmiki-dutt, location: "Bala Kanda, Section LXXIV (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section LXXVI (Dutt)"}]
+  status: reviewed
+
+- id: guha
+  name: Guha
+  category: tribal
+  summary: "Nishada king of Sringaverapura and a dear friend of Rama, who welcomes him on the bank of the Ganga and prepares a resting place for him."
+  attestations: [{source: valmiki-dutt, location: "Bala Kanda, Section I (Dutt)"}, {source: valmiki-dutt, location: "Ayodhya Kanda, Section L (Dutt)"}, {source: valmiki-dutt, location: "Ayodhya Kanda, Section LI (Dutt)"}]
+  status: reviewed

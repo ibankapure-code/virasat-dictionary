@@ -1,0 +1,133 @@
+# One line per relationship: {from, type, to, source, location, confidence}.
+# Direction matters for parent_of, avatar_of, teacher_of, killed, serves, helped, rules, cursed (from -> to).
+# spouse_of, sibling_of, ally_of and enemy_of are written once and read both ways.
+# "variant: true" marks something that differs between retellings; the note says how.
+
+# ---- Ikshvaku family ----
+- {from: dasharatha, type: parent_of, to: rama, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]}
+- {from: kausalya, type: parent_of, to: rama, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]}
+- {from: dasharatha, type: parent_of, to: bharata, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]}
+- {from: kaikeyi, type: parent_of, to: bharata, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]}
+- {from: dasharatha, type: parent_of, to: lakshmana, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]}
+- {from: sumitra, type: parent_of, to: lakshmana, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]}
+- {from: dasharatha, type: parent_of, to: shatrughna, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]}
+- {from: sumitra, type: parent_of, to: shatrughna, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]}
+- {from: dasharatha, type: spouse_of, to: kausalya, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]}
+- {from: dasharatha, type: spouse_of, to: kaikeyi, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]}
+- {from: dasharatha, type: spouse_of, to: sumitra, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]}
+- {from: rama, type: sibling_of, to: lakshmana, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]}
+- {from: rama, type: sibling_of, to: bharata, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]}
+- {from: rama, type: sibling_of, to: shatrughna, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]}
+- {from: bharata, type: sibling_of, to: shatrughna, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]}
+- {from: lakshmana, type: sibling_of, to: shatrughna, source: valmiki, location: "Bala", confidence: high, note: "Twins", checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]}
+- {from: bharata, type: sibling_of, to: lakshmana, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]}
+- {from: manthara, type: serves, to: kaikeyi, source: valmiki, location: "Ayodhya", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 275 (pdf p.1902)"}]}
+- {from: rama, type: spouse_of, to: sita, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]}
+- {from: lakshmana, type: spouse_of, to: urmila, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section LXXII (Dutt)"}]}
+- {from: rama, type: parent_of, to: lava, source: valmiki, location: "Uttara", confidence: high, note: "Uttara Kanda is regarded by many scholars as a later addition", checked_in: [{source: rao-iconography, location: "Dasavatara chapter (pdf p.373)"}]}
+- {from: sita, type: parent_of, to: lava, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: rao-iconography, location: "Dasavatara chapter (pdf p.373)"}]}
+- {from: rama, type: parent_of, to: kusha, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: rao-iconography, location: "Dasavatara chapter (pdf p.373)"}]}
+- {from: sita, type: parent_of, to: kusha, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: rao-iconography, location: "Dasavatara chapter (pdf p.373)"}]}
+- {from: lava, type: sibling_of, to: kusha, source: valmiki, location: "Uttara", confidence: high, note: "Twins", checked_in: [{source: rao-iconography, location: "Dasavatara chapter (pdf p.373)"}]}
+
+# ---- Mithila ----
+- {from: janaka, type: parent_of, to: sita, source: valmiki, location: "Bala", confidence: high, note: "Foster father; Sita was found in a furrow, so earth (Bhumi) is traditionally called her mother", checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]}
+- {from: janaka, type: parent_of, to: urmila, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section LXXI (Dutt)"}]}
+- {from: sita, type: sibling_of, to: urmila, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: valmiki-dutt, location: "Ayodhya Kanda, Section CXVIII (Dutt)"}]}
+- {from: janaka, type: rules, to: mithila, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section XIII (Dutt)"}]}
+- {from: dasharatha, type: rules, to: ayodhya, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section VI (Dutt)"}]}
+- {from: rama, type: rules, to: ayodhya, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1946)"}]}
+
+# ---- Divine identity ----
+- {from: vishnu, type: avatar_of, to: rama, source: valmiki, location: "Bala, Uttara", confidence: high, note: "Rama is called Vishnu's avatar in the Bala and Uttara kandas, which many scholars treat as later additions. Core kandas portray him as a human hero.", checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 274 (pdf p.1899)"}, {source: rao-iconography, location: "Dasavatara chapter (pdf p.371-372)"}]}
+- {from: lakshmi, type: avatar_of, to: sita, source: valmiki, location: "Yuddha, Uttara", confidence: high, checked_in: [{source: valmiki-dutt, location: "Yuddha Kanda, Section CXIX (Dutt)"}]}
+- {from: shesha, type: avatar_of, to: lakshmana, source: valmiki, location: "Uttara", confidence: medium, checked_in: [{source: temple-rituals-murty, location: "Tirunakshatra Utsavas (pdf p.21)"}]}
+- {from: vishnu, type: avatar_of, to: parashurama, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: rao-iconography, location: "Dasavatara chapter (pdf p.371)"}]}
+- {from: vishnu, type: spouse_of, to: lakshmi, source: valmiki, location: "Bala", confidence: high}
+- {from: surya, type: parent_of, to: sugriva, source: valmiki, location: "Bala, Kishkindha", confidence: high, checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section XVII (Dutt)"}]}
+- {from: indra, type: parent_of, to: vali, source: valmiki, location: "Bala, Kishkindha", confidence: high, checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section XVII (Dutt)"}]}
+- {from: vayu, type: parent_of, to: hanuman, source: valmiki, location: "Kishkindha", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 280 (pdf p.1922)"}, {source: valmiki-dutt, location: "Kishkindha Kanda, Section IV (Dutt)"}]}
+- {from: brahma, type: parent_of, to: jambavan, source: valmiki, location: "Bala", confidence: medium, checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section XVII (Dutt)"}]}
+
+# ---- Sages and teachers ----
+- {from: vashishtha, type: teacher_of, to: rama, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: valmiki-dutt, location: "Ayodhya Kanda, Section CXI (Dutt)"}]}
+- {from: vishvamitra, type: teacher_of, to: rama, source: valmiki, location: "Bala", confidence: high, note: "Taught divine weapons", checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section XXVII (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XXVIII (Dutt)"}]}
+- {from: vishvamitra, type: teacher_of, to: lakshmana, source: valmiki, location: "Bala", confidence: high}
+- {from: rishyasringa, type: helped, to: dasharatha, source: valmiki, location: "Bala", confidence: high, note: "Performed the sacrifice for sons", checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section XIII (Dutt)"}]}
+- {from: gautama, type: spouse_of, to: ahalya, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section XLVIII (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XLIX (Dutt)"}]}
+- {from: gautama, type: cursed, to: ahalya, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section XLVIII (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XLIX (Dutt)"}]}
+- {from: rama, type: helped, to: ahalya, source: valmiki, location: "Bala", confidence: high, note: "His arrival ends her curse", checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section XLVIII (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XLIX (Dutt)"}]}
+- {from: agastya, type: helped, to: rama, source: valmiki, location: "Aranya, Yuddha", confidence: high, checked_in: [{source: valmiki-dutt, location: "Aranya Kanda, Section XII (Dutt)"}]}
+- {from: valmiki, type: teacher_of, to: lava, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: rao-iconography, location: "Dasavatara chapter (pdf p.373)"}]}
+- {from: valmiki, type: teacher_of, to: kusha, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: rao-iconography, location: "Dasavatara chapter (pdf p.373)"}]}
+- {from: valmiki, type: helped, to: sita, source: valmiki, location: "Uttara", confidence: high, note: "Shelters her in his hermitage", checked_in: [{source: rao-iconography, location: "Dasavatara chapter (pdf p.373)"}]}
+- {from: rama, type: ally_of, to: guha, source: valmiki, location: "Ayodhya", confidence: high, checked_in: [{source: valmiki-dutt, location: "Ayodhya Kanda, Section L (Dutt)"}]}
+- {from: rama, type: helped, to: shabari, source: valmiki, location: "Aranya", confidence: high, checked_in: [{source: valmiki-dutt, location: "Aranya Kanda, Sections LXXIV-LXXV (Dutt)"}]}
+- {from: shabari, type: helped, to: rama, source: valmiki, location: "Aranya", confidence: high, note: "Welcomes and hosts him at her hermitage by Lake Pampa", checked_in: [{source: valmiki-dutt, location: "Aranya Kanda, Section LXXIV (Dutt)"}]}
+
+# ---- Vanaras ----
+- {from: vali, type: sibling_of, to: sugriva, source: valmiki, location: "Kishkindha", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1913)"}]}
+- {from: vali, type: spouse_of, to: tara, source: valmiki, location: "Kishkindha", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1913)"}]}
+- {from: vali, type: parent_of, to: angada, source: valmiki, location: "Kishkindha", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 280 (pdf p.1920)"}]}
+- {from: tara, type: parent_of, to: angada, source: valmiki, location: "Kishkindha", confidence: high, checked_in: [{source: valmiki-dutt, location: "Kishkindha Kanda, Section XXII (Dutt)"}]}
+- {from: sugriva, type: spouse_of, to: tara, source: valmiki, location: "Yuddha", confidence: high, note: "Takes Tara as wife after Vali's death; accounts differ on emphasis", checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1914)"}]}
+- {from: kesari, type: spouse_of, to: anjana, source: valmiki, location: "Kishkindha", confidence: high, checked_in: [{source: valmiki-dutt, location: "Kishkindha Kanda, Section LXVI (Dutt)"}]}
+- {from: anjana, type: parent_of, to: hanuman, source: valmiki, location: "Kishkindha", confidence: high, checked_in: [{source: valmiki-dutt, location: "Kishkindha Kanda, Section LXVI (Dutt)"}]}
+- {from: kesari, type: parent_of, to: hanuman, source: valmiki, location: "Kishkindha", confidence: medium, note: "Kesari is the legal father; Vayu begot Hanuman by Anjana", checked_in: [{source: mahabharata-menon, location: "Tirtha-yatra Parva, Cantos 146-147 (pdf p.1517)"}]}
+- {from: vayu, type: parent_of, to: bhim, source: draft-seed, location: "Mahabharata", confidence: high, note: "Cross-epic link: Hanuman and Bhim are half-brothers through Vayu", checked_in: [{source: mahabharata-menon, location: "Tirtha-yatra Parva, Cantos 146-147 (pdf p.1517)"}]}
+- {from: hanuman, type: sibling_of, to: bhim, source: draft-seed, location: "Mahabharata, Vana Parva", confidence: high, checked_in: [{source: mahabharata-menon, location: "Tirtha-yatra Parva, Cantos 146-147 (pdf p.1517)"}]}
+- {from: vali, type: rules, to: kishkindha, source: valmiki, location: "Kishkindha", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1913)"}]}
+- {from: sugriva, type: rules, to: kishkindha, source: valmiki, location: "Kishkindha", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1914)"}]}
+- {from: rama, type: killed, to: vali, source: valmiki, location: "Kishkindha", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1914)"}]}
+- {from: rama, type: ally_of, to: sugriva, source: valmiki, location: "Kishkindha", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1913)"}]}
+- {from: hanuman, type: serves, to: sugriva, source: valmiki, location: "Kishkindha", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1912)"}]}
+- {from: hanuman, type: serves, to: rama, source: valmiki, location: "Kishkindha, Sundara, Yuddha", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 280 (pdf p.1922)"}]}
+- {from: hanuman, type: helped, to: sita, source: valmiki, location: "Sundara", confidence: high, note: "Finds her in Lanka and returns with her jewel as proof", checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 280 (pdf p.1922)"}]}
+- {from: jambavan, type: ally_of, to: rama, source: valmiki, location: "Kishkindha, Yuddha", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 281 (pdf p.1923)"}]}
+- {from: nala, type: helped, to: rama, source: valmiki, location: "Yuddha", confidence: high, note: "Builds the bridge to Lanka", checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 281 (pdf p.1925)"}]}
+- {from: angada, type: serves, to: rama, source: valmiki, location: "Yuddha", confidence: high, note: "Envoy to Ravana", checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 281 (pdf p.1926)"}]}
+- {from: sampati, type: sibling_of, to: jatayu, source: valmiki, location: "Kishkindha", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 277 (pdf p.1908)"}]}
+- {from: sampati, type: helped, to: rama, source: valmiki, location: "Kishkindha", confidence: high, note: "Tells the vanaras where Sita is", checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 280 (pdf p.1922)"}]}
+- {from: jatayu, type: ally_of, to: dasharatha, source: valmiki, location: "Aranya", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 277 (pdf p.1908)"}]}
+- {from: jatayu, type: helped, to: sita, source: valmiki, location: "Aranya", confidence: high, note: "Fights Ravana during the abduction", checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 277 (pdf p.1908)"}]}
+- {from: kabandha, type: helped, to: rama, source: valmiki, location: "Aranya", confidence: high, checked_in: [{source: valmiki-dutt, location: "Kishkindha Kanda, Section IV (Dutt)"}]}
+
+# ---- Lanka ----
+- {from: vishrava, type: parent_of, to: ravana, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 279 (pdf p.1918)"}]}
+- {from: kaikasi, type: parent_of, to: ravana, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: valmiki-dutt, location: "Uttara Kanda, Section IX (Dutt)"}]}
+- {from: vishrava, type: parent_of, to: kumbhakarna, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1896)"}]}
+- {from: kaikasi, type: parent_of, to: kumbhakarna, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: valmiki-dutt, location: "Uttara Kanda, Section IX (Dutt)"}]}
+- {from: vishrava, type: parent_of, to: vibhishana, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1896)"}]}
+- {from: kaikasi, type: parent_of, to: vibhishana, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: valmiki-dutt, location: "Uttara Kanda, Section IX (Dutt)"}]}
+- {from: vishrava, type: parent_of, to: shurpanakha, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1896)"}]}
+- {from: kaikasi, type: parent_of, to: shurpanakha, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: valmiki-dutt, location: "Uttara Kanda, Section IX (Dutt)"}]}
+- {from: vishrava, type: parent_of, to: kubera, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: valmiki-dutt, location: "Uttara Kanda, Section IX (Dutt)"}]}
+- {from: vishrava, type: spouse_of, to: kaikasi, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: valmiki-dutt, location: "Uttara Kanda, Section IX (Dutt)"}]}
+- {from: ravana, type: sibling_of, to: kumbhakarna, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1896)"}]}
+- {from: ravana, type: sibling_of, to: vibhishana, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1896)"}]}
+- {from: ravana, type: sibling_of, to: shurpanakha, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1903)"}]}
+- {from: kumbhakarna, type: sibling_of, to: vibhishana, source: valmiki, location: "Uttara", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1896)"}]}
+- {from: ravana, type: sibling_of, to: kubera, source: valmiki, location: "Uttara", confidence: high, note: "Half-siblings through Vishrava", checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 274 (pdf p.1898)"}, {source: valmiki-dutt, location: "Uttara Kanda, Section IX (Dutt)"}]}
+- {from: ravana, type: spouse_of, to: mandodari, source: valmiki, location: "Sundara, Yuddha", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 279 (pdf p.1918)"}]}
+- {from: ravana, type: parent_of, to: indrajit, source: valmiki, location: "Sundara, Yuddha", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 286 (pdf p.1936)"}]}
+- {from: mandodari, type: parent_of, to: indrajit, source: valmiki, location: "Sundara, Yuddha", confidence: high, checked_in: [{source: valmiki-dutt, location: "Uttara Kanda, Section XII (Dutt)"}]}
+- {from: ravana, type: rules, to: lanka, source: valmiki, location: "Sundara, Yuddha", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 274 (pdf p.1898)"}]}
+- {from: kubera, type: rules, to: lanka, source: valmiki, location: "Uttara", confidence: high, note: "Ruled before Ravana seized it", checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1895)"}]}
+- {from: vibhishana, type: rules, to: lanka, source: valmiki, location: "Yuddha", confidence: high, note: "Crowned after the war", checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1943)"}]}
+- {from: vibhishana, type: ally_of, to: rama, source: valmiki, location: "Yuddha", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 281 (pdf p.1925)"}]}
+- {from: brahma, type: helped, to: ravana, source: valmiki, location: "Uttara", confidence: high, note: "Granted boons", checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1897)"}]}
+
+# ---- Conflict ----
+- {from: ravana, type: enemy_of, to: rama, source: valmiki, location: "Aranya, Yuddha", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 288 (pdf p.1942)"}]}
+- {from: rama, type: killed, to: ravana, source: valmiki, location: "Yuddha", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 288 (pdf p.1942)"}]}
+- {from: rama, type: killed, to: kumbhakarna, source: valmiki, location: "Yuddha", confidence: high, checked_in: [{source: valmiki-dutt, location: "Yuddha Kanda, Section LXVIII (Dutt)"}], variant: true, note: "In the Mahabharata version Lakshmana kills him instead"}
+- {from: lakshmana, type: killed, to: indrajit, source: valmiki, location: "Yuddha", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 287 (pdf p.1939)"}]}
+- {from: rama, type: killed, to: tataka, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section XXVI (Dutt)"}]}
+- {from: rama, type: killed, to: marica, source: valmiki, location: "Aranya", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 276 (pdf p.1906)"}]}
+- {from: tataka, type: parent_of, to: marica, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section XXV (Dutt)"}]}
+- {from: lakshmana, type: enemy_of, to: shurpanakha, source: valmiki, location: "Aranya", confidence: high, note: "Mutilates her after she attacks Sita", checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1903)"}]}
+- {from: marica, type: serves, to: ravana, source: valmiki, location: "Aranya", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 276 (pdf p.1905)"}]}
+- {from: ravana, type: abducted, to: sita, source: valmiki, location: "Aranya", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 276 (pdf p.1907)"}]}
+- {from: vishvamitra, type: helped, to: rama, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section XXVII (Dutt)"}]}
+- {from: parashurama, type: enemy_of, to: rama, source: valmiki, location: "Bala", confidence: medium, note: "A brief confrontation after the bow is broken; he yields and withdraws", checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section LXXIV (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section LXXVI (Dutt)"}]}
+- {from: gautama, type: cursed, to: indra, source: valmiki, location: "Bala", confidence: high, checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section XLVIII (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XLIX (Dutt)"}]}

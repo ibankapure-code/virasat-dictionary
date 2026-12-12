@@ -1,0 +1,6 @@
+# Private working files (page numbers from the local PDF index etc.) - never publish
+local/
+__pycache__/
+*.pyc
+.claude/
+*.bak

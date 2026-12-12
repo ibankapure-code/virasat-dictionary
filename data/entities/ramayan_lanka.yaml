@@ -1,0 +1,100 @@
+# The rakshasa house of Lanka and the forest rakshasas.
+
+- id: ravana
+  name: Ravana
+  aliases: [Dashagriva, Dashanana, Lankesha, Ravan]
+  category: rakshasa
+  summary: "Ten-headed king of Lanka. Wins a boon from Brahma that no god, demon or beast can kill him, only a man. Seizes Lanka and the Pushpaka chariot from his half-brother Kubera, abducts Sita, and is killed by Rama."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1897)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 274 (pdf p.1898)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 276 (pdf p.1907)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 288 (pdf p.1942)"}, {source: valmiki-dutt, location: "Uttara Kanda, Section IX (Dutt)"}]
+  variants: [{source: mahabharata-menon, note: "Son of the sage Visrava and the rakshasi Pushpotkata. Valmiki names his mother as Kaikasi, daughter of Sumali (Uttara IX)."}]
+  status: reviewed
+
+- id: kumbhakarna
+  name: Kumbhakarna
+  category: rakshasa
+  summary: "Giant brother of Ravana who asks Brahma for long sleep. Woken to fight, he is killed."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1897)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 283 (pdf p.1933)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 285 (pdf p.1935)"}, {source: valmiki-dutt, location: "Yuddha Kanda, Section LXVII (Dutt)"}, {source: valmiki-dutt, location: "Yuddha Kanda, Section LXVIII (Dutt)"}]
+  variants: [{source: mahabharata-menon, note: "Killed by Lakshmana with a Brahmastra. In Valmiki Rama kills him (Yuddha LXVII-LXVIII)."}]
+  status: reviewed
+
+- id: vibhishana
+  name: Vibhishana
+  aliases: [Bibhishana]
+  category: rakshasa
+  summary: "Righteous brother of Ravana who asks Brahma only to stay on the path of dharma. He follows Kubera, joins Rama before the crossing to Lanka, is installed king of the rakshasas, and is given Lanka after the war."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1897)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 274 (pdf p.1898)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 281 (pdf p.1925)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1943)"}]
+  status: reviewed
+
+- id: shurpanakha
+  name: Shurpanakha
+  aliases: [Surpanakha]
+  category: rakshasa
+  summary: "Sister of Ravana, mutilated by Lakshmana. She flies to Ravana, whose anger sets the abduction of Sita in motion."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1896)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1903)"}]
+  variants: [{source: mahabharata-menon, note: "Daughter of Raka and twin of Khara."}]
+  status: reviewed
+
+- id: kaikasi
+  name: Kaikasi
+  category: rakshasa
+  summary: "Rakshasi daughter of Sumali, wife of the sage Visrava, and mother of Ravana, Kumbhakarna, Surpanakha and Vibhishana."
+  attestations: [{source: valmiki-dutt, location: "Uttara Kanda, Section V (Dutt)"}, {source: valmiki-dutt, location: "Uttara Kanda, Section IX (Dutt)"}]
+  variants: [{source: mahabharata-menon, note: "Not mentioned in the Mahabharata version, where the mothers are Pushpotkata (Ravana, Kumbhakarna), Malini (Vibhishana) and Raka (Khara, Shurpanakha)."}]
+  status: reviewed
+
+- id: vishrava
+  name: Vishrava
+  aliases: [Visrava]
+  category: sage
+  summary: "Sage, father of Ravana, Kumbhakarna, Vibhishana and Shurpanakha by Kaikasi, and of Kubera."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1896)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 279 (pdf p.1918)"}, {source: valmiki-dutt, location: "Uttara Kanda, Section IX (Dutt)"}]
+  variants: [{source: mahabharata-menon, note: "A second form of Pulastya, created in anger to punish his son Vaisravana (Kubera). Father of Ravana and his siblings."}]
+  status: reviewed
+
+- id: kubera
+  name: Kubera
+  aliases: [Vaishravana]
+  category: deity
+  summary: "God of wealth and ruler of the Yakshas. Brahma gives him Lanka and the Pushpaka chariot. Ravana, his half-brother, takes both, and Kubera curses him and withdraws to Gandhamadana."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1895)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 274 (pdf p.1898)"}]
+  variants: [{source: mahabharata-menon, note: "Here Kubera (Vaisravana) is a son of Pulastya, and Ravana his half-brother through Pulastya's duplicate Visrava."}]
+  status: reviewed
+
+- id: mandodari
+  name: Mandodari
+  category: rakshasa
+  summary: "Chief queen of Ravana and mother of Indrajit (Meghanada)."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 279 (pdf p.1918)"}, {source: valmiki-dutt, location: "Uttara Kanda, Section XII (Dutt)"}, {source: valmiki-dutt, location: "Yuddha Kanda, Section LXL (Dutt)"}]
+  status: reviewed
+
+- id: indrajit
+  name: Indrajit
+  aliases: [Meghanada, Meghnad]
+  category: rakshasa
+  summary: "Son of Ravana, a master of illusion and weapons who had defeated Indra. He wounds and binds Rama and Lakshmana with arrows before Lakshmana kills him."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 286 (pdf p.1936)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 287 (pdf p.1938)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 287 (pdf p.1939)"}]
+  status: reviewed
+
+- id: tataka
+  name: Tataka
+  aliases: [Tadaka]
+  category: rakshasa
+  summary: "Yakshini of great strength, wife of Sunda and mother of Marica, who terrorises the forest. Rama kills her at Vishvamitra's request."
+  attestations: [{source: valmiki-dutt, location: "Bala Kanda, Section XXIV (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XXV (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XXVI (Dutt)"}]
+  status: reviewed
+
+- id: marica
+  name: Marica
+  aliases: [Maricha]
+  category: rakshasa
+  summary: "Rakshasa, son of Taraka and Sunda, and a friend of Ravana who had turned hermit out of fear of Rama. Forced by Ravana, he takes the shape of a golden deer to lure Rama from Sita, and is killed by Rama."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 276 (pdf p.1905)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 276 (pdf p.1906)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XXV (Dutt)"}]
+  status: reviewed
+
+- id: kabandha
+  name: Kabandha
+  category: rakshasa
+  summary: "Headless, long-armed rakshasa (Kavandha in Dutt) whom Rama and Lakshmana cut down. Freed from a curse, he points them to Sugriva."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 277 (pdf p.1910)"}, {source: valmiki-dutt, location: "Aranya Kanda, Section LXIX (Dutt)"}, {source: valmiki-dutt, location: "Aranya Kanda, Section LXX (Dutt)"}, {source: valmiki-dutt, location: "Kishkindha Kanda, Section IV (Dutt)"}]
+  variants: [{source: mahabharata-menon, note: "Here the being is a Gandharva named Viswavasu, cursed by a Brahmana to become a rakshasa."}, {source: valmiki-dutt, note: "Dutt identifies him as Danu, a son of Diti who took rakshasa form by a curse (Kishkindha IV)."}]
+  status: reviewed

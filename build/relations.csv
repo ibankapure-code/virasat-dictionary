@@ -1,0 +1,231 @@
+﻿from,type,to,source,location,confidence,variant,checked_in_book,note
+shantanu,parent_of,bhishma,mahabharata-menon,"Sambhava Parva, Canto 95 (pdf p.391-392)",high,,"mahabharata-menon: Sambhava Parva, Canto 95 (pdf p.391-392)",
+ganga,parent_of,bhishma,mahabharata-menon,"Sambhava Parva, Canto 95 (pdf p.391-392)",high,,"mahabharata-menon: Sambhava Parva, Canto 95 (pdf p.391-392)",
+shantanu,spouse_of,ganga,mahabharata-menon,"Sambhava Parva, Canto 95 (pdf p.391-392)",high,,"mahabharata-menon: Sambhava Parva, Canto 95 (pdf p.391-392)",
+shantanu,spouse_of,satyavati,mahabharata-menon,"Sambhava Parva, Canto 101 (pdf p.418)",high,,"mahabharata-menon: Sambhava Parva, Canto 101 (pdf p.418)",
+shantanu,parent_of,chitrangada,mahabharata-menon,"Sambhava Parva, Canto 101 (pdf p.418)",high,,"mahabharata-menon: Sambhava Parva, Canto 101 (pdf p.418)",
+satyavati,parent_of,chitrangada,mahabharata-menon,"Sambhava Parva, Canto 101 (pdf p.418)",high,,"mahabharata-menon: Sambhava Parva, Canto 101 (pdf p.418)",
+shantanu,parent_of,vichitravirya,mahabharata-menon,"Sambhava Parva, Canto 101 (pdf p.418)",high,,"mahabharata-menon: Sambhava Parva, Canto 101 (pdf p.418)",
+satyavati,parent_of,vichitravirya,mahabharata-menon,"Sambhava Parva, Canto 101 (pdf p.418)",high,,"mahabharata-menon: Sambhava Parva, Canto 101 (pdf p.418)",
+parashara,parent_of,vyasa,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.255)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.255)",
+satyavati,parent_of,vyasa,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.255)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.255)",
+vyasa,parent_of,dhritarashtra,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+vyasa,parent_of,pandu,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+vyasa,parent_of,vidura,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+ambika,parent_of,dhritarashtra,mahabharata-menon,"Sambhava Parva, Canto 106 (pdf p.437-438)",high,,"mahabharata-menon: Sambhava Parva, Canto 106 (pdf p.437-438)",
+ambalika,parent_of,pandu,mahabharata-menon,"Sambhava Parva, Canto 106 (pdf p.437-438)",high,,"mahabharata-menon: Sambhava Parva, Canto 106 (pdf p.437-438)",
+vichitravirya,spouse_of,ambika,mahabharata-menon,"Sambhava Parva, Canto 106 (pdf p.437-438)",high,,"mahabharata-menon: Sambhava Parva, Canto 106 (pdf p.437-438)",
+vichitravirya,spouse_of,ambalika,mahabharata-menon,"Sambhava Parva, Canto 106 (pdf p.437-438)",high,,"mahabharata-menon: Sambhava Parva, Canto 106 (pdf p.437-438)",
+dharma,avatar_of,vidura,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.256)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.256)",
+dhritarashtra,spouse_of,gandhari,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+dhritarashtra,parent_of,duryodhana,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+dhritarashtra,parent_of,dushasana,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+dhritarashtra,parent_of,yuyutsu,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+gandhari,parent_of,duryodhana,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+gandhari,parent_of,dushasana,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+subala,parent_of,gandhari,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+subala,parent_of,shakuni,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+shakuni,sibling_of,gandhari,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+duryodhana,sibling_of,dushasana,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+pandu,spouse_of,kunti,mahabharata-menon,"Sambhava Parva, Canto 95 (pdf p.391-392)",high,,"mahabharata-menon: Sambhava Parva, Canto 95 (pdf p.391-392)",
+pandu,spouse_of,madri,mahabharata-menon,"Sambhava Parva, Canto 95 (pdf p.391-392)",high,,"mahabharata-menon: Sambhava Parva, Canto 95 (pdf p.391-392)",
+kunti,parent_of,yudhishthira,mahabharata-menon,"Sambhava Parva, Canto 95 (pdf p.391-392)",high,,"mahabharata-menon: Sambhava Parva, Canto 95 (pdf p.391-392)",
+kunti,parent_of,bhim,mahabharata-menon,"Sambhava Parva, Canto 95 (pdf p.391-392)",high,,"mahabharata-menon: Sambhava Parva, Canto 95 (pdf p.391-392)",
+kunti,parent_of,arjun,mahabharata-menon,"Sambhava Parva, Canto 95 (pdf p.391-392)",high,,"mahabharata-menon: Sambhava Parva, Canto 95 (pdf p.391-392)",
+kunti,parent_of,karna,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.256)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.256)",
+dharma,parent_of,yudhishthira,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+indra,parent_of,arjun,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+surya,parent_of,karna,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.256)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.256)",
+madri,parent_of,nakula,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+madri,parent_of,sahadeva,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+ashwins,parent_of,nakula,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+ashwins,parent_of,sahadeva,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+pandu,parent_of,yudhishthira,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+pandu,parent_of,bhim,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+pandu,parent_of,arjun,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+pandu,parent_of,nakula,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+pandu,parent_of,sahadeva,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+yudhishthira,sibling_of,bhim,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+yudhishthira,sibling_of,arjun,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+yudhishthira,sibling_of,nakula,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+yudhishthira,sibling_of,sahadeva,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+bhim,sibling_of,arjun,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+bhim,sibling_of,nakula,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+bhim,sibling_of,sahadeva,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+arjun,sibling_of,nakula,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+arjun,sibling_of,sahadeva,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+nakula,sibling_of,sahadeva,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+karna,sibling_of,arjun,mahabharata-menon,"Introduction, Sanjaya's lament (pdf p.35)",high,,"mahabharata-menon: Introduction, Sanjaya's lament (pdf p.35)",
+draupadi,spouse_of,yudhishthira,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+draupadi,spouse_of,bhim,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+draupadi,spouse_of,arjun,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+draupadi,spouse_of,nakula,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+draupadi,spouse_of,sahadeva,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+drupada,parent_of,draupadi,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.256)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.256)",
+drupada,parent_of,dhrishtadyumna,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.256)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.256)",
+drupada,parent_of,shikhandin,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+draupadi,sibling_of,dhrishtadyumna,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.256)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.256)",
+draupadi,sibling_of,shikhandin,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+devaki,parent_of,krishna,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.256)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.256)",
+vasudeva,parent_of,krishna,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.256)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.256)",
+vishnu,avatar_of,krishna,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.256)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.256)",
+balarama,sibling_of,krishna,mahabharata-menon,"Senodyoga Parva, Canto 1 (pdf p.2211)",high,,"mahabharata-menon: Senodyoga Parva, Canto 1 (pdf p.2211)",
+krishna,sibling_of,subhadra,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+arjun,parent_of,abhimanyu,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+subhadra,parent_of,abhimanyu,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+bhim,parent_of,ghatotkacha,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+hidimbi,parent_of,ghatotkacha,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.257)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.257)",
+drona,spouse_of,kripi,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.256)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.256)",
+drona,parent_of,ashwatthama,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.256)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.256)",
+kripi,parent_of,ashwatthama,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.256)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.256)",
+kripa,sibling_of,kripi,mahabharata-menon,"Adivamsavatarana Parva, Canto 63 (pdf p.256)",high,,"mahabharata-menon: Adivamsavatarana Parva, Canto 63 (pdf p.256)",
+abhimanyu,spouse_of,uttara,mahabharata-menon,"Sambhava Parva, Canto 95 (pdf p.393)",high,,"mahabharata-menon: Sambhava Parva, Canto 95 (pdf p.393); mahabharata-menon: Introduction, summary of the Parvas (pdf p.51)",
+sanjaya,serves,dhritarashtra,mahabharata-menon,"Introduction, Dhritarashtra's lament (pdf p.36)",medium,,"mahabharata-menon: Introduction, Dhritarashtra's lament (pdf p.36)",Reports the war to him
+bhishma,helped,shantanu,mahabharata-menon,"Sambhava Parva, Canto 95 (pdf p.391-392)",high,,"mahabharata-menon: Sambhava Parva, Canto 95 (pdf p.391-392)",Helps his father marry Satyavati
+vidura,helped,dhritarashtra,mahabharata-menon,"Introduction, summary of the Parvas (pdf p.55)",high,,"mahabharata-menon: Introduction, summary of the Parvas (pdf p.55)",Consoles him with a discourse on dharma after the war
+krishna,helped,arjun,mahabharata-menon,"Introduction, Sanjaya's lament (pdf p.33)",high,,"mahabharata-menon: Introduction, Sanjaya's lament (pdf p.33); mahabharata-menon: Senodyoga Parva, Canto 8 (pdf p.2227)",Charioteer and counsellor
+arjun,killed,jayadratha,mahabharata-menon,"Introduction, Sanjaya's lament (pdf p.34)",high,,"mahabharata-menon: Introduction, Sanjaya's lament (pdf p.34)",Fulfils a vow made after Abhimanyu's death
+arjun,killed,karna,mahabharata-menon,"Introduction, Sanjaya's lament (pdf p.35)",high,,"mahabharata-menon: Introduction, Sanjaya's lament (pdf p.35); mahabharata-menon: Introduction, summary of the Parvas (pdf p.53)",In single combat
+bhim,killed,dushasana,mahabharata-menon,"Introduction, Sanjaya's lament (pdf p.35)",high,,"mahabharata-menon: Introduction, Sanjaya's lament (pdf p.35); mahabharata-menon: Introduction, summary of the Parvas (pdf p.53)","Tears open his chest and drinks his blood, keeping a vow"
+bhim,killed,duryodhana,mahabharata-menon,"Introduction, summary of the Parvas (pdf p.53)",medium,,"mahabharata-menon: Introduction, summary of the Parvas (pdf p.53)",Breaks his thighs in a mace duel; Duryodhana is left to die of the wound
+dhrishtadyumna,killed,drona,mahabharata-menon,"Introduction, Sanjaya's lament (pdf p.34)",high,,"mahabharata-menon: Introduction, Sanjaya's lament (pdf p.34)",
+sahadeva,killed,shakuni,mahabharata-menon,"Introduction, Sanjaya's lament (pdf p.35)",high,,"mahabharata-menon: Introduction, Sanjaya's lament (pdf p.35); mahabharata-menon: Introduction, summary of the Parvas (pdf p.53)",
+yudhishthira,killed,shalya,mahabharata-menon,"Introduction, Sanjaya's lament (pdf p.35)",high,,"mahabharata-menon: Introduction, Sanjaya's lament (pdf p.35); mahabharata-menon: Introduction, summary of the Parvas (pdf p.53)",
+karna,killed,ghatotkacha,mahabharata-menon,"Introduction, Sanjaya's lament (pdf p.34)",medium,,"mahabharata-menon: Introduction, Sanjaya's lament (pdf p.34)",Uses Indra's Sakti on him; the text lists Ghatotkacha's death in the Drona Parva
+ashwatthama,killed,dhrishtadyumna,mahabharata-menon,"Introduction, summary of the Parvas (pdf p.54)",high,,"mahabharata-menon: Introduction, summary of the Parvas (pdf p.54)","With Kripa and Kritavarma, in the night attack on the sleeping camp"
+karna,ally_of,duryodhana,mahabharata-menon,"Sambhava Parva, Canto 138 (pdf p.553)",high,,"mahabharata-menon: Sambhava Parva, Canto 138 (pdf p.553)",
+shalya,serves,karna,mahabharata-menon,"Senodyoga Parva, Canto 8 (pdf p.2227)",high,,"mahabharata-menon: Senodyoga Parva, Canto 8 (pdf p.2227); mahabharata-menon: Introduction, summary of the Parvas (pdf p.53)",As his charioteer
+jayadratha,abducted,draupadi,mahabharata-menon,"Introduction, summary of the Parvas (pdf p.50)",high,,"mahabharata-menon: Introduction, summary of the Parvas (pdf p.50)",
+arjun,ally_of,krishna,mahabharata-menon,"Introduction, Sanjaya's lament (pdf p.33)",high,,"mahabharata-menon: Introduction, Sanjaya's lament (pdf p.33)",
+bhishma,enemy_of,arjun,mahabharata-menon,"Introduction, Sanjaya's lament (pdf p.33)",medium,,"mahabharata-menon: Introduction, Sanjaya's lament (pdf p.33)",On opposing sides in the war; Arjun fells him with Shikhandin before him
+dasharatha,parent_of,rama,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
+kausalya,parent_of,rama,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
+dasharatha,parent_of,bharata,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
+kaikeyi,parent_of,bharata,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
+dasharatha,parent_of,lakshmana,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
+sumitra,parent_of,lakshmana,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
+dasharatha,parent_of,shatrughna,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
+sumitra,parent_of,shatrughna,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
+dasharatha,spouse_of,kausalya,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
+dasharatha,spouse_of,kaikeyi,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
+dasharatha,spouse_of,sumitra,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
+rama,sibling_of,lakshmana,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
+rama,sibling_of,bharata,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
+rama,sibling_of,shatrughna,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
+bharata,sibling_of,shatrughna,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
+lakshmana,sibling_of,shatrughna,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",Twins
+bharata,sibling_of,lakshmana,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
+manthara,serves,kaikeyi,valmiki,Ayodhya,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 275 (pdf p.1902)",
+rama,spouse_of,sita,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
+lakshmana,spouse_of,urmila,valmiki,Bala,high,,"valmiki-dutt: Bala Kanda, Section LXXII (Dutt)",
+rama,parent_of,lava,valmiki,Uttara,high,,rao-iconography: Dasavatara chapter (pdf p.373),Uttara Kanda is regarded by many scholars as a later addition
+sita,parent_of,lava,valmiki,Uttara,high,,rao-iconography: Dasavatara chapter (pdf p.373),
+rama,parent_of,kusha,valmiki,Uttara,high,,rao-iconography: Dasavatara chapter (pdf p.373),
+sita,parent_of,kusha,valmiki,Uttara,high,,rao-iconography: Dasavatara chapter (pdf p.373),
+lava,sibling_of,kusha,valmiki,Uttara,high,,rao-iconography: Dasavatara chapter (pdf p.373),Twins
+janaka,parent_of,sita,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)","Foster father; Sita was found in a furrow, so earth (Bhumi) is traditionally called her mother"
+janaka,parent_of,urmila,valmiki,Bala,high,,"valmiki-dutt: Bala Kanda, Section LXXI (Dutt)",
+sita,sibling_of,urmila,valmiki,Bala,high,,"valmiki-dutt: Ayodhya Kanda, Section CXVIII (Dutt)",
+janaka,rules,mithila,valmiki,Bala,high,,"valmiki-dutt: Bala Kanda, Section XIII (Dutt)",
+dasharatha,rules,ayodhya,valmiki,Bala,high,,"valmiki-dutt: Bala Kanda, Section VI (Dutt)",
+rama,rules,ayodhya,valmiki,Uttara,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 289 (pdf p.1946)",
+vishnu,avatar_of,rama,valmiki,"Bala, Uttara",high,,"mahabharata-menon: Ramopakhyana Parva, Canto 274 (pdf p.1899); rao-iconography: Dasavatara chapter (pdf p.371-372)","Rama is called Vishnu's avatar in the Bala and Uttara kandas, which many scholars treat as later additions. Core kandas portray him as a human hero."
+lakshmi,avatar_of,sita,valmiki,"Yuddha, Uttara",high,,"valmiki-dutt: Yuddha Kanda, Section CXIX (Dutt)",
+shesha,avatar_of,lakshmana,valmiki,Uttara,medium,,temple-rituals-murty: Tirunakshatra Utsavas (pdf p.21),
+vishnu,avatar_of,parashurama,valmiki,Bala,high,,rao-iconography: Dasavatara chapter (pdf p.371),
+vishnu,spouse_of,lakshmi,valmiki,Bala,high,,,
+surya,parent_of,sugriva,valmiki,"Bala, Kishkindha",high,,"valmiki-dutt: Bala Kanda, Section XVII (Dutt)",
+indra,parent_of,vali,valmiki,"Bala, Kishkindha",high,,"valmiki-dutt: Bala Kanda, Section XVII (Dutt)",
+vayu,parent_of,hanuman,valmiki,Kishkindha,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 280 (pdf p.1922); valmiki-dutt: Kishkindha Kanda, Section IV (Dutt)",
+brahma,parent_of,jambavan,valmiki,Bala,medium,,"valmiki-dutt: Bala Kanda, Section XVII (Dutt)",
+vashishtha,teacher_of,rama,valmiki,Bala,high,,"valmiki-dutt: Ayodhya Kanda, Section CXI (Dutt)",
+vishvamitra,teacher_of,rama,valmiki,Bala,high,,"valmiki-dutt: Bala Kanda, Section XXVII (Dutt); valmiki-dutt: Bala Kanda, Section XXVIII (Dutt)",Taught divine weapons
+vishvamitra,teacher_of,lakshmana,valmiki,Bala,high,,,
+rishyasringa,helped,dasharatha,valmiki,Bala,high,,"valmiki-dutt: Bala Kanda, Section XIII (Dutt)",Performed the sacrifice for sons
+gautama,spouse_of,ahalya,valmiki,Bala,high,,"valmiki-dutt: Bala Kanda, Section XLVIII (Dutt); valmiki-dutt: Bala Kanda, Section XLIX (Dutt)",
+gautama,cursed,ahalya,valmiki,Bala,high,,"valmiki-dutt: Bala Kanda, Section XLVIII (Dutt); valmiki-dutt: Bala Kanda, Section XLIX (Dutt)",
+rama,helped,ahalya,valmiki,Bala,high,,"valmiki-dutt: Bala Kanda, Section XLVIII (Dutt); valmiki-dutt: Bala Kanda, Section XLIX (Dutt)",His arrival ends her curse
+agastya,helped,rama,valmiki,"Aranya, Yuddha",high,,"valmiki-dutt: Aranya Kanda, Section XII (Dutt)",
+valmiki,teacher_of,lava,valmiki,Uttara,high,,rao-iconography: Dasavatara chapter (pdf p.373),
+valmiki,teacher_of,kusha,valmiki,Uttara,high,,rao-iconography: Dasavatara chapter (pdf p.373),
+valmiki,helped,sita,valmiki,Uttara,high,,rao-iconography: Dasavatara chapter (pdf p.373),Shelters her in his hermitage
+rama,ally_of,guha,valmiki,Ayodhya,high,,"valmiki-dutt: Ayodhya Kanda, Section L (Dutt)",
+rama,helped,shabari,valmiki,Aranya,high,,"valmiki-dutt: Aranya Kanda, Sections LXXIV-LXXV (Dutt)",
+shabari,helped,rama,valmiki,Aranya,high,,"valmiki-dutt: Aranya Kanda, Section LXXIV (Dutt)",Welcomes and hosts him at her hermitage by Lake Pampa
+vali,sibling_of,sugriva,valmiki,Kishkindha,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 278 (pdf p.1913)",
+vali,spouse_of,tara,valmiki,Kishkindha,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 278 (pdf p.1913)",
+vali,parent_of,angada,valmiki,Kishkindha,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 280 (pdf p.1920)",
+tara,parent_of,angada,valmiki,Kishkindha,high,,"valmiki-dutt: Kishkindha Kanda, Section XXII (Dutt)",
+sugriva,spouse_of,tara,valmiki,Yuddha,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 278 (pdf p.1914)",Takes Tara as wife after Vali's death; accounts differ on emphasis
+kesari,spouse_of,anjana,valmiki,Kishkindha,high,,"valmiki-dutt: Kishkindha Kanda, Section LXVI (Dutt)",
+anjana,parent_of,hanuman,valmiki,Kishkindha,high,,"valmiki-dutt: Kishkindha Kanda, Section LXVI (Dutt)",
+kesari,parent_of,hanuman,valmiki,Kishkindha,medium,,"mahabharata-menon: Tirtha-yatra Parva, Cantos 146-147 (pdf p.1517)",Kesari is the legal father; Vayu begot Hanuman by Anjana
+vayu,parent_of,bhim,draft-seed,Mahabharata,high,,"mahabharata-menon: Tirtha-yatra Parva, Cantos 146-147 (pdf p.1517)",Cross-epic link: Hanuman and Bhim are half-brothers through Vayu
+hanuman,sibling_of,bhim,draft-seed,"Mahabharata, Vana Parva",high,,"mahabharata-menon: Tirtha-yatra Parva, Cantos 146-147 (pdf p.1517)",
+vali,rules,kishkindha,valmiki,Kishkindha,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 278 (pdf p.1913)",
+sugriva,rules,kishkindha,valmiki,Kishkindha,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 278 (pdf p.1914)",
+rama,killed,vali,valmiki,Kishkindha,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 278 (pdf p.1914)",
+rama,ally_of,sugriva,valmiki,Kishkindha,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 278 (pdf p.1913)",
+hanuman,serves,sugriva,valmiki,Kishkindha,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 278 (pdf p.1912)",
+hanuman,serves,rama,valmiki,"Kishkindha, Sundara, Yuddha",high,,"mahabharata-menon: Ramopakhyana Parva, Canto 280 (pdf p.1922)",
+hanuman,helped,sita,valmiki,Sundara,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 280 (pdf p.1922)",Finds her in Lanka and returns with her jewel as proof
+jambavan,ally_of,rama,valmiki,"Kishkindha, Yuddha",high,,"mahabharata-menon: Ramopakhyana Parva, Canto 281 (pdf p.1923)",
+nala,helped,rama,valmiki,Yuddha,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 281 (pdf p.1925)",Builds the bridge to Lanka
+angada,serves,rama,valmiki,Yuddha,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 281 (pdf p.1926)",Envoy to Ravana
+sampati,sibling_of,jatayu,valmiki,Kishkindha,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 277 (pdf p.1908)",
+sampati,helped,rama,valmiki,Kishkindha,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 280 (pdf p.1922)",Tells the vanaras where Sita is
+jatayu,ally_of,dasharatha,valmiki,Aranya,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 277 (pdf p.1908)",
+jatayu,helped,sita,valmiki,Aranya,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 277 (pdf p.1908)",Fights Ravana during the abduction
+kabandha,helped,rama,valmiki,Aranya,high,,"valmiki-dutt: Kishkindha Kanda, Section IV (Dutt)",
+vishrava,parent_of,ravana,valmiki,Uttara,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 279 (pdf p.1918)",
+kaikasi,parent_of,ravana,valmiki,Uttara,high,,"valmiki-dutt: Uttara Kanda, Section IX (Dutt)",
+vishrava,parent_of,kumbhakarna,valmiki,Uttara,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 273 (pdf p.1896)",
+kaikasi,parent_of,kumbhakarna,valmiki,Uttara,high,,"valmiki-dutt: Uttara Kanda, Section IX (Dutt)",
+vishrava,parent_of,vibhishana,valmiki,Uttara,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 273 (pdf p.1896)",
+kaikasi,parent_of,vibhishana,valmiki,Uttara,high,,"valmiki-dutt: Uttara Kanda, Section IX (Dutt)",
+vishrava,parent_of,shurpanakha,valmiki,Uttara,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 273 (pdf p.1896)",
+kaikasi,parent_of,shurpanakha,valmiki,Uttara,high,,"valmiki-dutt: Uttara Kanda, Section IX (Dutt)",
+vishrava,parent_of,kubera,valmiki,Uttara,high,,"valmiki-dutt: Uttara Kanda, Section IX (Dutt)",
+vishrava,spouse_of,kaikasi,valmiki,Uttara,high,,"valmiki-dutt: Uttara Kanda, Section IX (Dutt)",
+ravana,sibling_of,kumbhakarna,valmiki,Uttara,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 273 (pdf p.1896)",
+ravana,sibling_of,vibhishana,valmiki,Uttara,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 273 (pdf p.1896)",
+ravana,sibling_of,shurpanakha,valmiki,Uttara,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1903)",
+kumbhakarna,sibling_of,vibhishana,valmiki,Uttara,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 273 (pdf p.1896)",
+ravana,sibling_of,kubera,valmiki,Uttara,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 274 (pdf p.1898); valmiki-dutt: Uttara Kanda, Section IX (Dutt)",Half-siblings through Vishrava
+ravana,spouse_of,mandodari,valmiki,"Sundara, Yuddha",high,,"mahabharata-menon: Ramopakhyana Parva, Canto 279 (pdf p.1918)",
+ravana,parent_of,indrajit,valmiki,"Sundara, Yuddha",high,,"mahabharata-menon: Ramopakhyana Parva, Canto 286 (pdf p.1936)",
+mandodari,parent_of,indrajit,valmiki,"Sundara, Yuddha",high,,"valmiki-dutt: Uttara Kanda, Section XII (Dutt)",
+ravana,rules,lanka,valmiki,"Sundara, Yuddha",high,,"mahabharata-menon: Ramopakhyana Parva, Canto 274 (pdf p.1898)",
+kubera,rules,lanka,valmiki,Uttara,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 273 (pdf p.1895)",Ruled before Ravana seized it
+vibhishana,rules,lanka,valmiki,Yuddha,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 289 (pdf p.1943)",Crowned after the war
+vibhishana,ally_of,rama,valmiki,Yuddha,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 281 (pdf p.1925)",
+brahma,helped,ravana,valmiki,Uttara,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 273 (pdf p.1897)",Granted boons
+ravana,enemy_of,rama,valmiki,"Aranya, Yuddha",high,,"mahabharata-menon: Ramopakhyana Parva, Canto 288 (pdf p.1942)",
+rama,killed,ravana,valmiki,Yuddha,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 288 (pdf p.1942)",
+rama,killed,kumbhakarna,valmiki,Yuddha,high,yes,"valmiki-dutt: Yuddha Kanda, Section LXVIII (Dutt)",In the Mahabharata version Lakshmana kills him instead
+lakshmana,killed,indrajit,valmiki,Yuddha,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 287 (pdf p.1939)",
+rama,killed,tataka,valmiki,Bala,high,,"valmiki-dutt: Bala Kanda, Section XXVI (Dutt)",
+rama,killed,marica,valmiki,Aranya,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 276 (pdf p.1906)",
+tataka,parent_of,marica,valmiki,Bala,high,,"valmiki-dutt: Bala Kanda, Section XXV (Dutt)",
+lakshmana,enemy_of,shurpanakha,valmiki,Aranya,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1903)",Mutilates her after she attacks Sita
+marica,serves,ravana,valmiki,Aranya,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 276 (pdf p.1905)",
+ravana,abducted,sita,valmiki,Aranya,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 276 (pdf p.1907)",
+vishvamitra,helped,rama,valmiki,Bala,high,,"valmiki-dutt: Bala Kanda, Section XXVII (Dutt)",
+parashurama,enemy_of,rama,valmiki,Bala,medium,,"valmiki-dutt: Bala Kanda, Section LXXIV (Dutt); valmiki-dutt: Bala Kanda, Section LXXVI (Dutt)",A brief confrontation after the bow is broken; he yields and withdraws
+gautama,cursed,indra,valmiki,Bala,high,,"valmiki-dutt: Bala Kanda, Section XLVIII (Dutt); valmiki-dutt: Bala Kanda, Section XLIX (Dutt)",
+pushpotkata,parent_of,ravana,mahabharata-menon,"Ramopakhyana Parva, Canto 273 (pdf p.1896)",high,yes,"mahabharata-menon: Ramopakhyana Parva, Canto 273 (pdf p.1896)",Valmiki's tradition gives Kaikasi as the mother (not checked here)
+pushpotkata,parent_of,kumbhakarna,mahabharata-menon,"Ramopakhyana Parva, Canto 273 (pdf p.1896)",high,yes,"mahabharata-menon: Ramopakhyana Parva, Canto 273 (pdf p.1896)",
+malini,parent_of,vibhishana,mahabharata-menon,"Ramopakhyana Parva, Canto 273 (pdf p.1896)",high,yes,"mahabharata-menon: Ramopakhyana Parva, Canto 273 (pdf p.1896)",
+raka,parent_of,khara,mahabharata-menon,"Ramopakhyana Parva, Canto 273 (pdf p.1896)",high,yes,"mahabharata-menon: Ramopakhyana Parva, Canto 273 (pdf p.1896)",
+raka,parent_of,shurpanakha,mahabharata-menon,"Ramopakhyana Parva, Canto 273 (pdf p.1896)",high,yes,"mahabharata-menon: Ramopakhyana Parva, Canto 273 (pdf p.1896)",
+vishrava,parent_of,khara,mahabharata-menon,"Ramopakhyana Parva, Canto 273 (pdf p.1896)",high,,"mahabharata-menon: Ramopakhyana Parva, Canto 273 (pdf p.1896)",
+khara,sibling_of,shurpanakha,mahabharata-menon,"Ramopakhyana Parva, Canto 273 (pdf p.1896)",high,,"mahabharata-menon: Ramopakhyana Parva, Canto 273 (pdf p.1896)",Twins
+rama,killed,khara,mahabharata-menon,"Ramopakhyana Parva, Canto 272 (pdf p.1903)",high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1903)",
+lakshmana,killed,kumbhakarna,mahabharata-menon,"Ramopakhyana Parva, Canto 285 (pdf p.1935)",high,yes,"mahabharata-menon: Ramopakhyana Parva, Canto 285 (pdf p.1935)",With a Brahmastra. The Valmiki tradition has Rama kill him (not checked here)
+kubera,cursed,ravana,mahabharata-menon,"Ramopakhyana Parva, Canto 274 (pdf p.1898)",high,,"mahabharata-menon: Ramopakhyana Parva, Canto 274 (pdf p.1898)",For seizing the Pushpaka chariot: it will carry only the man who kills him
+kubera,parent_of,nalakubara,mahabharata-menon,"Ramopakhyana Parva, Canto 272 (pdf p.1895)",high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1895)",
+nalakubara,cursed,ravana,mahabharata-menon,"Ramopakhyana Parva, Canto 278 (pdf p.1915)",high,,"mahabharata-menon: Ramopakhyana Parva, Canto 278 (pdf p.1915)",A curse that protects Sita
+trijata,helped,sita,mahabharata-menon,"Ramopakhyana Parva, Canto 278 (pdf p.1915)",high,,"mahabharata-menon: Ramopakhyana Parva, Canto 278 (pdf p.1915)",
+avindhya,helped,sita,mahabharata-menon,"Ramopakhyana Parva, Canto 278 (pdf p.1915)",high,,"mahabharata-menon: Ramopakhyana Parva, Canto 278 (pdf p.1915)",
+avindhya,serves,ravana,mahabharata-menon,"Ramopakhyana Parva, Canto 287 (pdf p.1939)",high,,"mahabharata-menon: Ramopakhyana Parva, Canto 287 (pdf p.1939)","Minister, but wishes Rama well"
+vayu,helped,sita,mahabharata-menon,"Ramopakhyana Parva, Canto 289 (pdf p.1944)",high,,"mahabharata-menon: Ramopakhyana Parva, Canto 289 (pdf p.1944)",Speaks from the sky to vouch for her purity

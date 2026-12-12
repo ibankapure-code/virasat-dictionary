@@ -1,0 +1,60 @@
+# Every fact in this database must point to one of these sources.
+# "kind: text" = an ancient text. "kind: book" = a modern book/edition. "kind: web" = an online resource.
+# Never paste long passages from copyrighted books. Cite the place (kanda / chapter / page) and summarise in your own words.
+
+- id: valmiki
+  title: Valmiki Ramayan
+  kind: text
+  note: Oldest surviving Ramayan. Seven kandas. Bala and Uttara kandas are considered by many scholars to be later additions, so facts found only there carry "variant" or lower confidence.
+  kandas: [Bala, Ayodhya, Aranya, Kishkindha, Sundara, Yuddha, Uttara]
+
+- id: ramcharitmanas
+  title: Ramcharitmanas (Tulsidas)
+  kind: text
+  note: 16th-century Awadhi retelling. Devotional; differs from Valmiki on several episodes.
+
+- id: adhyatma
+  title: Adhyatma Ramayan
+  kind: text
+  note: Medieval Sanskrit retelling inside the Brahmanda Purana tradition. Source of several later variants (for example Maya-Sita).
+
+- id: lokageet
+  title: Lokageet Ramayan (Marathi folk songs)
+  kind: book
+  note: Marathi folk-song version of the Ramayan. Not yet read for this database.
+
+- id: draft-seed
+  title: Draft seed from general knowledge of the Valmiki Ramayan
+  kind: web
+  note: >
+    Starting entries written from the commonly known structure of the Valmiki Ramayan.
+    EVERY record that cites only this source must be checked against a real edition before it is published.
+
+- id: mahabharata-menon
+  local: true
+  title: The Complete Mahabharata, translated by Ramesh Menon
+  kind: book
+  note: >
+    The Ramopakhyana Parva (Vana Parva, Cantos 271-290 in this edition's numbering; pdf pages 1892-1949) retells the Ramayan to Yudhishthira.
+    The Hanuman-Bhim meeting is in Cantos 145-149 (pdf pages 1513-1523). Locations give the canto and the page number of the copy used.
+    Its version differs from Valmiki in places, and those differences are recorded as variants.
+
+- id: rao-iconography
+  local: true
+  title: Elements of Hindu Iconography, T. A. Gopinatha Rao, Vol 1 Part 1
+  kind: book
+  note: Standard reference on temple images. The Dasavatara chapter (PDF pages 371-373) summarises Rama and Parashurama as avatars of Vishnu.
+
+- id: temple-rituals-murty
+  local: true
+  title: Rituals in the Temples, Prof. Rani Sadasiva Murty (course notes)
+  kind: book
+  note: Modern course notes on temple ritual. Used only as a light source for what a living tradition says.
+
+- id: valmiki-dutt
+  local: true
+  title: The Ramayana of Valmiki, translated into English prose by Manmatha Nath Dutt (1891-1894), Vols 1-4
+  kind: text
+  note: >
+    Public-domain prose translation (Project Gutenberg eBooks 57265, 57826, 60188 and 62496). Locations give the kanda and section number
+    as printed in that translation. Dutt follows one recension of the Valmiki text, so numbering and some details differ in other editions.

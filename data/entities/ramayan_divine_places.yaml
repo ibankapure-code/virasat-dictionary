@@ -1,0 +1,95 @@
+# Deities who matter to the story, one cross-epic stub, and key places.
+
+- id: vishnu
+  name: Vishnu
+  aliases: [Narayana, Hari]
+  category: deity
+  summary: "Preserver god. Brahma says Vishnu will bring about Ravana's death, and he is born as Rama."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 274 (pdf p.1899)"}, {source: mahabharata-menon, location: "Vana Parva, Jayadratha episode just before Canto 271 (pdf p.1889)"}]
+  status: reviewed
+  texts: [ramayan, mahabharat]
+
+- id: lakshmi
+  name: Lakshmi
+  aliases: [Shri]
+  category: deity
+  summary: "Goddess of fortune. In the gods' praise of Rama after the war, Sita is named Lakshmi and Rama Vishnu."
+  attestations: [{source: valmiki-dutt, location: "Yuddha Kanda, Section CXIX (Dutt)"}]
+  status: reviewed
+
+- id: shesha
+  name: Shesha
+  aliases: [Adishesha, Ananta]
+  category: deity
+  summary: "Serpent on which Vishnu rests between ages. Lakshmana is regarded as his incarnation."
+  attestations: [{source: mahabharata-menon, location: "Vana Parva, Jayadratha episode just before Canto 271 (pdf p.1888)"}, {source: temple-rituals-murty, location: "Tirunakshatra Utsavas (pdf p.21)"}]
+  status: reviewed
+
+- id: brahma
+  name: Brahma
+  category: deity
+  summary: "Creator god who grants Ravana his boons, creates Jambavan from his yawn, and vouches for Sita's purity after the war."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1897)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1944)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XVII (Dutt)"}]
+  status: reviewed
+
+- id: indra
+  name: Indra
+  category: deity
+  summary: "King of the gods. Father of Vali; his deception of Ahalya leads to her curse."
+  attestations: [{source: valmiki-dutt, location: "Bala Kanda, Section XVII (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XLVIII (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XLIX (Dutt)"}]
+  status: reviewed
+  texts: [ramayan, mahabharat]
+
+- id: surya
+  name: Surya
+  category: deity
+  summary: "The sun-god and father of Sugriva."
+  attestations: [{source: valmiki-dutt, location: "Bala Kanda, Section XVII (Dutt)"}]
+  status: reviewed
+  texts: [ramayan, mahabharat]
+
+- id: vayu
+  name: Vayu
+  aliases: [Pavana]
+  category: deity
+  summary: "The wind-god. Father of Hanuman, and of Bhim as well. After the war he speaks from the sky to vouch for Sita."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 280 (pdf p.1922)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1944)"}, {source: mahabharata-menon, location: "Tirtha-yatra Parva, Cantos 146-147 (pdf p.1517)"}]
+  status: reviewed
+  texts: [ramayan, mahabharat]
+
+- id: bhim
+  name: Bhim
+  aliases: [Bhima, Bhimasena]
+  category: human
+  summary: "Second son of Kunti and Vayu among the Pandavas. In the forest he meets an old monkey blocking his path, who proves to be his elder half-brother Hanuman. By Hidimbi he is father of Ghatotkacha. In the war he tears open Dushasana's chest and breaks Duryodhana's thighs with his mace."
+  attestations: [{source: mahabharata-menon, location: "Tirtha-yatra Parva, Cantos 145-148 (pdf p.1513-1522)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}]
+  texts: [mahabharat, ramayan]
+  status: reviewed
+
+- id: ayodhya
+  name: Ayodhya
+  category: place
+  summary: "Capital city of the Ikshvaku kings of Kosala, where Rama is crowned king."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1946)"}]
+  status: reviewed
+
+- id: mithila
+  name: Mithila
+  category: place
+  summary: "Capital of Janaka's kingdom of Videha and home of Sita."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 277 (pdf p.1908)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XIII (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XLVIII (Dutt)"}]
+  status: reviewed
+
+- id: lanka
+  name: Lanka
+  category: place
+  summary: "Island city of Ravana across the ocean, built by Vishvakarma. It first belonged to Kubera."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1895)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 274 (pdf p.1898)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 277 (pdf p.1909)"}]
+  status: reviewed
+
+- id: kishkindha
+  name: Kishkindha
+  category: place
+  summary: "Vanara kingdom ruled first by Vali and then Sugriva."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1913)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1914)"}]
+  status: reviewed

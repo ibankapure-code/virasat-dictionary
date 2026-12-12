@@ -1,0 +1,107 @@
+# Vanaras of Kishkindha, the birds, and the forest dwellers Rama meets on his journey.
+
+- id: hanuman
+  name: Hanuman
+  aliases: [Maruti, Anjaneya, Pavanputra, Bajrangbali]
+  category: vanara
+  summary: "Greatest of Rama's vanara allies. Son of the wind-god Vayu by the wife of Kesari, he serves Sugriva, leaps across the sea to Lanka, finds Sita and burns the city. Elder half-brother of Bhim."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1912)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 280 (pdf p.1922)"}, {source: mahabharata-menon, location: "Tirtha-yatra Parva, Cantos 146-147 (pdf p.1517)"}, {source: valmiki-dutt, location: "Kishkindha Kanda, Section II (Dutt)"}, {source: valmiki-dutt, location: "Kishkindha Kanda, Section IV (Dutt)"}]
+  variants: [{source: mahabharata-menon, note: "The healing herb Visalya is applied by Sugriva in this version. In Valmiki Hanuman fetches the healing herbs from the mountain (Yuddha LXXIV)."}]
+  status: reviewed
+  texts: [ramayan, mahabharat]
+
+- id: anjana
+  name: Anjana
+  category: vanara
+  summary: "Wife of the vanara Kesari and mother of Hanuman. An apsara (Punjikasthala) cursed to be born among the monkeys."
+  attestations: [{source: valmiki-dutt, location: "Kishkindha Kanda, Section LXVI (Dutt)"}]
+  status: reviewed
+
+- id: kesari
+  name: Kesari
+  category: vanara
+  summary: "Husband of Hanuman's mother. In Hanuman's own words he was begotten by Vayu upon Kesari's wife."
+  attestations: [{source: mahabharata-menon, location: "Tirtha-yatra Parva, Cantos 146-147 (pdf p.1517)"}]
+  status: reviewed
+
+- id: sugriva
+  name: Sugriva
+  category: vanara
+  summary: "Exiled vanara prince who befriends Rama. After Rama kills Vali he becomes king of Kishkindha, takes Tara, and sends search parties for Sita."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1912)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1914)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 280 (pdf p.1920)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XVII (Dutt)"}]
+  status: reviewed
+
+- id: vali
+  name: Vali
+  aliases: [Vaali, Bali]
+  category: vanara
+  summary: "Powerful king of Kishkindha and brother of Sugriva, whom he drove away. Rama shoots him with an arrow during his duel with Sugriva."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1913)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1914)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XVII (Dutt)"}]
+  status: reviewed
+
+- id: tara
+  name: Tara
+  category: vanara
+  summary: "Wife of Vali, noted for her wisdom. After his death she becomes the wife of Sugriva."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1913)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1914)"}]
+  status: reviewed
+
+- id: angada
+  name: Angada
+  category: vanara
+  summary: "Son of Vali. Returns with Hanuman from the southern search, serves as Rama's envoy to Ravana, fights Indrajit, and is later made Yuvaraja of Kishkindha."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 280 (pdf p.1920)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 282 (pdf p.1928)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1946)"}]
+  status: reviewed
+
+- id: jambavan
+  name: Jambavan
+  aliases: [Jambavat]
+  category: vanara
+  summary: "King of the bears, born from Brahma's yawn, and a minister of Sugriva who joins Rama's army against Lanka."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1913)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 281 (pdf p.1923)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XVII (Dutt)"}, {source: valmiki-dutt, location: "Kishkindha Kanda, Section XLI (Dutt)"}]
+  status: reviewed
+
+- id: nala
+  name: Nala
+  category: vanara
+  summary: "Vanara engineer, son of Tvashta (Tashtri), the architect of the gods. Rama has him build the bridge to Lanka, known as Nalasetu."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 281 (pdf p.1925)"}]
+  status: reviewed
+
+- id: jatayu
+  name: Jatayu
+  category: bird
+  summary: "Vulture king, friend of Dasharatha and brother of Sampati. He fights Ravana as Sita is carried off, has his wings cut off, and dies after telling Rama which way Ravana went. Rama performs his funeral."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 277 (pdf p.1908)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 277 (pdf p.1909)"}, {source: valmiki-dutt, location: "Aranya Kanda, Section XIV (Dutt)"}]
+  variants: [{source: mahabharata-menon, note: "His father is named Arjuna in this translation, probably a spelling of Aruna. Valmiki says Jatayu and Sampati spring from Aruna, and calls Jatayu a son of Syeni (Aranya XIV)."}]
+  status: reviewed
+
+- id: sampati
+  name: Sampati
+  category: bird
+  summary: "Elder brother of Jatayu, whose wings were burnt when the two raced toward the sun. He tells the vanara search party that Sita is in Lanka."
+  attestations: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 280 (pdf p.1921)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 280 (pdf p.1922)"}]
+  status: reviewed
+
+- id: shabari
+  name: Shabari
+  aliases: [Sabari, Savari]
+  category: tribal
+  summary: "Aged female ascetic (Savari) whose hermitage near Lake Pampa Rama and Lakshmana visit."
+  attestations: [{source: valmiki-dutt, location: "Aranya Kanda, Section LXXIII (Dutt)"}, {source: valmiki-dutt, location: "Aranya Kanda, Section LXXIV (Dutt)"}]
+  status: reviewed
+
+- id: agastya
+  name: Agastya
+  category: sage
+  summary: "Sage of the southern forest who gives Rama Vishnu's divine bow and arrows and, before the final duel, teaches him the Aditya Hridayam hymn."
+  attestations: [{source: valmiki-dutt, location: "Aranya Kanda, Section XII (Dutt)"}, {source: valmiki-dutt, location: "Aranya Kanda, Section XIII (Dutt)"}, {source: valmiki-dutt, location: "Yuddha Kanda, Section CVI (Dutt)"}]
+  status: reviewed
+
+- id: valmiki
+  name: Valmiki
+  aliases: [Adi Kavi]
+  category: sage
+  summary: "Traditional author of the Ramayan. Shelters Sita in his hermitage, where Lava and Kusha are born, and brings them up and educates them."
+  attestations: [{source: rao-iconography, location: "Dasavatara chapter (pdf p.372-373)"}]
+  status: reviewed

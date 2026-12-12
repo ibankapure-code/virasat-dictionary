@@ -1,0 +1,43 @@
+# Allowed words. The checker (scripts/validate.py) rejects anything not listed here,
+# which keeps the database tidy as many people contribute.
+
+texts:
+  ramayan: Ramayan
+  mahabharat: Mahabharat
+
+categories:
+  deity: A god or goddess
+  avatar: A deity in an earthly form (for example Rama as Vishnu's avatar)
+  sage: A rishi or muni
+  human: A human king, queen, prince or ordinary person
+  vanara: A monkey/forest-dweller of Kishkindha
+  rakshasa: A rakshasa (including those friendly to Rama)
+  bird: A divine or speaking bird
+  tribal: A forest-dweller or tribal king
+  place: A place that matters to the stories
+
+relation_types:
+  parent_of:   {label: "parent of",   inverse: "child of"}
+  spouse_of:   {label: "spouse of",   inverse: "spouse of",   symmetric: true}
+  sibling_of:  {label: "sibling of",  inverse: "sibling of",  symmetric: true}
+  avatar_of:   {label: "avatar of",   inverse: "has avatar"}
+  teacher_of:  {label: "teacher of",  inverse: "student of"}
+  ally_of:     {label: "ally of",     inverse: "ally of",     symmetric: true}
+  enemy_of:    {label: "enemy of",    inverse: "enemy of",    symmetric: true}
+  killed:      {label: "killed",      inverse: "killed by"}
+  serves:      {label: "serves",      inverse: "served by"}
+  helped:      {label: "helped",      inverse: "helped by"}
+  rules:       {label: "rules",       inverse: "ruled by"}
+  cursed:      {label: "cursed",      inverse: "cursed by"}
+  abducted:    {label: "abducted",    inverse: "abducted by"}
+
+confidence:
+  high: Clearly stated in the main text
+  medium: Stated in some editions or only in part of the text
+  low: Uncertain, late tradition, or from a secondary source
+
+status:
+  stub: Name only, details to come
+  draft: Written but not yet checked against a real edition
+  partly_reviewed: Main facts checked against a book; the "todo" note says what is still unchecked
+  reviewed: Every statement checked against a cited edition

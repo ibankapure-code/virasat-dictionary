@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Characters of the Hindu Epics</title>
+<style>
+  :root {
+    --bg: #fbf8f3; --panel: #ffffff; --ink: #2a2118; --muted: #7a6a58; --line: #e6dccd;
+    --accent: #b5541c; --accent-soft: #f6e4d6; --draft: #a8741a; --draft-bg: #fbefd2;
+    --ok: #2f7a4f; --ok-bg: #dcf0e3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #17130f; --panel: #211b15; --ink: #f1e8dc; --muted: #a8998a; --line: #3a3027;
+      --accent: #f0905a; --accent-soft: #3b2619; --draft: #e8b95a; --draft-bg: #3a2e12;
+      --ok: #7fd1a0; --ok-bg: #173424;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, "Segoe UI", sans-serif; }
+  header { padding: 14px 16px; border-bottom: 1px solid var(--line); background: var(--panel); }
+  header h1 { margin: 0; font-size: 20px; }
+  header p { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+  .layout { display: grid; grid-template-columns: 300px 1fr; min-height: calc(100vh - 70px); }
+  aside { border-right: 1px solid var(--line); background: var(--panel); padding: 12px; overflow-y: auto; max-height: calc(100vh - 70px); position: sticky; top: 0; }
+  main { padding: 16px; max-width: 980px; }
+  input[type=search], select { width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--ink); font: inherit; margin-bottom: 8px; }
+  .list a { display: flex; justify-content: space-between; gap: 8px; padding: 7px 8px; border-radius: 6px; color: var(--ink); text-decoration: none; }
+  .list a:hover, .list a.on { background: var(--accent-soft); }
+  .list small { color: var(--muted); }
+  h2 { margin: 0 0 4px; font-size: 26px; }
+  h3 { margin: 22px 0 8px; font-size: 15px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  .aliases { color: var(--muted); margin-bottom: 8px; }
+  .badge { display: inline-block; padding: 1px 8px; border-radius: 99px; font-size: 12px; margin-right: 6px; }
+  .badge.cat { background: var(--accent-soft); color: var(--accent); }
+  .badge.draft, .badge.stub { background: var(--draft-bg); color: var(--draft); }
+  .badge.reviewed { background: var(--ok-bg); color: var(--ok); }
+  .badge.partly_reviewed { background: var(--accent-soft); color: var(--accent); }
+  .tick { color: var(--ok); font-size: 12px; margin-left: 2px; }
+  .var { color: var(--draft); font-size: 12px; }
+  .todo { background: var(--accent-soft); color: var(--ink); padding: 8px 12px; border-radius: 8px; font-size: 14px; margin: 10px 0; }
+  .unchk { opacity: .65; }
+  .rel { display: grid; grid-template-columns: 150px 1fr; gap: 8px; padding: 5px 0; border-bottom: 1px solid var(--line); }
+  .rel .lab { color: var(--muted); }
+  .rel a, .story a { color: var(--accent); text-decoration: none; }
+  .rel a:hover { text-decoration: underline; }
+  .conf-medium::after { content: " (medium)"; color: var(--muted); font-size: 12px; }
+  .conf-low::after { content: " (low)"; color: var(--muted); font-size: 12px; }
+  .note { color: var(--muted); font-size: 13px; }
+  #graph { height: 380px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+  .story { border: 1px solid var(--line); border-radius: 10px; background: var(--panel); padding: 10px 12px; margin-bottom: 8px; }
+  .story b { display: block; }
+  .variant { margin: 6px 0 0; padding-left: 10px; border-left: 3px solid var(--accent-soft); font-size: 14px; }
+  .warn { background: var(--draft-bg); color: var(--draft); padding: 8px 12px; border-radius: 8px; font-size: 14px; margin: 10px 0; }
+  .legend { font-size: 12px; color: var(--muted); margin-top: 6px; }
+  @media (max-width: 760px) {
+    .layout { grid-template-columns: 1fr; }
+    aside { position: static; max-height: 40vh; border-right: 0; border-bottom: 1px solid var(--line); }
+    .rel { grid-template-columns: 1fr; gap: 0; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Characters of the Hindu Epics</h1>
+  <p>Who they are, how they are connected, and the stories they appear in. Ramayan and Mahabharat pilot.</p>
+</header>
+<div class="layout">
+  <aside>
+    <input type="search" id="q" placeholder="Search name or alias…" autocomplete="off">
+    <select id="txt"><option value="">All texts</option></select>
+    <select id="cat"><option value="">All kinds</option></select>
+    <div class="list" id="list"></div>
+  </aside>
+  <main id="main"></main>
+</div>
+
+<script src="data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/cytoscape/3.30.2/cytoscape.min.js"></script>
+<script>
+(function () {
+  var D = window.DATA, V = D.vocab;
+  var byId = {};
+  D.entities.forEach(function (e) { byId[e.id] = e; });
+
+  // Build, for each character, the list of their connections with the right wording for their side.
+  var links = {};
+  D.relations.forEach(function (r) {
+    var t = V.relation_types[r.type], sym = t.symmetric;
+    (links[r.from] = links[r.from] || []).push({ other: r.to, label: t.label, r: r });
+    (links[r.to] = links[r.to] || []).push({ other: r.from, label: sym ? t.label : t.inverse, r: r });
+  });
+  var storiesOf = {};
+  D.stories.forEach(function (s) {
+    s.characters.forEach(function (c) { (storiesOf[c] = storiesOf[c] || []).push(s); });
+  });
+
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function link(id) { return '<a href="#' + id + '">' + esc(byId[id].name) + '</a>'; }
+  function srcName(id) { var s = D.sources[id]; return s ? s.title : id; }
+
+  // category filter
+  var catSel = document.getElementById("cat");
+  Object.keys(V.categories).forEach(function (k) {
+    var o = document.createElement("option"); o.value = k; o.textContent = k.charAt(0).toUpperCase() + k.slice(1); catSel.appendChild(o);
+  });
+
+  var txtSel = document.getElementById("txt");
+  Object.keys(V.texts || {}).forEach(function (k) {
+    var o = document.createElement("option"); o.value = k; o.textContent = V.texts[k]; txtSel.appendChild(o);
+  });
+
+  var current = null;
+  function renderList() {
+    var q = document.getElementById("q").value.trim().toLowerCase(), cat = catSel.value, txt = txtSel.value;
+    var rows = D.entities.filter(function (e) {
+      if (cat && e.category !== cat) return false;
+      if (txt && (e.texts || []).indexOf(txt) < 0) return false;
+      if (!q) return true;
+      return (e.name + " " + (e.aliases || []).join(" ")).toLowerCase().indexOf(q) >= 0;
+    }).sort(function (a, b) { return a.name.localeCompare(b.name); });
+    document.getElementById("list").innerHTML = rows.map(function (e) {
+      return '<a href="#' + e.id + '" class="' + (e.id === current ? "on" : "") + '"><span>' + esc(e.name) + '</span><small>' + esc(e.category) + '</small></a>';
+    }).join("") || '<p class="note">No match.</p>';
+  }
+
+  function renderHome() {
+    document.getElementById("main").innerHTML =
+      '<h2>Welcome</h2><p>Choose a character on the left, or search by any of their names. ' +
+      'Each page shows who they are, how they connect to others, the stories they appear in, and where the information comes from.</p>' +
+      '<div class="warn">This is a pilot. Badges show how far each entry has been checked: <b>reviewed</b> (checked in a book), <b>partly reviewed</b>, or <b>draft</b>. A ✓ beside a link means that relationship was confirmed in a book.</div>' +
+      '<p class="note">' + D.entities.length + ' characters · ' + D.relations.length + ' relationships · ' + D.stories.length + ' stories</p>';
+  }
+
+  function renderEntity(id) {
+    var e = byId[id];
+    if (!e) return renderHome();
+    var groups = {};
+    (links[id] || []).forEach(function (l) { (groups[l.label] = groups[l.label] || []).push(l); });
+    var relHtml = Object.keys(groups).sort().map(function (label) {
+      return '<div class="rel"><div class="lab">' + esc(label) + '</div><div>' + groups[label].map(function (l) {
+        var tip = srcName(l.r.source) + ", " + l.r.location + (l.r.note ? " — " + l.r.note : "");
+        if (l.r.checked_in) tip += " | Checked in: " + l.r.checked_in.map(function (k) { return srcName(k.source) + ", " + k.location; }).join("; ");
+        return '<span class="conf-' + l.r.confidence + '" title="' + esc(tip) + '">' + link(l.other) +
+          (l.r.checked_in ? '<span class="tick" title="Checked in a book">✓</span>' : '') +
+          (l.r.variant ? '<span class="var" title="Differs between retellings"> (variant)</span>' : '') + '</span>';
+      }).join(", ") + '</div></div>';
+    }).join("") || '<p class="note">No relationships recorded yet.</p>';
+
+    var st = (storiesOf[id] || []).map(function (s) {
+      var vars = (s.variants || []).map(function (v) {
+        return '<div class="variant"><b>' + esc(srcName(v.source)) + ':</b> ' + esc(v.note) + '</div>';
+      }).join("");
+      return '<div class="story"><b>' + esc(s.title) + '</b><span class="note">' + esc(s.kanda || "") + ' · source: ' + esc(srcName(s.source)) + (s.checked_in ? ' · <span class="tick">✓ checked in ' + s.checked_in.map(function (k) { return esc(srcName(k.source)); }).filter(function (v, i, a) { return a.indexOf(v) === i; }).join(", ") + '</span>' : ' · <span class="var">not yet checked</span>') + '</span>' +
+        '<div>' + esc(s.summary) + '</div>' + (s.note ? '<div class="note">' + esc(s.note) + '</div>' : '') + vars +
+        '<div class="note">With: ' + s.characters.filter(function (c) { return c !== id; }).map(link).join(", ") + '</div></div>';
+    }).join("") || '<p class="note">No stories linked yet.</p>';
+
+    var att = e.attestations.map(function (a) {
+      var local = D.sources[a.source] && D.sources[a.source].local;
+      return '<span class="' + (local ? "" : "unchk") + '">' + (local ? "✓ " : "") + esc(srcName(a.source)) + " — " + esc(a.location) + (local ? "" : " (from memory, not yet checked)") + '</span>';
+    }).join("<br>");
+    var evar = (e.variants || []).map(function (v) {
+      return '<div class="variant"><b>' + esc(srcName(v.source)) + ':</b> ' + esc(v.note) + '</div>';
+    }).join("");
+    document.getElementById("main").innerHTML =
+      '<h2>' + esc(e.name) + '</h2>' +
+      '<div><span class="badge cat">' + esc(e.category) + '</span><span class="badge ' + e.status + '">' + esc(e.status) + '</span></div>' +
+      (e.aliases && e.aliases.length ? '<div class="aliases">Also known as: ' + esc(e.aliases.join(", ")) + '</div>' : '') +
+      '<p>' + esc(e.summary) + '</p>' +
+      (e.status === "draft" || e.status === "stub" ? '<div class="warn">Draft entry: not yet checked against a book.</div>' : '') +
+      (e.status === "partly_reviewed" ? '<div class="todo"><b>Partly checked.</b> Still unchecked: ' + esc(e.todo || "") + '</div>' : '') +
+      (evar ? '<h3>Where retellings differ</h3>' + evar : '') +
+      '<h3>Connections</h3><div id="graph"></div><div class="legend">Click a name in the graph to open that character. Solid lines are family; dashed are other ties.</div>' +
+      relHtml +
+      '<h3>Stories</h3>' + st +
+      '<h3>Where this comes from</h3><p class="note">' + att + '</p>';
+    drawGraph(id);
+  }
+
+  var FAMILY = { parent_of: 1, spouse_of: 1, sibling_of: 1, avatar_of: 1 };
+  function drawGraph(id) {
+    if (typeof cytoscape === "undefined") { document.getElementById("graph").innerHTML = '<p class="note" style="padding:12px">The graph needs an internet connection to load its drawing library.</p>'; return; }
+    var nodes = {}, edges = [];
+    nodes[id] = 1;
+    (links[id] || []).forEach(function (l) { nodes[l.other] = 1; });
+    D.relations.forEach(function (r) {
+      if (nodes[r.from] && nodes[r.to] && (r.from === id || r.to === id)) {
+        edges.push({ data: { id: r.from + r.type + r.to, source: r.from, target: r.to, label: V.relation_types[r.type].label, fam: FAMILY[r.type] ? 1 : 0 } });
+      }
+    });
+    var css = getComputedStyle(document.documentElement);
+    var ink = css.getPropertyValue("--ink").trim(), acc = css.getPropertyValue("--accent").trim(), line = css.getPropertyValue("--muted").trim(), panel = css.getPropertyValue("--panel").trim();
+    var crowded = Object.keys(nodes).length > 12;   // too many lines to label legibly
+    var cy = cytoscape({
+      container: document.getElementById("graph"),
+      elements: Object.keys(nodes).map(function (n) { return { data: { id: n, label: byId[n].name, focus: n === id ? 1 : 0 } }; }).concat(edges),
+      style: [
+        { selector: "node", style: { label: "data(label)", "font-size": 11, color: ink, "text-valign": "bottom", "text-margin-y": 4, "background-color": line, width: 18, height: 18 } },
+        { selector: "node[focus = 1]", style: { "background-color": acc, width: 28, height: 28, "font-weight": "bold" } },
+        { selector: "edge", style: { width: 1.5, "line-color": line, "curve-style": "bezier", "target-arrow-shape": "triangle", "target-arrow-color": line, "line-style": "dashed", label: crowded ? "" : "data(label)", "font-size": 8, color: line, "text-background-color": panel, "text-background-opacity": 1, "text-rotation": "autorotate" } },
+        { selector: "edge[fam = 1]", style: { "line-style": "solid" } }
+      ],
+      layout: { name: "concentric", animate: false, padding: 30, minNodeSpacing: 45, startAngle: 0,
+                concentric: function (n) { return n.data("focus") ? 2 : 1; }, levelWidth: function () { return 1; } }
+    });
+    cy.on("tap", "node", function (ev) { location.hash = ev.target.id(); });
+  }
+
+  function route() {
+    current = decodeURIComponent(location.hash.slice(1));
+    renderList();
+    current && byId[current] ? renderEntity(current) : renderHome();
+    window.scrollTo(0, 0);
+  }
+  document.getElementById("q").addEventListener("input", renderList);
+  catSel.addEventListener("change", renderList);
+  txtSel.addEventListener("change", renderList);
+  window.addEventListener("hashchange", route);
+  route();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+# Mahabharat episodes. Each is checked in Menon's translation; summaries are in our own words.
+
+- id: bhishma-vow
+  title: "Shantanu, Ganga and Bhishma's vow"
+  kanda: Sambhava Parva
+  summary: "Shantanu marries Ganga, who bears Devavrata and then leaves him. Devavrata, later called Bhishma for his solemn vow, helps his father marry Satyavati."
+  characters: [shantanu, ganga, bhishma, satyavati]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.391-392)"}]
+  status: reviewed
+
+- id: vyasa-widows
+  title: "Vyasa fathers the heirs"
+  kanda: Sambhava Parva
+  summary: "After Vichitravirya's death Satyavati asks Vyasa to father heirs on his widows. Ambika bears the blind Dhritarashtra, and Ambalika, who turns pale at the sight of Vyasa, bears Pandu."
+  characters: [satyavati, vyasa, vichitravirya, ambika, ambalika, dhritarashtra, pandu]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 106 (pdf p.437-438)"}]
+  status: reviewed
+
+- id: pandavas-birth
+  title: "The birth of the Pandavas and the death of Pandu"
+  kanda: Sambhava Parva
+  summary: "Under a curse, Pandu asks Kunti to bear sons by gods. She bears Yudhishthira by Dharma, Bhim by Vayu and Arjun by Indra, and Madri bears the twins by the Ashwins. Pandu dies when he embraces Madri, and Madri burns herself on his pyre."
+  characters: [pandu, kunti, madri, dharma, vayu, indra, ashwins, yudhishthira, bhim, arjun, nakula, sahadeva]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.391-392)"}]
+  status: reviewed
+
+- id: karna-secret
+  title: "Karna's secret birth"
+  kanda: Sambhava Parva and Stri Parva
+  summary: "Kunti, still a maiden, bears Karna to the sun-god Surya, born with natural armour and earrings. Raised as a charioteer's son, he stands with Duryodhana. Only after the war does Kunti reveal that he was her son."
+  characters: [kunti, surya, karna, duryodhana, arjun]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 138 (pdf p.553)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.55)"}]
+  status: reviewed
+
+- id: draupadi-wedding
+  title: "Draupadi and her five husbands"
+  kanda: Adi Parva
+  summary: "Draupadi and her brother Dhrishtadyumna come from Drupada's sacrificial fire. Drupada is horrified to learn she will marry five husbands, and Vyasa tells him the story of the five Indras to explain it."
+  characters: [drupada, draupadi, dhrishtadyumna, vyasa, yudhishthira, bhim, arjun, nakula, sahadeva]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.256)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.46-47)"}]
+  status: reviewed
+
+- id: jayadratha-abduction
+  title: "Jayadratha abducts Draupadi"
+  kanda: Vana Parva
+  summary: "Jayadratha, king of Sindhu, abducts Draupadi from the Pandavas' hermitage. The Pandavas defeat him and rescue her, and he goes home shamed with his head shaved. Yudhishthira asks the sage Markandeya whether anyone has suffered as he has, and Markandeya answers with the story of Rama."
+  characters: [jayadratha, draupadi, yudhishthira, bhim, arjun, rama, sita]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 271 (pdf p.1892)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1894)"}]
+  status: reviewed
+
+- id: bhishma-falls
+  title: "The fall of Bhishma"
+  kanda: Bhishma Parva
+  summary: "Bhishma tells the Pandavas how he can be killed. Arjun places Shikhandin before him and pierces him with a storm of arrows, and Bhishma rests upon a bed made of arrows. From it he later teaches Yudhishthira the dharma of kings."
+  characters: [bhishma, arjun, shikhandin, yudhishthira, krishna]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.33)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.55)"}]
+  status: reviewed
+
+- id: abhimanyu-chakravyuha
+  title: "Abhimanyu in the chakravyuha"
+  kanda: Drona Parva
+  summary: "The Pandava forces press on the chakravyuha made by Drona. Abhimanyu breaks in alone, is surrounded by the Kaurava maharathas and killed. Arjun then vows to kill Jayadratha, and does."
+  characters: [abhimanyu, drona, arjun, jayadratha, subhadra]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.34)"}, {source: mahabharata-menon, location: "Abhimanyu-Vadha Parva, Canto 32 (pdf p.3385)"}]
+  status: reviewed
+
+- id: karna-falls
+  title: "Karna, Ghatotkacha and Arjun"
+  kanda: Drona and Karna Parvas
+  summary: "Krishna's cunning makes Karna use Indra's Sakti on the rakshasa Ghatotkacha, though it could have killed Arjun. Karna later has Bhim at his mercy and lets him go. At last Arjun kills Karna in single combat."
+  characters: [karna, ghatotkacha, bhim, arjun, krishna]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.34)"}, {source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.35)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}]
+  status: reviewed
+
+- id: mace-duel
+  title: "The mace duel"
+  kanda: Shalya Parva
+  summary: "With the Kaurava army destroyed, Duryodhana hides in a lake. The Pandavas taunt him out, and in a mace duel Bhim breaks his thighs while Balarama looks on."
+  characters: [duryodhana, bhim, yudhishthira, balarama, krishna, sahadeva, shakuni, shalya]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.53)"}, {source: mahabharata-menon, location: "Introduction, Sanjaya's lament (pdf p.35)"}]
+  status: reviewed
+
+- id: night-massacre
+  title: "The night massacre"
+  kanda: Sauptika Parva
+  summary: "Ashwatthama, with Kripa and Kritavarma, enters the Pandava camp at night and kills Dhrishtadyumna, the Panchalas and Draupadi's sons while they sleep. The five Pandavas and Satyaki survive because Krishna told them to sleep elsewhere. Vyasa and Krishna curse Ashwatthama."
+  characters: [ashwatthama, kripa, dhrishtadyumna, draupadi, krishna, vyasa, arjun, bhim]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.54)"}]
+  status: reviewed

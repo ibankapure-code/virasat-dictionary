@@ -1,0 +1,91 @@
+# Verification log
+
+Verification means: checked against the text of a book we hold or a public-domain translation we downloaded. Page and section references are given in each entry.
+It does **not** mean checked against the Sanskrit original. Translations follow one recension each and can differ from other editions.
+
+## Round 3: Mahabharat core set (2026-12-12)
+
+**Source:** Ramesh Menon's *Complete Mahabharata* translation (local PDF). Citations give the parva, Menon's canto number and the pdf page of the copy used. Two parts of the book are very useful and are cited by pdf page: the genealogy told in Adivamsavatarana Parva, Canto 63 (pdf pp.255-257), and the introduction, which holds Sanjaya's list of the war's main events (pdf pp.33-36) and a summary of every parva (pdf pp.46-55).
+
+**Added:** 48 characters, 99 relationships and 10 stories (the Kuru line, the Pandavas and Kauravas, Krishna's family, and the main figures of the war). Bhim, Hanuman, Vayu, Indra, Surya and Vishnu now belong to both texts. All are marked reviewed.
+
+**Limits to keep in mind**
+
+- This round rests on **one translation**. No second Mahabharata source is in the collection, so nothing was cross-checked against another edition. Menon retells and compresses, and his numbering is his own.
+- The war events come mostly from the book's own summaries, not from the full Bhishma, Drona and Karna Parvas. They are accurate as summaries but lack detail.
+- Many characters are still missing, for example Kritavarma, Satyaki, Virata, Shalya's family, the five sons of Draupadi, and the Vrishni and Yadava lines.
+- Spellings: Bhim and Arjun follow your preference. Other names use common English spellings, with Hindi forms (for example Yudhishthir, Nakul, Karn) as aliases. This can be changed.
+
+## Round 2: Valmiki Ramayan (2026-12-12)
+
+**Source:** *The Ramayana of Valmiki*, prose translation by Manmatha Nath Dutt (1891-1894), four volumes from Project Gutenberg (eBooks 57265, 57826, 60188, 62496). References give the kanda and section number as printed there, for example "Bala Kanda, Section LXVI". Griffith's verse translation (#24869) was downloaded as a cross-check but was not needed.
+
+**Result after round 2**
+
+- **66 of 66 characters reviewed.**
+- **129 of 131 relationships** confirmed in a book (two remain unchecked, listed below).
+- **16 of 16 stories** reviewed.
+
+### What the Valmiki text confirmed
+
+- **Kaikasi** is the mother of Ravana, Kumbhakarna, Surpanakha and Vibhishana (Uttara IX). Raka and Pushpotkata are named as her sisters, children of Sumali (Uttara V). The Mahabharata gives Pushpotkata, Malini and Raka as the mothers.
+- **Urmila** is Janaka's second daughter, Sita's younger sister, and Lakshmana's wife (Bala LXXI-LXXII, Ayodhya CXVIII).
+- **Sita is found while Janaka is ploughing** (Bala LXVI).
+- **Vali is a son of Indra, Sugriva a son of the Sun, Jambavan born from Brahma's yawn** (Bala XVII).
+- **Anjana** is the wife of Kesari, an apsara (Punjikasthala) cursed to be born a monkey (Kishkindha LXVI). Hanuman is the son of the wind-god (Kishkindha II, IV).
+- **Rama is Vishnu born as Dasharatha's son** (Bala XV-XVI). The gods name **Sita as Lakshmi** (Yuddha CXIX).
+- **Taraka** is a Yakshini, wife of Sunda and mother of Marica. Rama kills her (Bala XXIV-XXVI).
+- **Rishyasringa** (spelled Rhishyasringa), son of Vibhandaka, is married to Santa and officiates at the sacrifice for sons (Bala IX-XIII).
+- **Ahalya** is cursed by Gautama after Indra's deception and freed when Rama and Lakshmana enter the hermitage (Bala XLVIII-XLIX).
+- **Parashurama** confronts Rama and retires to Mount Mahendra (Bala LXXIV-LXXVI).
+- **Agastya** gives Rama Vishnu's bow and later teaches the Aditya Hridayam (Aranya XII, Yuddha CVI).
+- **Jatayu** is a son of Syeni, and he and Sampati spring from Aruna (Aranya XIV). So the Mahabharata translation's "Arjuna" is almost certainly Aruna.
+- **Kabandha** (Kavandha) is Danu, cursed into rakshasa form (Kishkindha IV).
+
+### Differences between Valmiki and the Mahabharata version (recorded as variants)
+
+| Point | Valmiki (Dutt) | Mahabharata (Menon) |
+|---|---|---|
+| Ravana's mother | Kaikasi | Pushpotkata |
+| Who kills Kumbhakarna | Rama (Yuddha LXVIII) | Lakshmana |
+| Hanuman and the healing herbs | Hanuman fetches them (Yuddha LXXIV) | Sugriva applies the herb Visalya |
+| Kaikeyi's demands | Two boons given long before (Ayodhya IX) | One old promise |
+| Sita after the war | Enters the flames, gods protest (Yuddha CXVIII-CXIX) | Rama doubts her, gods vouch, no ordeal by fire |
+| Lakshmana's protective line | None found in a text search of the Aranya Kanda | None |
+| Kabandha | Danu, cursed | Gandharva Viswavasu, cursed |
+| Rama's ring | Rama gives Hanuman a ring (Bala III synopsis) | Sita gives a jewel only |
+
+### Corrections to earlier entries
+
+- Anjana: the apsara-curse account is confirmed (it was labelled "in tradition").
+- Jatayu: "Arjuna" in the Menon translation is Aruna.
+- Tataka: described as a Yakshini, not a plain rakshasi, in this translation.
+
+### Still unchecked
+
+Relationships that no book checked has confirmed:
+
+1. Vishnu spouse of Lakshmi (only implied in Yuddha CXIX)
+2. Vishvamitra teacher of Lakshmana (Dutt shows weapons given to Rama only)
+
+Confirmed in a later pass (2026-12-12): Tara as mother of Angada (Kishkindha XXII), Vashishtha as preceptor of Rama (Ayodhya CXI), and Rama and Shabari helping each other (Aranya LXXIV-LXXV).
+
+Other limits:
+
+- Lakshmana as an incarnation of Shesha rests on a single line in temple ritual notes. The Valmiki translation does not say it.
+- Ramcharitmanas and Adhyatma Ramayan variants (Ahalya turned to stone, Maya-Sita) are noted in the stories but **not checked**: neither text is in the collection.
+- The Marathi *Lokageet Ramayan* has not been OCR'd.
+
+## Round 1: Mahabharata and iconography (2026-12-12)
+
+Checked 42 characters and 93 relationships against Ramesh Menon's *Complete Mahabharata* (Ramopakhyana Parva, pdf pp.1892-1949; Hanuman-Bhim meeting, pdf pp.1513-1522), T. A. Gopinatha Rao's *Elements of Hindu Iconography* Vol 1 Part 1 (pdf pp.371-373), and one line in Murty's *Rituals in the Temples*. Added seven characters from the Mahabharata version (Pushpotkata, Malini, Raka, Khara, Trijata, Avindhya, Nalakubara).
+
+Corrections made then:
+
+- Dasharatha "dies of grief" became "dies after Rama leaves".
+- Bharata "rules Ayodhya" became "rules from Nandigrama".
+- Vali "killed from hiding" became "shot during his duel with Sugriva".
+- Hanuman's ring versus jewel.
+- Unconfirmed details were removed from several summaries, for example Shatrughna and Lavana.
+
+Pdf page numbers refer to the local copies, and Menon's canto numbers belong to his translation.

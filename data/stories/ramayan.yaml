@@ -1,0 +1,165 @@
+# Episodes. "characters" must be ids from data/entities. "variants" records where retellings differ.
+# Summaries are our own short words, not copied from any edition.
+
+- id: putrakameshti
+  title: The sacrifice for sons
+  kanda: Bala
+  summary: "Childless Dasharatha holds a great sacrifice with Rishyasringa and Vasishtha officiating. The gods ask Vishnu to be born as his sons, and his three queens bear Rama, Bharata, Lakshmana and Shatrughna."
+  characters: [dasharatha, rishyasringa, kausalya, kaikeyi, sumitra, rama, bharata, lakshmana, shatrughna]
+  source: valmiki
+  checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section IX (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XIII (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XV (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XVI (Dutt)"}]
+  status: reviewed
+
+- id: tataka-vadha
+  title: Rama kills Tataka
+  kanda: Bala
+  summary: "Vishvamitra takes Rama and Lakshmana to guard his sacrifice and asks Rama to kill the Yakshini Taraka. He then gives Rama divine weapons and the mantras to withdraw them."
+  characters: [vishvamitra, rama, lakshmana, tataka, marica]
+  source: valmiki
+  checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section XXIV (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XXV (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XXVI (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XXVII (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XXVIII (Dutt)"}]
+  status: reviewed
+
+- id: ahalya-redeemed
+  title: Ahalya freed from her curse
+  kanda: Bala
+  summary: On the way to Mithila, Rama arrives at the abandoned hermitage of Gautama. Ahalya, cursed after Indra's trick, is freed by his presence.
+  characters: [rama, lakshmana, vishvamitra, ahalya, gautama, indra]
+  source: valmiki
+  variants:
+    - {source: valmiki, note: "Ahalya is restored by Rama's arrival and hospitality"}
+    - {source: ramcharitmanas, note: "Ahalya is turned to stone and is freed by the touch of Rama's foot dust"}
+  checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section XLVIII (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section XLIX (Dutt)"}]
+  status: reviewed
+
+- id: shiva-bow
+  title: The breaking of Shiva's bow
+  kanda: Bala
+  summary: "Janaka offers Sita, whom he found while ploughing, to whoever can pass the test of the great bow of the god of gods. Rama breaks it, and he and his brothers marry Sita, Urmila and Janaka's niece. Parashurama then challenges Rama, is overcome, and withdraws to Mount Mahendra."
+  characters: [janaka, sita, rama, lakshmana, bharata, shatrughna, urmila, vishvamitra, parashurama]
+  source: valmiki
+  checked_in: [{source: valmiki-dutt, location: "Bala Kanda, Section III (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section LXVI (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section LXVII (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section LXXI (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section LXXII (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section LXXIV (Dutt)"}, {source: valmiki-dutt, location: "Bala Kanda, Section LXXVI (Dutt)"}]
+  status: reviewed
+
+- id: kaikeyi-boons
+  title: Kaikeyi's two boons and Rama's exile
+  kanda: Ayodhya
+  summary: "Manthara turns Kaikeyi against Rama's coronation. She holds Dasharatha to an old promise and demands Rama's fourteen-year exile and Bharata's throne. Rama, Sita and Lakshmana leave for the forest, and Dasharatha dies after Rama leaves."
+  characters: [manthara, kaikeyi, dasharatha, rama, sita, lakshmana, bharata]
+  source: valmiki
+  checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 275 (pdf p.1902)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1903)"}, {source: valmiki-dutt, location: "Ayodhya Kanda, Section IX (Dutt)"}, {source: valmiki-dutt, location: "Ayodhya Kanda, Section LXIV (Dutt)"}]
+  status: reviewed
+
+- id: bharata-sandals
+  title: Bharata and the sandals
+  kanda: Ayodhya
+  summary: "Bharata condemns his mother's plan, follows Rama to Chitrakuta with Shatrughna, the queens and Vasishtha, and, when Rama will not return, rules from Nandigrama with Rama's sandals before him."
+  characters: [bharata, rama, kaikeyi, vashishtha]
+  source: valmiki
+  checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1903)"}, {source: valmiki-dutt, location: "Ayodhya Kanda, Section CXII (Dutt)"}, {source: valmiki-dutt, location: "Ayodhya Kanda, Section CXV (Dutt)"}]
+  status: reviewed
+
+- id: golden-deer
+  title: The golden deer and the abduction
+  kanda: Aranya
+  summary: "After Shurpanakha's humiliation, Ravana has his friend Marica take the shape of a golden deer to lure Rama away from Sita. Marica's mimicked cry makes Sita send Lakshmana after him, and Ravana carries her off. Jatayu is cut down trying to stop him."
+  characters: [shurpanakha, ravana, marica, rama, lakshmana, sita, jatayu]
+  source: valmiki
+  variants:
+    - {source: valmiki, note: "Sita sends Lakshmana after hearing a cry she takes to be Rama's; there is no drawn line of protection"}
+    - {source: draft-seed, note: "Later regional and popular retellings add the Lakshmana rekha, a protective line Sita crosses. Which specific texts first add it is still to be verified."}
+    - {source: mahabharata-menon, note: "Sita angrily sends Lakshmana after the mimicked cry. No protective line is drawn here either."}
+    - {source: valmiki-dutt, note: "A text search of the Dutt translation of the Aranya Kanda finds no protective line drawn by Lakshmana."}
+  checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 276 (pdf p.1905)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 276 (pdf p.1906)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 277 (pdf p.1908)"}, {source: valmiki-dutt, location: "Aranya Kanda, Section LVII (Dutt)"}]
+  status: reviewed
+
+- id: kishkindha-alliance
+  title: Rama and Sugriva
+  kanda: Kishkindha
+  summary: "Rama and Sugriva pledge friendship. Rama kills Vali during his duel with Sugriva, Sugriva becomes king and takes Tara, and he sends search parties for Sita."
+  characters: [rama, sugriva, vali, tara, angada, hanuman]
+  source: valmiki
+  checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1912)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1913)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1914)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 280 (pdf p.1920)"}]
+  status: reviewed
+
+- id: sampati-news
+  title: Sampati names Lanka
+  kanda: Kishkindha
+  summary: "Searching south, the vanara party meets the old vulture Sampati, brother of Jatayu, who sees Lanka and tells them where Sita is. Hanuman then invokes the power of his father Vayu to cross the sea."
+  characters: [sampati, jatayu, angada, hanuman, vayu]
+  source: valmiki
+  checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 280 (pdf p.1921)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 280 (pdf p.1922)"}]
+  status: reviewed
+
+- id: lanka-search
+  title: Hanuman in Lanka
+  kanda: Sundara
+  summary: "Hanuman crosses the sea, finds Sita in Ravana's ashoka grove, takes her jewel as proof, and sets fire to Lanka before returning."
+  characters: [hanuman, sita, ravana, rama]
+  source: valmiki
+  checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 280 (pdf p.1922)"}, {source: valmiki-dutt, location: "Bala Kanda, Section III (Dutt)"}]
+  variants:
+    - {source: valmiki-dutt, note: "In Valmiki, Rama has given Hanuman his ring to show Sita (Bala III, summary of the epic)."}
+  status: reviewed
+
+- id: vibhishana-defects
+  title: Vibhishana joins Rama
+  kanda: Yuddha
+  summary: "Vibhishana comes to Rama before the crossing. Sugriva fears a spy, but Rama accepts him and installs him as sovereign of the rakshasas."
+  characters: [vibhishana, ravana, rama]
+  source: valmiki
+  variants:
+    - {source: valmiki-dutt, note: "In Valmiki he first urges Ravana to give Sita back (Yuddha XV) and then comes to Rama (Yuddha XVII)."}
+  checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 281 (pdf p.1925)"}, {source: valmiki-dutt, location: "Yuddha Kanda, Section XV (Dutt)"}, {source: valmiki-dutt, location: "Yuddha Kanda, Section XVII (Dutt)"}]
+  status: reviewed
+
+- id: setu
+  title: The bridge to Lanka
+  kanda: Yuddha
+  summary: "Rama fasts on the shore. The Ocean appears and tells him that Nala, son of the gods' architect, can build a bridge that the water will bear. The vanaras build it, and the army crosses into Lanka."
+  characters: [rama, nala, sugriva, hanuman]
+  source: valmiki
+  checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 281 (pdf p.1924)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 281 (pdf p.1925)"}]
+  status: reviewed
+
+- id: war-lanka
+  title: The war in Lanka
+  kanda: Yuddha
+  summary: "Rama's army fights Ravana's. Lakshmana kills Kumbhakarna and Indrajit, and Rama kills Ravana with the Brahmastra from Indra's chariot, driven by Matali. Rama gives Lanka to Vibhishana."
+  characters: [rama, lakshmana, ravana, kumbhakarna, indrajit, hanuman, vibhishana, sugriva, angada]
+  source: valmiki
+  variants:
+    - {source: valmiki-dutt, note: "In Valmiki Rama kills Kumbhakarna (Yuddha LXVIII), Hanuman fetches the healing herbs (Yuddha LXXIV), and Agastya teaches Rama the Aditya Hridayam (Yuddha CVI)."}
+  checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 285 (pdf p.1935)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 287 (pdf p.1939)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 288 (pdf p.1942)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1943)"}, {source: valmiki-dutt, location: "Yuddha Kanda, Section LXVIII (Dutt)"}, {source: valmiki-dutt, location: "Yuddha Kanda, Section LXXIV (Dutt)"}, {source: valmiki-dutt, location: "Yuddha Kanda, Section CVI (Dutt)"}]
+  status: reviewed
+
+- id: sita-trial
+  title: Sita's trial by fire
+  kanda: Yuddha
+  summary: "After the war Rama harshly refuses to take Sita back, doubting her. Sita swears to her purity, and the gods Vayu, Agni, Varuna and Brahma, and Dasharatha, vouch for her. Rama accepts her."
+  characters: [sita, rama, lakshmana]
+  source: mahabharata-menon
+  variants:
+    - {source: valmiki, note: "Sita herself enters the flames, and the gods protest to Rama (Yuddha CXVIII-CXIX)"}
+    - {source: adhyatma, note: "The real Sita had been hidden in fire and a Maya-Sita was abducted instead; the trial restores her (not checked here)"}
+    - {source: mahabharata-menon, note: "Sita is vindicated by the gods' words, with no ordeal by fire in this version."}
+  checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1943)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1944)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 289 (pdf p.1945)"}, {source: valmiki-dutt, location: "Yuddha Kanda, Section CXVIII (Dutt)"}, {source: valmiki-dutt, location: "Yuddha Kanda, Section CXIX (Dutt)"}]
+  status: reviewed
+
+- id: lava-kusha
+  title: Sita in Valmiki's hermitage
+  kanda: Uttara
+  summary: "Banished while pregnant, Sita lives at Valmiki's hermitage, where Lava and Kusha are born and educated. She later returns into the earth."
+  characters: [sita, valmiki, lava, kusha, rama]
+  source: valmiki
+  note: Uttara Kanda is regarded by many scholars as a later addition.
+  checked_in: [{source: rao-iconography, location: "Dasavatara chapter (pdf p.373)"}]
+  status: reviewed
+
+- id: hanuman-bhim
+  title: Hanuman meets Bhim
+  kanda: Mahabharata (Vana Parva)
+  summary: "In the Mahabharata, Bhim meets an old monkey blocking his path who turns out to be his elder half-brother Hanuman. Hanuman tells him of his birth to Vayu and of Rama's story."
+  characters: [hanuman, bhim, vayu]
+  source: draft-seed
+  checked_in: [{source: mahabharata-menon, location: "Tirtha-yatra Parva, Cantos 145-148 (pdf p.1513-1522)"}]
+  status: reviewed
