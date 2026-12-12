@@ -1,0 +1,46 @@
+# More Mahabharat characters used by the new stories. Facts checked in Menon's translation.
+
+- id: amba
+  name: Amba
+  aliases: ["Ambā"]
+  category: human
+  summary: "Eldest princess of Kasi. Bhishm carries off her and her sisters as brides for Vichitravirya, but she says she has already given her heart to the Salva king. In the Mahabharat she is reborn in Drupad's house as Shikhandi."
+  attestations: [{source: mahabharata-menon, location: "Ambopakhyana Parva, Canto 175 (pdf p.2694)"}, {source: mahabharata-menon, location: "Ambopakhyana Parva, Canto 195 (pdf p.2743)"}]
+  texts: [mahabharat]
+  status: reviewed
+
+- id: eklavya
+  name: Eklavya
+  aliases: [Ekalavya]
+  category: tribal
+  summary: "A Nishada prince's son who comes to Dron declaring himself his disciple. Dron asks him for his thumb as his teaching fee."
+  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 134 (pdf p.538)"}]
+  texts: [mahabharat]
+  status: reviewed
+
+- id: kichak
+  name: Kichak
+  aliases: [Kichaka]
+  category: human
+  summary: "Commander of King Virat's army. He outrages Draupadi in the court and Bhim kills him in secret at night."
+  attestations: [{source: mahabharata-menon, location: "Kichaka-Vadha Parva, Canto 16 (pdf p.2060)"}, {source: mahabharata-menon, location: "Kichaka-Vadha Parva, Canto 22 (pdf p.2076)"}]
+  texts: [mahabharat]
+  status: reviewed
+
+- id: hidimb
+  name: Hidimb
+  aliases: [Hidimba]
+  category: rakshasa
+  summary: "Rakshasa of the forest, brother of Hidimbi, killed by Bhim."
+  attestations: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.46)"}]
+  texts: [mahabharat]
+  status: reviewed
+
+- id: baka
+  name: Baka
+  aliases: [Bakasura]
+  category: rakshasa
+  summary: "A man-eating rakshasa of Ekachakra whom Bhim kills while the Pandavas live there."
+  attestations: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.393)"}]
+  texts: [mahabharat]
+  status: reviewed

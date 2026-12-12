@@ -82,6 +82,10 @@ window.DATA = {
     "label": "abducted",
     "inverse": "abducted by"
    },
+   "reborn_as": {
+    "label": "reborn as",
+    "inverse": "reborn from"
+   },
    "part_of": {
     "label": "part of",
     "inverse": "has part"
@@ -1580,6 +1584,113 @@ window.DATA = {
    "texts": [
     "mahabharat"
    ]
+  },
+  {
+   "id": "amba",
+   "name": "Amba",
+   "aliases": [
+    "Ambā"
+   ],
+   "category": "human",
+   "summary": "Eldest princess of Kasi. Bhishm carries off her and her sisters as brides for Vichitravirya, but she says she has already given her heart to the Salva king. In the Mahabharat she is reborn in Drupad's house as Shikhandi.",
+   "attestations": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Ambopakhyana Parva, Canto 175 (pdf p.2694)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Ambopakhyana Parva, Canto 195 (pdf p.2743)"
+    }
+   ],
+   "texts": [
+    "mahabharat"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "eklavya",
+   "name": "Eklavya",
+   "aliases": [
+    "Ekalavya"
+   ],
+   "category": "tribal",
+   "summary": "A Nishada prince's son who comes to Dron declaring himself his disciple. Dron asks him for his thumb as his teaching fee.",
+   "attestations": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Sambhava Parva, Canto 134 (pdf p.538)"
+    }
+   ],
+   "texts": [
+    "mahabharat"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "kichak",
+   "name": "Kichak",
+   "aliases": [
+    "Kichaka"
+   ],
+   "category": "human",
+   "summary": "Commander of King Virat's army. He outrages Draupadi in the court and Bhim kills him in secret at night.",
+   "attestations": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Kichaka-Vadha Parva, Canto 16 (pdf p.2060)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Kichaka-Vadha Parva, Canto 22 (pdf p.2076)"
+    }
+   ],
+   "texts": [
+    "mahabharat"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "hidimb",
+   "name": "Hidimb",
+   "aliases": [
+    "Hidimba"
+   ],
+   "category": "rakshasa",
+   "summary": "Rakshasa of the forest, brother of Hidimbi, killed by Bhim.",
+   "attestations": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Introduction, summary of the Parvas (pdf p.46)"
+    }
+   ],
+   "texts": [
+    "mahabharat"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "baka",
+   "name": "Baka",
+   "aliases": [
+    "Bakasura"
+   ],
+   "category": "rakshasa",
+   "summary": "A man-eating rakshasa of Ekachakra whom Bhim kills while the Pandavas live there.",
+   "attestations": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Sambhava Parva, Canto 95 (pdf p.393)"
+    }
+   ],
+   "texts": [
+    "mahabharat"
+   ],
+   "status": "reviewed"
   },
   {
    "id": "dashrath",
@@ -3671,7 +3782,8 @@ window.DATA = {
    "aliases": [
     "Mukhamaṇḍapa",
     "porch",
-    "face hall"
+    "face hall",
+    "mukhacatuski"
    ],
    "category": "term",
    "summary": "The entrance porch of a temple; the name means 'face hall'.",
@@ -4806,7 +4918,6 @@ window.DATA = {
    "name": "Pitha",
    "aliases": [
     "Pīṭha",
-    "upapitha",
     "pedestal"
    ],
    "category": "term",
@@ -4862,6 +4973,483 @@ window.DATA = {
    "texts": [
     "temple"
    ]
+  },
+  {
+   "id": "karnata-dravida",
+   "name": "Karnata Dravida",
+   "aliases": [
+    "Karnāṭa Drāviḍa"
+   ],
+   "category": "term",
+   "summary": "The regional tradition of Dravida temple building in Karnataka, which Hardy follows from the 7th to the 13th century through its Chalukya, Rashtrakuta and Hoysala phases.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.74"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.249"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.9"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.18"
+    }
+   ],
+   "attested": {
+    "by": 730,
+    "evidence": "Bhutanatha temple, Badami, c. 730"
+   },
+   "tags": [
+    "karnata"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "kunda",
+   "name": "Kunda",
+   "aliases": [
+    "Kuṇḍa",
+    "temple tank"
+   ],
+   "category": "term",
+   "summary": "A small reservoir with steps for ritual bathing. Chalukya sites have a few surviving examples.",
+   "attestations": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.20"
+    }
+   ],
+   "attested": {
+    "by": 700,
+    "evidence": "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"
+   },
+   "tags": [
+    "karnata"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "kandhara",
+   "name": "Kandhara",
+   "aliases": [
+    "Kandharā",
+    "neck"
+   ],
+   "category": "term",
+   "summary": "The tall recess in the early Chalukya base (adhishthana), often filled with panels of ganas, narrative scenes and fantastic animals.",
+   "attestations": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.20"
+    }
+   ],
+   "attested": {
+    "by": 700,
+    "evidence": "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"
+   },
+   "tags": [
+    "karnata"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "kapotabandha",
+   "name": "Kapotabandha",
+   "aliases": [
+    "Kapotabandha"
+   ],
+   "category": "term",
+   "summary": "A kind of adhishthana base made of a sequence of mouldings capped by a kapota. A variety of it is common in early Chalukya temples.",
+   "attestations": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.29"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.20"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    }
+   ],
+   "attested": {
+    "by": 700,
+    "evidence": "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"
+   },
+   "tags": [
+    "karnata"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "kapotapalika",
+   "name": "Kapotapalika",
+   "aliases": [
+    "Kapotapālikā",
+    "kapotapali"
+   ],
+   "category": "term",
+   "summary": "A northern-type eave moulding. In the early Chalukya base it often tops the kandhara recess, in place of the southern kapota.",
+   "attestations": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.20"
+    }
+   ],
+   "attested": {
+    "by": 700,
+    "evidence": "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"
+   },
+   "tags": [
+    "karnata"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "alpanasi",
+   "name": "Alpanasi",
+   "aliases": [
+    "Alpanāsī",
+    "small gable ornament"
+   ],
+   "category": "term",
+   "summary": "A small gable-like ornament on an eave moulding, in early Chalukya work most often with gandharva or kinnari heads in its hollow.",
+   "attestations": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.20"
+    }
+   ],
+   "attested": {
+    "by": 700,
+    "evidence": "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"
+   },
+   "tags": [
+    "karnata"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "makara-torana",
+   "name": "Makara-torana",
+   "aliases": [
+    "Makaratoraṇa"
+   ],
+   "category": "term",
+   "summary": "An arch ornament formed of makara (sea-monster) heads, used to crown niches and devakosthas in early Chalukya temples.",
+   "attestations": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.29"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.20"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    }
+   ],
+   "attested": {
+    "by": 700,
+    "evidence": "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"
+   },
+   "tags": [
+    "karnata"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "devakostha",
+   "name": "Devakostha",
+   "aliases": [
+    "Devakoṣṭha",
+    "devakoshta",
+    "niche"
+   ],
+   "category": "term",
+   "summary": "A recess in a temple wall that holds the sculpture of a deity.",
+   "attestations": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.29"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.20"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    }
+   ],
+   "attested": {
+    "by": 700,
+    "evidence": "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"
+   },
+   "tags": [
+    "karnata"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "jala",
+   "name": "Jala",
+   "aliases": [
+    "Jāla",
+    "gavaksha net",
+    "lattice window"
+   ],
+   "category": "term",
+   "summary": "A perforated stone screen or window. Early Chalukya temples use jalas to light the ambulatory and the hall, and Hardy describes gavaksha nets as a form of jala.",
+   "attestations": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.29"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.253"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.20"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    }
+   ],
+   "attested": {
+    "by": 700,
+    "evidence": "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"
+   },
+   "tags": [
+    "karnata"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "rucaka-pillar",
+   "name": "Rucaka pillar",
+   "aliases": [
+    "Rucaka",
+    "Ruchaka pillar"
+   ],
+   "category": "term",
+   "summary": "A pillar with a heavy single-piece shaft, usually without a base, decorated with darpana medallions. It is typical of early Chalukya halls.",
+   "attestations": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.32"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.20"
+    }
+   ],
+   "attested": {
+    "by": 700,
+    "evidence": "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"
+   },
+   "tags": [
+    "karnata"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "darpana",
+   "name": "Darpana",
+   "aliases": [
+    "Darpaṇa",
+    "mirror medallion"
+   ],
+   "category": "term",
+   "summary": "A mirror-like medallion carved on a pillar shaft, in half, three-quarter or full form, either left plain or filled with figures or motifs.",
+   "attestations": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.32"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.20"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    }
+   ],
+   "attested": {
+    "by": 700,
+    "evidence": "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"
+   },
+   "tags": [
+    "karnata"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "nagasakha",
+   "name": "Nagasakha",
+   "aliases": [
+    "Nāgaśākhā",
+    "naga band"
+   ],
+   "category": "term",
+   "summary": "A band of a doorframe carved with serpents (nagas). It occurs in structural temples but not in the earlier cave architecture.",
+   "attestations": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.20"
+    }
+   ],
+   "attested": {
+    "by": 700,
+    "evidence": "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"
+   },
+   "tags": [
+    "karnata"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "karna",
+   "name": "Karna",
+   "aliases": [
+    "Karṇa",
+    "corner projection"
+   ],
+   "category": "term",
+   "summary": "A corner division of a temple's plan and wall. In a Latina plan the divisions are the bhadra and the karna.",
+   "attestations": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.20"
+    }
+   ],
+   "attested": {
+    "by": 700,
+    "evidence": "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"
+   },
+   "tags": [
+    "karnata"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "upapitha",
+   "name": "Upapitha",
+   "aliases": [
+    "Upapīṭha",
+    "sub-base"
+   ],
+   "category": "term",
+   "summary": "A sub-base beneath the main base of a temple. Hardy's text pairs it with the Dravida base, as the early Chalukya sources do, though his glossary lists it for Nagara temples.",
+   "attestations": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.148"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.20"
+    }
+   ],
+   "attested": {
+    "by": 700,
+    "evidence": "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"
+   },
+   "tags": [
+    "karnata"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
   },
   {
    "id": "kumbha",
@@ -5290,6 +5878,221 @@ window.DATA = {
     "by": 1200,
     "evidence": "Navalakha temple, Sejakpur, 12th century"
    },
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "rekha-deul",
+   "name": "Rekha deul",
+   "aliases": [
+    "Rekha deula"
+   ],
+   "category": "term",
+   "summary": "The Orissan name for the Latina type: a sanctum crowned by a curved tower. The Parasurameshvara at Bhuvaneshvara (c. 650) is an early example, and the type still shaped the great towers of Puri and Konarak in the 12th and 13th centuries.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.118"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.199"
+    }
+   ],
+   "attested": {
+    "by": 650,
+    "evidence": "Parasurameshvara temple, Bhuvaneshvara, c. 650"
+   },
+   "tags": [
+    "orissan"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "pidha-deul",
+   "name": "Pidha deul",
+   "aliases": [
+    "Bhadra deul",
+    "Pidha deula"
+   ],
+   "category": "term",
+   "summary": "The Orissan name for the Phamsana type, a roof of stepped eaves. From the 10th century it replaced the older slab-roofed jagamohana, and it is capped by a massive bell.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.127"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.203"
+    }
+   ],
+   "attested": {
+    "by": 1000,
+    "evidence": "The Orissan Pidha Deul replaced the slab-roofed jagamohana in the 10th century"
+   },
+   "tags": [
+    "orissan"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "jagamohana",
+   "name": "Jagamohana",
+   "aliases": [
+    "Jagamohana"
+   ],
+   "category": "term",
+   "summary": "The Orissan word for the hall (mandapa) in front of the sanctum. At first it had a plain slab roof, later a pidha deul roof.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.127"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.203"
+    }
+   ],
+   "attested": {
+    "by": 1000,
+    "evidence": "The Orissan Pidha Deul replaced the slab-roofed jagamohana in the 10th century"
+   },
+   "tags": [
+    "orissan"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "khakhara",
+   "name": "Khakhara",
+   "aliases": [
+    "Khakara",
+    "Khākarā"
+   ],
+   "category": "term",
+   "summary": "The Orissan name for the Valabhi: a rectangular, barrel-roofed shrine, normally for a goddess. Hardy distinguishes three kinds, the earliest at Baideshvara (early 8th century), a second at the Vaital Deul (c. 750), and a third at Chaurasi (c. 930).",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.200"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.201"
+    }
+   ],
+   "attested": {
+    "by": 750,
+    "evidence": "Vaital Deul, Bhuvaneshvara, c. 750, and the Durga temple, Baideshvara, early 8th century"
+   },
+   "tags": [
+    "orissan"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "ghanta",
+   "name": "Ghanta",
+   "aliases": [
+    "Ghaṇṭā",
+    "bell",
+    "ribbed bell"
+   ],
+   "category": "term",
+   "summary": "The ribbed bell that crowns the roofs of later Nagara halls, including the Orissan pidha deul.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.124"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.127"
+    }
+   ],
+   "attested": {
+    "by": 1000,
+    "evidence": "The Orissan Pidha Deul replaced the slab-roofed jagamohana in the 10th century"
+   },
+   "tags": [
+    "orissan"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "samvarana",
+   "name": "Samvarana",
+   "aliases": [
+    "Saṃvaraṇā"
+   ],
+   "category": "term",
+   "summary": "A composite Phamsana roof for a hall: a stepped pile crowned by a bell, with valabhi projections on its axes and tiny bells on its corners. It steps up to the middle, which suits a porch junction.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.127"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    }
+   ],
+   "attested": {
+    "by": 1200,
+    "evidence": "Navalakha temple, Sejakpur, 12th century, with Samvarana roofs"
+   },
+   "tags": [
+    "orissan"
+   ],
+   "texts": [
+    "temple"
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "ghata-pallava",
+   "name": "Ghata-pallava",
+   "aliases": [
+    "Ghaṭapallava",
+    "sprouting vase"
+   ],
+   "category": "term",
+   "summary": "The 'sprouting vase': a pillar or pilaster form whose capital or base is a vase with foliage. Early examples include a pilaster at the Gupta temple at Deogarh.",
+   "attestations": [
+    {
+     "source": "hardy",
+     "location": "pdf p.253"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.157"
+    }
+   ],
+   "attested": {
+    "by": 500,
+    "evidence": "Gupta-period temple at Deogarh, c. 500, with a ghata-pallava pilaster"
+   },
+   "tags": [
+    "orissan"
+   ],
    "texts": [
     "temple"
    ],
@@ -6932,6 +7735,92 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Introduction, Sanjay's lament (pdf p.33)"
+    }
+   ]
+  },
+  {
+   "from": "bhishm",
+   "type": "abducted",
+   "to": "amba",
+   "source": "mahabharata-menon",
+   "location": "Ambopakhyana Parva, Canto 175 (pdf p.2694)",
+   "confidence": "high",
+   "note": "Carries off the Kasi princesses as brides for Vichitravirya",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Ambopakhyana Parva, Canto 175 (pdf p.2694)"
+    }
+   ]
+  },
+  {
+   "from": "amba",
+   "type": "reborn_as",
+   "to": "shikhandi",
+   "source": "mahabharata-menon",
+   "location": "Ambopakhyana Parva, Canto 195 (pdf p.2743)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Ambopakhyana Parva, Canto 195 (pdf p.2743)"
+    }
+   ]
+  },
+  {
+   "from": "dron",
+   "type": "teacher_of",
+   "to": "eklavya",
+   "source": "mahabharata-menon",
+   "location": "Sambhava Parva, Canto 134 (pdf p.538)",
+   "confidence": "medium",
+   "note": "Eklavya claims him as guru; Dron asks for his thumb as fee",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Sambhava Parva, Canto 134 (pdf p.538)"
+    }
+   ]
+  },
+  {
+   "from": "bhim",
+   "type": "killed",
+   "to": "kichak",
+   "source": "mahabharata-menon",
+   "location": "Kichaka-Vadha Parva, Canto 22 (pdf p.2076)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Kichaka-Vadha Parva, Canto 22 (pdf p.2076)"
+    }
+   ]
+  },
+  {
+   "from": "bhim",
+   "type": "killed",
+   "to": "hidimb",
+   "source": "mahabharata-menon",
+   "location": "Introduction, summary of the Parvas (pdf p.46)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Introduction, summary of the Parvas (pdf p.46)"
+    }
+   ]
+  },
+  {
+   "from": "bhim",
+   "type": "killed",
+   "to": "baka",
+   "source": "mahabharata-menon",
+   "location": "Sambhava Parva, Canto 95 (pdf p.393)",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Sambhava Parva, Canto 95 (pdf p.393)"
     }
    ]
   },
@@ -9894,6 +10783,230 @@ window.DATA = {
      "location": "pdf p.148"
     }
    ]
+  },
+  {
+   "from": "rekha-deul",
+   "type": "equivalent_to",
+   "to": "latina",
+   "source": "hardy",
+   "location": "pdf p.118",
+   "confidence": "high",
+   "note": "Orissan name for the Latina",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.118"
+    }
+   ]
+  },
+  {
+   "from": "pidha-deul",
+   "type": "equivalent_to",
+   "to": "phamsana",
+   "source": "hardy",
+   "location": "pdf p.127",
+   "confidence": "high",
+   "note": "Orissan name for the Phamsana",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.127"
+    }
+   ]
+  },
+  {
+   "from": "jagamohana",
+   "type": "equivalent_to",
+   "to": "mandapa",
+   "source": "hardy",
+   "location": "pdf p.203",
+   "confidence": "high",
+   "note": "Orissan name for the hall",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.203"
+    }
+   ]
+  },
+  {
+   "from": "khakhara",
+   "type": "equivalent_to",
+   "to": "valabhi",
+   "source": "hardy",
+   "location": "pdf p.200",
+   "confidence": "high",
+   "note": "Orissan name for the Valabhi",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.200"
+    }
+   ]
+  },
+  {
+   "from": "ghanta",
+   "type": "used_in",
+   "to": "pidha-deul",
+   "source": "hardy",
+   "location": "pdf p.127",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.127"
+    }
+   ]
+  },
+  {
+   "from": "samvarana",
+   "type": "type_of",
+   "to": "phamsana",
+   "source": "hardy",
+   "location": "pdf p.149",
+   "confidence": "high",
+   "note": "A composite Phamsana roof",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.149"
+    },
+    {
+     "source": "hardy",
+     "location": "pdf p.127"
+    }
+   ]
+  },
+  {
+   "from": "ghata-pallava",
+   "type": "type_of",
+   "to": "stambha",
+   "source": "hardy",
+   "location": "pdf p.157",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.157"
+    }
+   ]
+  },
+  {
+   "from": "kandhara",
+   "type": "part_of",
+   "to": "adhishthana",
+   "source": "eita-south",
+   "location": "pdf p.26",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    }
+   ]
+  },
+  {
+   "from": "kapotabandha",
+   "type": "type_of",
+   "to": "adhishthana",
+   "source": "eita-south",
+   "location": "pdf p.29",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.29"
+    }
+   ]
+  },
+  {
+   "from": "darpana",
+   "type": "part_of",
+   "to": "rucaka-pillar",
+   "source": "eita-south",
+   "location": "pdf p.32",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.32"
+    }
+   ]
+  },
+  {
+   "from": "rucaka-pillar",
+   "type": "type_of",
+   "to": "stambha",
+   "source": "eita-south",
+   "location": "pdf p.26",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    },
+    {
+     "source": "eita-south",
+     "location": "pdf p.32"
+    }
+   ]
+  },
+  {
+   "from": "karna",
+   "type": "used_in",
+   "to": "latina",
+   "source": "eita-south",
+   "location": "pdf p.26",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.26"
+    }
+   ]
+  },
+  {
+   "from": "upapitha",
+   "type": "equivalent_to",
+   "to": "pitha",
+   "source": "hardy",
+   "location": "pdf p.248 (glossary)",
+   "confidence": "high",
+   "note": "Hardy's glossary lists both for Nagara; the text and the early Chalukya sources tie upapitha to the Dravida base",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.248 (glossary)"
+    }
+   ]
+  },
+  {
+   "from": "karnata-dravida",
+   "type": "type_of",
+   "to": "dravida",
+   "source": "hardy",
+   "location": "pdf p.74",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "hardy",
+     "location": "pdf p.74"
+    }
+   ]
+  },
+  {
+   "from": "makara-torana",
+   "type": "part_of",
+   "to": "devakostha",
+   "source": "eita-south",
+   "location": "pdf p.29",
+   "confidence": "high",
+   "checked_in": [
+    {
+     "source": "eita-south",
+     "location": "pdf p.29"
+    }
+   ]
   }
  ],
  "stories": [
@@ -10196,6 +11309,204 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Introduction, summary of the Parvas (pdf p.54)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "krishna-peace-mission",
+   "title": "Krishna's peace mission",
+   "kanda": "Udyoga Parva",
+   "summary": "Before the war Krishna goes to the Kauravas as peacemaker and asks that half the kingdom be given to Yudhishthir. He fails. Karn and Duryodhan plan to take him prisoner, but he shows his universal form. As he leaves Hastinapur, Kunti stands sorrowing by his chariot and he comforts her.",
+   "characters": [
+    "krishna",
+    "yudhishthir",
+    "duryodhan",
+    "karn",
+    "kunti"
+   ],
+   "source": "mahabharata-menon",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Introduction, Sanjay's lament (pdf p.33)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Senodyoga Parva, Canto 1 (pdf p.2211)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "arjun-doubt-gita",
+   "title": "Arjun's doubt and the Gita",
+   "kanda": "Bhishma Parva",
+   "summary": "On the field Arjun is struck by pity and doubt and is ready to put down his bow. Krishna answers by revealing the whole universe within himself, and Arjun fights on. The Bhagavad Gita is this conversation between Krishna and Arjun.",
+   "characters": [
+    "arjun",
+    "krishna",
+    "sanjay"
+   ],
+   "source": "mahabharata-menon",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Introduction, Sanjay's lament (pdf p.33)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "eklavya-thumb",
+   "title": "Eklavya and Dron's fee",
+   "kanda": "Adi Parva",
+   "summary": "The Nishada youth Eklavya comes to Dron, bows to his feet and says he is his disciple. Dron tells him that a true disciple must pay a teaching fee and asks him for his thumb.",
+   "characters": [
+    "eklavya",
+    "dron"
+   ],
+   "source": "mahabharata-menon",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Sambhava Parva, Canto 134 (pdf p.538)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "kichak-vadh",
+   "title": "The death of Kichak",
+   "kanda": "Virat Parva",
+   "summary": "In the year of hiding at King Virat's court, Draupadi is outraged by Kichak, the commander of the army, while Yudhishthir and Bhim watch helplessly. Draupadi urges Bhim to deal with him quietly, so that the Pandavas are not discovered. Bhim goes in her place to the meeting-place at night and kills Kichak.",
+   "characters": [
+    "kichak",
+    "draupadi",
+    "bhim",
+    "yudhishthir"
+   ],
+   "source": "mahabharata-menon",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Kichaka-Vadha Parva, Canto 16 (pdf p.2060)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Kichaka-Vadha Parva, Canto 22 (pdf p.2076)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "amba-shikhandi",
+   "title": "Amba, Bhishm and Shikhandi",
+   "kanda": "Udyoga Parva",
+   "summary": "Bhishm carries off the princesses of Kasi as brides for his half-brother Vichitravirya. Amba, the eldest, says she has already given her heart to the Salva king. She is later reborn as Shikhandi, the child of Drupad, and Bhishm, who has vowed never to fight a woman, says he will not raise a weapon against Shikhandi.",
+   "characters": [
+    "amba",
+    "bhishm",
+    "vichitravirya",
+    "shikhandi",
+    "drupad"
+   ],
+   "source": "mahabharata-menon",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Ambopakhyana Parva, Canto 175 (pdf p.2694)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Ambopakhyana Parva, Canto 195 (pdf p.2743)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "lac-house",
+   "title": "The house of lac",
+   "kanda": "Adi Parva",
+   "summary": "Warned by Vidur, Kunti and her sons go to Varanavrata, where Duryodhan's agent Purochan has built a palace of lac. They live on their guard for a year while Vidur sends a tunneller, and they escape through a tunnel as the house is set alight, leaving another family in it to burn.",
+   "characters": [
+    "kunti",
+    "vidur",
+    "duryodhan",
+    "yudhishthir",
+    "bhim",
+    "arjun",
+    "nakul",
+    "sahdev"
+   ],
+   "source": "mahabharata-menon",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Adivamsavatarana Parva, Canto 61 (pdf p.242)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Sambhava Parva, Canto 95 (pdf p.393)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Introduction, summary of the Parvas (pdf p.46)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "hidimb-baka",
+   "title": "Hidimb, Hidimbi and Baka",
+   "kanda": "Adi Parva",
+   "summary": "In the forest after their escape, the Pandavas meet the rakshasi Hidimbi. Bhim kills her brother Hidimb, and their son is Ghatotkach. Vyasa sends the Pandavas to live at Ekachakra, where Bhim kills the rakshasa Baka. They then go to Panchal and win Draupadi.",
+   "characters": [
+    "bhim",
+    "hidimbi",
+    "hidimb",
+    "ghatotkach",
+    "baka",
+    "vyas",
+    "draupadi"
+   ],
+   "source": "mahabharata-menon",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Sambhava Parva, Canto 95 (pdf p.393)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Introduction, summary of the Parvas (pdf p.46)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Adivamsavatarana Parva, Canto 63 (pdf p.257)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "ghosh-yatra",
+   "title": "Duryodhan's cattle expedition",
+   "kanda": "Vana Parva",
+   "summary": "Duryodhan goes with his brothers to view the cattle camps and flaunt his fortune before the exiled Pandavas. The Gandharva king Chitrasen seizes him in battle, and Dushasan is also captured. Arjun rescues Duryodhan, a humiliation he cannot forget.",
+   "characters": [
+    "duryodhan",
+    "dushasan",
+    "arjun",
+    "yudhishthir"
+   ],
+   "source": "mahabharata-menon",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Ghosha Yatra Parva, Canto 240 (pdf p.1814)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Introduction, summary of the Parvas (pdf p.50)"
     }
    ],
    "status": "reviewed"
@@ -10750,6 +12061,268 @@ window.DATA = {
     {
      "source": "mahabharata-menon",
      "location": "Tirtha-yatra Parva, Cantos 145-148 (pdf p.1513-1522)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "hanuman-meets-ram",
+   "title": "Hanuman meets Ram and Lakshman",
+   "kanda": "Kishkindha",
+   "summary": "Watching from Mount Rishyamuka, Sugriv fears two armed strangers and sends Hanuman to learn who they are. Hanuman gives up his monkey shape, disguises himself as a wandering ascetic and greets the brothers with such courtesy that they trust him. He then takes them to Sugriv, and the friendship that will find Sita begins.",
+   "characters": [
+    "hanuman",
+    "ram",
+    "lakshman",
+    "sugriv"
+   ],
+   "source": "valmiki-dutt",
+   "checked_in": [
+    {
+     "source": "valmiki-dutt",
+     "location": "Kishkindha Kanda, Section II (Dutt)"
+    },
+    {
+     "source": "valmiki-dutt",
+     "location": "Kishkindha Kanda, Section III (Dutt)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Ramopakhyana Parva, Canto 278 (pdf p.1912)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "kabandh-shabari",
+   "title": "Kabandh and Shabari",
+   "kanda": "Aranya",
+   "summary": "Deep in the forest a headless, long-armed rakshasa seizes Lakshman. Ram and Lakshman cut off his arms, and the creature, freed from a curse, tells them to go to Sugriv. On the way they reach Lake Pampa and the hermitage of the aged ascetic Shabari, who receives them and afterwards goes to heaven.",
+   "characters": [
+    "kabandh",
+    "ram",
+    "lakshman",
+    "shabari",
+    "sugriv"
+   ],
+   "source": "valmiki-dutt",
+   "checked_in": [
+    {
+     "source": "valmiki-dutt",
+     "location": "Aranya Kanda, Section LXIX (Dutt)"
+    },
+    {
+     "source": "valmiki-dutt",
+     "location": "Aranya Kanda, Section LXX (Dutt)"
+    },
+    {
+     "source": "valmiki-dutt",
+     "location": "Aranya Kanda, Section LXXIV (Dutt)"
+    },
+    {
+     "source": "valmiki-dutt",
+     "location": "Aranya Kanda, Section LXXV (Dutt)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Ramopakhyana Parva, Canto 277 (pdf p.1910)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "shurpanakha-insult",
+   "title": "Shurpanakha and the fall of Janasthan",
+   "kanda": "Aranya",
+   "summary": "Shurpanakha's pursuit of Ram ends with Lakshman disfiguring her. Through her the rakshasas of Janasthan, led by Khar and Dushan, are drawn into battle, and Ram destroys them. She flies to Lanka and shows her brother Ravan what has been done to her, and he decides to take revenge through Sita.",
+   "characters": [
+    "shurpanakha",
+    "ram",
+    "lakshman",
+    "khar",
+    "ravan"
+   ],
+   "source": "mahabharata-menon",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Ramopakhyana Parva, Canto 272 (pdf p.1903)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Ramopakhyana Parva, Canto 272 (pdf p.1904)"
+    },
+    {
+     "source": "valmiki-dutt",
+     "location": "Aranya Kanda, Section XIX (Dutt)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "jatayu-last-fight",
+   "title": "Jatayu's last fight",
+   "kanda": "Aranya",
+   "summary": "Seeing Sita in Ravan's grasp, the vulture king Jatayu, a friend of Dashrath, tears at him with beak and talons. Ravan cuts off his wings and flies on. Ram and Lakshman find the dying bird, who tells them what happened and which way Ravan went. Ram performs his funeral rites and the brothers turn south.",
+   "characters": [
+    "jatayu",
+    "ravan",
+    "sita",
+    "ram",
+    "lakshman",
+    "dashrath"
+   ],
+   "source": "mahabharata-menon",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Ramopakhyana Parva, Canto 277 (pdf p.1908)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Ramopakhyana Parva, Canto 277 (pdf p.1909)"
+    },
+    {
+     "source": "valmiki-dutt",
+     "location": "Aranya Kanda, Section XIV (Dutt)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "ravan-boons",
+   "title": "Ravan's penance and boons",
+   "kanda": "Uttara and Ramopakhyana",
+   "summary": "Ravan, Kumbhkaran and Vibhishan perform severe austerities. Brahma grants Ravan safety from every being except man, Kumbhkaran a long sleep, and Vibhishan steadiness in dharma. Ravan then defeats his half-brother Kuber, takes Lanka and the Pushpak chariot, and is cursed by Kuber.",
+   "characters": [
+    "ravan",
+    "kumbhkaran",
+    "vibhishan",
+    "brahma",
+    "kuber"
+   ],
+   "source": "mahabharata-menon",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Ramopakhyana Parva, Canto 273 (pdf p.1896)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Ramopakhyana Parva, Canto 273 (pdf p.1897)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Ramopakhyana Parva, Canto 274 (pdf p.1898)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "kumbhkaran-wakes",
+   "title": "Kumbhkaran is woken",
+   "kanda": "Yuddha",
+   "summary": "After Prahasta falls, Ravan has his giant brother Kumbhkaran woken from his long sleep with loud instruments and sends him out to fight. Kumbhkaran is killed in the battle, by Lakshman in the Mahabharat version and by Ram in Valmiki.",
+   "characters": [
+    "ravan",
+    "kumbhkaran",
+    "lakshman",
+    "ram"
+   ],
+   "source": "mahabharata-menon",
+   "checked_in": [
+    {
+     "source": "valmiki-dutt",
+     "location": "Yuddha Kanda, Section LX (Dutt)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Ramopakhyana Parva, Canto 284 (pdf p.1933)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Ramopakhyana Parva, Canto 285 (pdf p.1935)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "indrajit-binds",
+   "title": "Indrajit binds Ram and Lakshman",
+   "kanda": "Yuddha",
+   "summary": "Ravan's son Indrajit becomes invisible and showers Ram and Lakshman with arrows until they fall, bound in a net of weapons. Vibhishan revives them, and Kuber's gift of water lets them see the unseen. Lakshman later kills Indrajit.",
+   "characters": [
+    "indrajit",
+    "ravan",
+    "ram",
+    "lakshman",
+    "vibhishan",
+    "sugriv",
+    "kuber"
+   ],
+   "source": "mahabharata-menon",
+   "checked_in": [
+    {
+     "source": "valmiki-dutt",
+     "location": "Yuddha Kanda, Section XLV (Dutt)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Ramopakhyana Parva, Canto 286 (pdf p.1937)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Ramopakhyana Parva, Canto 287 (pdf p.1938)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Ramopakhyana Parva, Canto 287 (pdf p.1939)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "trijata-dream",
+   "title": "Trijata's dream",
+   "kanda": "Ramopakhyana",
+   "summary": "Among the rakshasis who guard Sita in Lanka, Trijata is kind to her. She tells Sita a dream in which Ravan is shaved and dancing on a chariot of donkeys while Vibhishan wears a white parasol, and she reads it as the fall of Ravan and Ram's victory.",
+   "characters": [
+    "trijata",
+    "sita",
+    "ravan",
+    "vibhishan",
+    "ram"
+   ],
+   "source": "mahabharata-menon",
+   "checked_in": [
+    {
+     "source": "mahabharata-menon",
+     "location": "Ramopakhyana Parva, Canto 278 (pdf p.1915)"
+    },
+    {
+     "source": "mahabharata-menon",
+     "location": "Ramopakhyana Parva, Canto 278 (pdf p.1916)"
+    }
+   ],
+   "status": "reviewed"
+  },
+  {
+   "id": "sita-exile",
+   "title": "Sita's banishment and return to the earth",
+   "kanda": "Uttara",
+   "summary": "Out of deference to public opinion, Ram banishes Sita while she is with child. Valmiki takes her in, and she bears the twins Lav and Kush, whom he raises and educates. When Ram's sacrificial horse is stopped by the boys, a battle follows, and Ram acknowledges them as his sons. Sita passes into the earth, her mother, and Ram hands the kingdom to his sons before he leaves the world.",
+   "characters": [
+    "sita",
+    "ram",
+    "valmiki",
+    "lav",
+    "kush"
+   ],
+   "source": "rao-iconography",
+   "checked_in": [
+    {
+     "source": "rao-iconography",
+     "location": "Dasavatara chapter (pdf p.373)"
     }
    ],
    "status": "reviewed"

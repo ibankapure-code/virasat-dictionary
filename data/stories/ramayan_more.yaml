@@ -1,0 +1,82 @@
+# More Ramayan episodes. Each is checked in the cited text; summaries are in our own words.
+
+- id: hanuman-meets-ram
+  title: "Hanuman meets Ram and Lakshman"
+  kanda: "Kishkindha"
+  summary: "Watching from Mount Rishyamuka, Sugriv fears two armed strangers and sends Hanuman to learn who they are. Hanuman gives up his monkey shape, disguises himself as a wandering ascetic and greets the brothers with such courtesy that they trust him. He then takes them to Sugriv, and the friendship that will find Sita begins."
+  characters: [hanuman, ram, lakshman, sugriv]
+  source: valmiki-dutt
+  checked_in: [{source: valmiki-dutt, location: "Kishkindha Kanda, Section II (Dutt)"}, {source: valmiki-dutt, location: "Kishkindha Kanda, Section III (Dutt)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1912)"}]
+  status: reviewed
+
+- id: kabandh-shabari
+  title: "Kabandh and Shabari"
+  kanda: "Aranya"
+  summary: "Deep in the forest a headless, long-armed rakshasa seizes Lakshman. Ram and Lakshman cut off his arms, and the creature, freed from a curse, tells them to go to Sugriv. On the way they reach Lake Pampa and the hermitage of the aged ascetic Shabari, who receives them and afterwards goes to heaven."
+  characters: [kabandh, ram, lakshman, shabari, sugriv]
+  source: valmiki-dutt
+  checked_in: [{source: valmiki-dutt, location: "Aranya Kanda, Section LXIX (Dutt)"}, {source: valmiki-dutt, location: "Aranya Kanda, Section LXX (Dutt)"}, {source: valmiki-dutt, location: "Aranya Kanda, Section LXXIV (Dutt)"}, {source: valmiki-dutt, location: "Aranya Kanda, Section LXXV (Dutt)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 277 (pdf p.1910)"}]
+  status: reviewed
+
+- id: shurpanakha-insult
+  title: "Shurpanakha and the fall of Janasthan"
+  kanda: "Aranya"
+  summary: "Shurpanakha's pursuit of Ram ends with Lakshman disfiguring her. Through her the rakshasas of Janasthan, led by Khar and Dushan, are drawn into battle, and Ram destroys them. She flies to Lanka and shows her brother Ravan what has been done to her, and he decides to take revenge through Sita."
+  characters: [shurpanakha, ram, lakshman, khar, ravan]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1903)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 272 (pdf p.1904)"}, {source: valmiki-dutt, location: "Aranya Kanda, Section XIX (Dutt)"}]
+  status: reviewed
+
+- id: jatayu-last-fight
+  title: "Jatayu's last fight"
+  kanda: "Aranya"
+  summary: "Seeing Sita in Ravan's grasp, the vulture king Jatayu, a friend of Dashrath, tears at him with beak and talons. Ravan cuts off his wings and flies on. Ram and Lakshman find the dying bird, who tells them what happened and which way Ravan went. Ram performs his funeral rites and the brothers turn south."
+  characters: [jatayu, ravan, sita, ram, lakshman, dashrath]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 277 (pdf p.1908)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 277 (pdf p.1909)"}, {source: valmiki-dutt, location: "Aranya Kanda, Section XIV (Dutt)"}]
+  status: reviewed
+
+- id: ravan-boons
+  title: "Ravan's penance and boons"
+  kanda: "Uttara and Ramopakhyana"
+  summary: "Ravan, Kumbhkaran and Vibhishan perform severe austerities. Brahma grants Ravan safety from every being except man, Kumbhkaran a long sleep, and Vibhishan steadiness in dharma. Ravan then defeats his half-brother Kuber, takes Lanka and the Pushpak chariot, and is cursed by Kuber."
+  characters: [ravan, kumbhkaran, vibhishan, brahma, kuber]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1896)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 273 (pdf p.1897)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 274 (pdf p.1898)"}]
+  status: reviewed
+
+- id: kumbhkaran-wakes
+  title: "Kumbhkaran is woken"
+  kanda: "Yuddha"
+  summary: "After Prahasta falls, Ravan has his giant brother Kumbhkaran woken from his long sleep with loud instruments and sends him out to fight. Kumbhkaran is killed in the battle, by Lakshman in the Mahabharat version and by Ram in Valmiki."
+  characters: [ravan, kumbhkaran, lakshman, ram]
+  source: mahabharata-menon
+  checked_in: [{source: valmiki-dutt, location: "Yuddha Kanda, Section LX (Dutt)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 284 (pdf p.1933)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 285 (pdf p.1935)"}]
+  status: reviewed
+
+- id: indrajit-binds
+  title: "Indrajit binds Ram and Lakshman"
+  kanda: "Yuddha"
+  summary: "Ravan's son Indrajit becomes invisible and showers Ram and Lakshman with arrows until they fall, bound in a net of weapons. Vibhishan revives them, and Kuber's gift of water lets them see the unseen. Lakshman later kills Indrajit."
+  characters: [indrajit, ravan, ram, lakshman, vibhishan, sugriv, kuber]
+  source: mahabharata-menon
+  checked_in: [{source: valmiki-dutt, location: "Yuddha Kanda, Section XLV (Dutt)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 286 (pdf p.1937)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 287 (pdf p.1938)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 287 (pdf p.1939)"}]
+  status: reviewed
+
+- id: trijata-dream
+  title: "Trijata's dream"
+  kanda: "Ramopakhyana"
+  summary: "Among the rakshasis who guard Sita in Lanka, Trijata is kind to her. She tells Sita a dream in which Ravan is shaved and dancing on a chariot of donkeys while Vibhishan wears a white parasol, and she reads it as the fall of Ravan and Ram's victory."
+  characters: [trijata, sita, ravan, vibhishan, ram]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1915)"}, {source: mahabharata-menon, location: "Ramopakhyana Parva, Canto 278 (pdf p.1916)"}]
+  status: reviewed
+
+- id: sita-exile
+  title: "Sita's banishment and return to the earth"
+  kanda: "Uttara"
+  summary: "Out of deference to public opinion, Ram banishes Sita while she is with child. Valmiki takes her in, and she bears the twins Lav and Kush, whom he raises and educates. When Ram's sacrificial horse is stopped by the boys, a battle follows, and Ram acknowledges them as his sons. Sita passes into the earth, her mother, and Ram hands the kingdom to his sons before he leaves the world."
+  characters: [sita, ram, valmiki, lav, kush]
+  source: rao-iconography
+  checked_in: [{source: rao-iconography, location: "Dasavatara chapter (pdf p.373)"}]
+  status: reviewed

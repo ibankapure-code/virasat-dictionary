@@ -41,6 +41,7 @@ relation_types:
   rules:       {label: "rules",       inverse: "ruled by"}
   cursed:      {label: "cursed",      inverse: "cursed by"}
   abducted:    {label: "abducted",    inverse: "abducted by"}
+  reborn_as:   {label: "reborn as",   inverse: "reborn from"}
   part_of:     {label: "part of",     inverse: "has part"}
   type_of:     {label: "a kind of",   inverse: "has kind"}
   used_in:     {label: "used in",     inverse: "uses"}

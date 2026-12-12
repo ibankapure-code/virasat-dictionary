@@ -1,0 +1,17 @@
+# Relationships for the Orissan and Karnata terms. Each is checked in the cited book.
+
+- {from: rekha-deul, type: equivalent_to, to: latina, source: hardy, location: "pdf p.118", confidence: high, note: "Orissan name for the Latina", checked_in: [{source: hardy, location: "pdf p.118"}]}
+- {from: pidha-deul, type: equivalent_to, to: phamsana, source: hardy, location: "pdf p.127", confidence: high, note: "Orissan name for the Phamsana", checked_in: [{source: hardy, location: "pdf p.127"}]}
+- {from: jagamohana, type: equivalent_to, to: mandapa, source: hardy, location: "pdf p.203", confidence: high, note: "Orissan name for the hall", checked_in: [{source: hardy, location: "pdf p.203"}]}
+- {from: khakhara, type: equivalent_to, to: valabhi, source: hardy, location: "pdf p.200", confidence: high, note: "Orissan name for the Valabhi", checked_in: [{source: hardy, location: "pdf p.200"}]}
+- {from: ghanta, type: used_in, to: pidha-deul, source: hardy, location: "pdf p.127", confidence: high, checked_in: [{source: hardy, location: "pdf p.127"}]}
+- {from: samvarana, type: type_of, to: phamsana, source: hardy, location: "pdf p.149", confidence: high, note: "A composite Phamsana roof", checked_in: [{source: hardy, location: "pdf p.149"}, {source: hardy, location: "pdf p.127"}]}
+- {from: ghata-pallava, type: type_of, to: stambha, source: hardy, location: "pdf p.157", confidence: high, checked_in: [{source: hardy, location: "pdf p.157"}]}
+- {from: kandhara, type: part_of, to: adhishthana, source: eita-south, location: "pdf p.26", confidence: high, checked_in: [{source: eita-south, location: "pdf p.26"}]}
+- {from: kapotabandha, type: type_of, to: adhishthana, source: eita-south, location: "pdf p.29", confidence: high, checked_in: [{source: eita-south, location: "pdf p.29"}]}
+- {from: darpana, type: part_of, to: rucaka-pillar, source: eita-south, location: "pdf p.32", confidence: high, checked_in: [{source: eita-south, location: "pdf p.32"}]}
+- {from: rucaka-pillar, type: type_of, to: stambha, source: eita-south, location: "pdf p.26", confidence: high, checked_in: [{source: eita-south, location: "pdf p.26"}, {source: eita-south, location: "pdf p.32"}]}
+- {from: karna, type: used_in, to: latina, source: eita-south, location: "pdf p.26", confidence: high, checked_in: [{source: eita-south, location: "pdf p.26"}]}
+- {from: upapitha, type: equivalent_to, to: pitha, source: hardy, location: "pdf p.248 (glossary)", confidence: high, note: "Hardy's glossary lists both for Nagara; the text and the early Chalukya sources tie upapitha to the Dravida base", checked_in: [{source: hardy, location: "pdf p.248 (glossary)"}]}
+- {from: karnata-dravida, type: type_of, to: dravida, source: hardy, location: "pdf p.74", confidence: high, checked_in: [{source: hardy, location: "pdf p.74"}]}
+- {from: makara-torana, type: part_of, to: devakostha, source: eita-south, location: "pdf p.29", confidence: high, checked_in: [{source: eita-south, location: "pdf p.29"}]}

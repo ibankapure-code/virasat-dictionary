@@ -1,0 +1,8 @@
+# Relationships for the additional Mahabharat characters.
+
+- {from: bhishm, type: abducted, to: amba, source: mahabharata-menon, location: "Ambopakhyana Parva, Canto 175 (pdf p.2694)", confidence: high, note: "Carries off the Kasi princesses as brides for Vichitravirya", checked_in: [{source: mahabharata-menon, location: "Ambopakhyana Parva, Canto 175 (pdf p.2694)"}]}
+- {from: amba, type: reborn_as, to: shikhandi, source: mahabharata-menon, location: "Ambopakhyana Parva, Canto 195 (pdf p.2743)", confidence: high, checked_in: [{source: mahabharata-menon, location: "Ambopakhyana Parva, Canto 195 (pdf p.2743)"}]}
+- {from: dron, type: teacher_of, to: eklavya, source: mahabharata-menon, location: "Sambhava Parva, Canto 134 (pdf p.538)", confidence: medium, note: "Eklavya claims him as guru; Dron asks for his thumb as fee", checked_in: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 134 (pdf p.538)"}]}
+- {from: bhim, type: killed, to: kichak, source: mahabharata-menon, location: "Kichaka-Vadha Parva, Canto 22 (pdf p.2076)", confidence: high, checked_in: [{source: mahabharata-menon, location: "Kichaka-Vadha Parva, Canto 22 (pdf p.2076)"}]}
+- {from: bhim, type: killed, to: hidimb, source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.46)", confidence: high, checked_in: [{source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.46)"}]}
+- {from: bhim, type: killed, to: baka, source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.393)", confidence: high, checked_in: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.393)"}]}

@@ -3,6 +3,18 @@
 Verification means: checked against the text of a book we hold or a public-domain translation we downloaded. Page and section references are given in each entry.
 It does **not** mean checked against the Sanskrit original. Translations follow one recension each and can differ from other editions.
 
+## Round 7: Orissan and Karnata terms, and 17 more stories (2026-12-12)
+
+**Orissan terms (7):** rekha deul, pidha deul, jagamohana, khakhara, ghanta, samvarana, ghata-pallava. Source: Hardy, with dated examples (Parasurameshvara c. 650, Vaital Deul c. 750, Mukteshvara c. 960, Varahi at Chaurasi c. 930). These are Orissan names for forms already in the dictionary under their Nagara names; each is linked to its counterpart.
+
+**Karnata terms (14):** Karnata Dravida, kunda, kandhara, kapotabandha, kapotapalika, alpanasi, makara-torana, devakostha, jala, rucaka pillar, darpana, nagasakha, karna and upapitha. Source: the *Encyclopaedia of Indian Temple Architecture* chapter on the early Chalukya (Karnata) style, c. AD 550-700, plus Hardy.
+
+**Limits:** the Karnata set covers only the early Chalukya phase (6th-8th century). Terms of the Rashtrakuta and Hoysala periods (for example stellate plans and the Hoysala mouldings) are still to come. The Orissan set rests on Hardy alone. Hardy's glossary lists *upapitha* for Nagara temples while his text and the Chalukya sources tie it to the Dravida base; the entry records both.
+
+**Stories (17):** Hanuman meets Ram; Kabandh and Shabari; Shurpanakha and the fall of Janasthan; Jatayu's last fight; Ravan's boons; Kumbhkaran woken; Indrajit binds Ram and Lakshman; Trijata's dream; Sita's banishment; Krishna's peace mission; Arjun's doubt and the Gita; Eklavya and Dron's fee; the death of Kichak; Amba, Bhishm and Shikhandi; the house of lac; Hidimb and Baka; Duryodhan's cattle expedition. Each cites the parva, canto and page (Menon), the kanda and section (Dutt), or Rao, and each is written in our own words. Five new characters were added for them: Amba, Eklavya, Kichak, Hidimb and Baka.
+
+**Not covered:** well-known episodes such as the dice game and the disrobing of Draupadi, Karn giving up his armour, and Savitri and Satyavan were left out because the searches of the local books did not confirm them clearly enough. They will be added when they can be checked.
+
 ## Round 6: temple-architecture terms (2026-12-12)
 
 **Added:** 66 terms and 74 relationships (49 terms in part 1, then 17 wall and base moulding terms in part 2: kumbha, kapotali, khura, varandika, chippika, vedika, jangha, chhadya, bhadra and others, from Hardy's pages 148-149 with the Deogarh, Amrol, Sinnar and Sejakpur examples): the three styles (Nagara, Dravida, Vesara), the five Nagara modes (Latina, Shekhari, Bhumija, Phamsana, Valabhi), plan elements (garbhagriha, antarala, the mandapas, ambulatory, platform, enclosure, gateways), towers and their parts (shikhara, amalaka, bhumi, lata and others), Dravida pavilions (vimana, tala, hara, kuta, shala, panjara), and bases and mouldings.

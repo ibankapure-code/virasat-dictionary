@@ -102,7 +102,7 @@
 
 - id: mukhamandapa
   name: Mukhamandapa
-  aliases: ["Mukhamaṇḍapa", porch, "face hall"]
+  aliases: ["Mukhamaṇḍapa", porch, "face hall", mukhacatuski]
   category: term
   summary: "The entrance porch of a temple; the name means 'face hall'."
   attestations: [{source: hardy, location: "pdf p.248 (glossary)"}, {source: eita-south, location: "pdf p.26"}]
@@ -426,7 +426,7 @@
 
 - id: pitha
   name: Pitha
-  aliases: ["Pīṭha", upapitha, pedestal]
+  aliases: ["Pīṭha", pedestal]
   category: term
   summary: "A raised pedestal beneath a Nagara temple, also called an upapitha."
   attestations: [{source: hardy, location: "pdf p.248 (glossary)"}, {source: hardy, location: "pdf p.206"}]

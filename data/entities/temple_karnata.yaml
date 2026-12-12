@@ -1,0 +1,155 @@
+# Temple architecture terms, part 4: Karnata (early Chalukya) forms. Source: Encyclopaedia of Indian Temple Architecture, Karnata style c. AD 550-700, and Hardy.
+
+- id: karnata-dravida
+  name: "Karnata Dravida"
+  aliases: ["Karnāṭa Drāviḍa"]
+  category: term
+  summary: "The regional tradition of Dravida temple building in Karnataka, which Hardy follows from the 7th to the 13th century through its Chalukya, Rashtrakuta and Hoysala phases."
+  attestations: [{source: hardy, location: "pdf p.74"}, {source: hardy, location: "pdf p.249"}, {source: hardy, location: "pdf p.9"}, {source: hardy, location: "pdf p.18"}]
+  attested: {by: 730, evidence: "Bhutanatha temple, Badami, c. 730"}
+  tags: [karnata]
+  texts: [temple]
+  status: reviewed
+
+- id: kunda
+  name: Kunda
+  aliases: ["Kuṇḍa", "temple tank"]
+  category: term
+  summary: "A small reservoir with steps for ritual bathing. Chalukya sites have a few surviving examples."
+  attestations: [{source: eita-south, location: "pdf p.26"}, {source: eita-south, location: "pdf p.20"}]
+  attested: {by: 700, evidence: "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"}
+  tags: [karnata]
+  texts: [temple]
+  status: reviewed
+
+- id: kandhara
+  name: Kandhara
+  aliases: ["Kandharā", neck]
+  category: term
+  summary: "The tall recess in the early Chalukya base (adhishthana), often filled with panels of ganas, narrative scenes and fantastic animals."
+  attestations: [{source: eita-south, location: "pdf p.26"}, {source: eita-south, location: "pdf p.20"}]
+  attested: {by: 700, evidence: "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"}
+  tags: [karnata]
+  texts: [temple]
+  status: reviewed
+
+- id: kapotabandha
+  name: Kapotabandha
+  aliases: [Kapotabandha]
+  category: term
+  summary: "A kind of adhishthana base made of a sequence of mouldings capped by a kapota. A variety of it is common in early Chalukya temples."
+  attestations: [{source: eita-south, location: "pdf p.29"}, {source: eita-south, location: "pdf p.20"}, {source: eita-south, location: "pdf p.26"}]
+  attested: {by: 700, evidence: "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"}
+  tags: [karnata]
+  texts: [temple]
+  status: reviewed
+
+- id: kapotapalika
+  name: Kapotapalika
+  aliases: ["Kapotapālikā", kapotapali]
+  category: term
+  summary: "A northern-type eave moulding. In the early Chalukya base it often tops the kandhara recess, in place of the southern kapota."
+  attestations: [{source: eita-south, location: "pdf p.26"}, {source: eita-south, location: "pdf p.20"}]
+  attested: {by: 700, evidence: "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"}
+  tags: [karnata]
+  texts: [temple]
+  status: reviewed
+
+- id: alpanasi
+  name: Alpanasi
+  aliases: ["Alpanāsī", "small gable ornament"]
+  category: term
+  summary: "A small gable-like ornament on an eave moulding, in early Chalukya work most often with gandharva or kinnari heads in its hollow."
+  attestations: [{source: eita-south, location: "pdf p.26"}, {source: eita-south, location: "pdf p.20"}]
+  attested: {by: 700, evidence: "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"}
+  tags: [karnata]
+  texts: [temple]
+  status: reviewed
+
+- id: makara-torana
+  name: Makara-torana
+  aliases: ["Makaratoraṇa"]
+  category: term
+  summary: "An arch ornament formed of makara (sea-monster) heads, used to crown niches and devakosthas in early Chalukya temples."
+  attestations: [{source: eita-south, location: "pdf p.29"}, {source: eita-south, location: "pdf p.20"}, {source: eita-south, location: "pdf p.26"}]
+  attested: {by: 700, evidence: "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"}
+  tags: [karnata]
+  texts: [temple]
+  status: reviewed
+
+- id: devakostha
+  name: Devakostha
+  aliases: ["Devakoṣṭha", devakoshta, niche]
+  category: term
+  summary: "A recess in a temple wall that holds the sculpture of a deity."
+  attestations: [{source: eita-south, location: "pdf p.29"}, {source: eita-south, location: "pdf p.20"}, {source: eita-south, location: "pdf p.26"}]
+  attested: {by: 700, evidence: "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"}
+  tags: [karnata]
+  texts: [temple]
+  status: reviewed
+
+- id: jala
+  name: Jala
+  aliases: ["Jāla", "gavaksha net", "lattice window"]
+  category: term
+  summary: "A perforated stone screen or window. Early Chalukya temples use jalas to light the ambulatory and the hall, and Hardy describes gavaksha nets as a form of jala."
+  attestations: [{source: eita-south, location: "pdf p.29"}, {source: hardy, location: "pdf p.253"}, {source: eita-south, location: "pdf p.20"}, {source: eita-south, location: "pdf p.26"}]
+  attested: {by: 700, evidence: "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"}
+  tags: [karnata]
+  texts: [temple]
+  status: reviewed
+
+- id: rucaka-pillar
+  name: "Rucaka pillar"
+  aliases: [Rucaka, "Ruchaka pillar"]
+  category: term
+  summary: "A pillar with a heavy single-piece shaft, usually without a base, decorated with darpana medallions. It is typical of early Chalukya halls."
+  attestations: [{source: eita-south, location: "pdf p.26"}, {source: eita-south, location: "pdf p.32"}, {source: eita-south, location: "pdf p.20"}]
+  attested: {by: 700, evidence: "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"}
+  tags: [karnata]
+  texts: [temple]
+  status: reviewed
+
+- id: darpana
+  name: Darpana
+  aliases: ["Darpaṇa", "mirror medallion"]
+  category: term
+  summary: "A mirror-like medallion carved on a pillar shaft, in half, three-quarter or full form, either left plain or filled with figures or motifs."
+  attestations: [{source: eita-south, location: "pdf p.32"}, {source: eita-south, location: "pdf p.20"}, {source: eita-south, location: "pdf p.26"}]
+  attested: {by: 700, evidence: "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"}
+  tags: [karnata]
+  texts: [temple]
+  status: reviewed
+
+- id: nagasakha
+  name: Nagasakha
+  aliases: ["Nāgaśākhā", "naga band"]
+  category: term
+  summary: "A band of a doorframe carved with serpents (nagas). It occurs in structural temples but not in the earlier cave architecture."
+  attestations: [{source: eita-south, location: "pdf p.26"}, {source: eita-south, location: "pdf p.20"}]
+  attested: {by: 700, evidence: "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"}
+  tags: [karnata]
+  texts: [temple]
+  status: reviewed
+
+- id: karna
+  name: Karna
+  aliases: ["Karṇa", "corner projection"]
+  category: term
+  summary: "A corner division of a temple's plan and wall. In a Latina plan the divisions are the bhadra and the karna."
+  attestations: [{source: eita-south, location: "pdf p.26"}, {source: eita-south, location: "pdf p.20"}]
+  attested: {by: 700, evidence: "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"}
+  tags: [karnata]
+  texts: [temple]
+  status: reviewed
+
+- id: upapitha
+  name: Upapitha
+  aliases: ["Upapīṭha", sub-base]
+  category: term
+  summary: "A sub-base beneath the main base of a temple. Hardy's text pairs it with the Dravida base, as the early Chalukya sources do, though his glossary lists it for Nagara temples."
+  attestations: [{source: eita-south, location: "pdf p.26"}, {source: hardy, location: "pdf p.148"}, {source: hardy, location: "pdf p.248 (glossary)"}, {source: eita-south, location: "pdf p.20"}]
+  attested: {by: 700, evidence: "Chalukya temples of Badami, phase I, Karnata style, c. AD 550-700"}
+  tags: [karnata]
+  texts: [temple]
+  status: reviewed

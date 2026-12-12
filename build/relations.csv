@@ -98,6 +98,12 @@ shalya,serves,karn,mahabharata-menon,"Senodyoga Parva, Canto 8 (pdf p.2227)",hig
 jayadrath,abducted,draupadi,mahabharata-menon,"Introduction, summary of the Parvas (pdf p.50)",high,,"mahabharata-menon: Introduction, summary of the Parvas (pdf p.50)",
 arjun,ally_of,krishna,mahabharata-menon,"Introduction, Sanjay's lament (pdf p.33)",high,,"mahabharata-menon: Introduction, Sanjay's lament (pdf p.33)",
 bhishm,enemy_of,arjun,mahabharata-menon,"Introduction, Sanjay's lament (pdf p.33)",medium,,"mahabharata-menon: Introduction, Sanjay's lament (pdf p.33)",On opposing sides in the war; Arjun fells him with Shikhandi before him
+bhishm,abducted,amba,mahabharata-menon,"Ambopakhyana Parva, Canto 175 (pdf p.2694)",high,,"mahabharata-menon: Ambopakhyana Parva, Canto 175 (pdf p.2694)",Carries off the Kasi princesses as brides for Vichitravirya
+amba,reborn_as,shikhandi,mahabharata-menon,"Ambopakhyana Parva, Canto 195 (pdf p.2743)",high,,"mahabharata-menon: Ambopakhyana Parva, Canto 195 (pdf p.2743)",
+dron,teacher_of,eklavya,mahabharata-menon,"Sambhava Parva, Canto 134 (pdf p.538)",medium,,"mahabharata-menon: Sambhava Parva, Canto 134 (pdf p.538)",Eklavya claims him as guru; Dron asks for his thumb as fee
+bhim,killed,kichak,mahabharata-menon,"Kichaka-Vadha Parva, Canto 22 (pdf p.2076)",high,,"mahabharata-menon: Kichaka-Vadha Parva, Canto 22 (pdf p.2076)",
+bhim,killed,hidimb,mahabharata-menon,"Introduction, summary of the Parvas (pdf p.46)",high,,"mahabharata-menon: Introduction, summary of the Parvas (pdf p.46)",
+bhim,killed,baka,mahabharata-menon,"Sambhava Parva, Canto 95 (pdf p.393)",high,,"mahabharata-menon: Sambhava Parva, Canto 95 (pdf p.393)",
 dashrath,parent_of,ram,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
 kaushalya,parent_of,ram,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
 dashrath,parent_of,bharat,valmiki,Bala,high,,"mahabharata-menon: Ramopakhyana Parva, Canto 272 (pdf p.1894)",
@@ -303,3 +309,18 @@ gaja-pitha,part_of,pitha,hardy,pdf p.149,high,,hardy: pdf p.149,
 nara-pitha,part_of,pitha,hardy,pdf p.149,high,,hardy: pdf p.149,
 jangha,used_in,nagara,hardy,pdf p.149,high,,hardy: pdf p.149,
 bhitta,part_of,vedibandha,hardy,pdf p.148,high,,hardy: pdf p.148,The plain course beneath the three standard mouldings
+rekha-deul,equivalent_to,latina,hardy,pdf p.118,high,,hardy: pdf p.118,Orissan name for the Latina
+pidha-deul,equivalent_to,phamsana,hardy,pdf p.127,high,,hardy: pdf p.127,Orissan name for the Phamsana
+jagamohana,equivalent_to,mandapa,hardy,pdf p.203,high,,hardy: pdf p.203,Orissan name for the hall
+khakhara,equivalent_to,valabhi,hardy,pdf p.200,high,,hardy: pdf p.200,Orissan name for the Valabhi
+ghanta,used_in,pidha-deul,hardy,pdf p.127,high,,hardy: pdf p.127,
+samvarana,type_of,phamsana,hardy,pdf p.149,high,,hardy: pdf p.149; hardy: pdf p.127,A composite Phamsana roof
+ghata-pallava,type_of,stambha,hardy,pdf p.157,high,,hardy: pdf p.157,
+kandhara,part_of,adhishthana,eita-south,pdf p.26,high,,eita-south: pdf p.26,
+kapotabandha,type_of,adhishthana,eita-south,pdf p.29,high,,eita-south: pdf p.29,
+darpana,part_of,rucaka-pillar,eita-south,pdf p.32,high,,eita-south: pdf p.32,
+rucaka-pillar,type_of,stambha,eita-south,pdf p.26,high,,eita-south: pdf p.26; eita-south: pdf p.32,
+karna,used_in,latina,eita-south,pdf p.26,high,,eita-south: pdf p.26,
+upapitha,equivalent_to,pitha,hardy,pdf p.248 (glossary),high,,hardy: pdf p.248 (glossary),Hardy's glossary lists both for Nagara; the text and the early Chalukya sources tie upapitha to the Dravida base
+karnata-dravida,type_of,dravida,hardy,pdf p.74,high,,hardy: pdf p.74,
+makara-torana,part_of,devakostha,eita-south,pdf p.29,high,,eita-south: pdf p.29,

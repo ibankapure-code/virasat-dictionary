@@ -4,7 +4,7 @@
 
 **Timeline:** nothing dated after the 13th century CE (the year 1300) is included. See `SCOPE.md`.
 
-**Pilot:** the Ramayan (66 entries), a first Mahabharat core (48 more: the Kuru line, Pandavas, Kauravas and Krishna's family), and the first 66 temple-architecture terms: 180 entries, 304 relationships and 27 stories in all. More temple-architecture terms (Orissan, Karnata and Chalukyan forms, mouldings, plans, regional names), historical people, and the Puranas, Upanishads, Darshanas, Sutras and Agamas follow in later phases (see `SCOPE.md`).
+**Pilot:** 206 entries (115 epic characters and places, and 87 temple-architecture terms), 325 relationships and 44 stories. The Ramayan and Mahabharat are covered by their cast and main episodes; the temple terms cover the Nagara and Dravida styles, Orissan names, and the early Karnata (Chalukya) forms. More temple-architecture terms (Orissan, Karnata and Chalukyan forms, mouldings, plans, regional names), historical people, and the Puranas, Upanishads, Darshanas, Sutras and Agamas follow in later phases (see `SCOPE.md`).
 
 > **Status.** Every entry has been checked against a text. For the Ramayan these are the Valmiki Ramayan (Dutt's public-domain prose translation), the Mahabharata's retelling (Menon's translation), and Rao's *Elements of Hindu Iconography*. "Reviewed" means checked in a translation, not against the Sanskrit original. The Mahabharat set is checked in Menon's translation, and the core family and war facts are double-checked in Ganguli's. Each relationship shows whether it was confirmed, and two Ramayan ones are still unchecked. See `VERIFICATION_LOG.md`.
 
@@ -20,6 +20,10 @@
 | `scripts/` | Tools that check the data and build the website and spreadsheets |
 | `build/` | Generated: a SQLite database and CSV spreadsheets (Excel-friendly) |
 | `docs/` | Generated: the website |
+
+## The website
+
+The site in `docs/` is a single-page app with: a searchable home page, browsable characters, stories and temple terms, **an interactive temple diagram** (click any part of a Nagara or Dravida temple, or a floor plan), a **network explorer**, **family trees**, a **timeline** of temple terms by their earliest dated evidence, a keyboard search palette (press `/`), and a light and dark theme. It runs from plain files, with no server, and works on a phone.
 
 ## How it is built
 

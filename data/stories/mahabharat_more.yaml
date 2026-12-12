@@ -1,0 +1,73 @@
+# More Mahabharat episodes. Each is checked in Menon's translation; summaries are in our own words.
+
+- id: krishna-peace-mission
+  title: "Krishna's peace mission"
+  kanda: "Udyoga Parva"
+  summary: "Before the war Krishna goes to the Kauravas as peacemaker and asks that half the kingdom be given to Yudhishthir. He fails. Karn and Duryodhan plan to take him prisoner, but he shows his universal form. As he leaves Hastinapur, Kunti stands sorrowing by his chariot and he comforts her."
+  characters: [krishna, yudhishthir, duryodhan, karn, kunti]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.33)"}, {source: mahabharata-menon, location: "Senodyoga Parva, Canto 1 (pdf p.2211)"}]
+  status: reviewed
+
+- id: arjun-doubt-gita
+  title: "Arjun's doubt and the Gita"
+  kanda: "Bhishma Parva"
+  summary: "On the field Arjun is struck by pity and doubt and is ready to put down his bow. Krishna answers by revealing the whole universe within himself, and Arjun fights on. The Bhagavad Gita is this conversation between Krishna and Arjun."
+  characters: [arjun, krishna, sanjay]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Introduction, Sanjay's lament (pdf p.33)"}]
+  status: reviewed
+
+- id: eklavya-thumb
+  title: "Eklavya and Dron's fee"
+  kanda: "Adi Parva"
+  summary: "The Nishada youth Eklavya comes to Dron, bows to his feet and says he is his disciple. Dron tells him that a true disciple must pay a teaching fee and asks him for his thumb."
+  characters: [eklavya, dron]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 134 (pdf p.538)"}]
+  status: reviewed
+
+- id: kichak-vadh
+  title: "The death of Kichak"
+  kanda: "Virat Parva"
+  summary: "In the year of hiding at King Virat's court, Draupadi is outraged by Kichak, the commander of the army, while Yudhishthir and Bhim watch helplessly. Draupadi urges Bhim to deal with him quietly, so that the Pandavas are not discovered. Bhim goes in her place to the meeting-place at night and kills Kichak."
+  characters: [kichak, draupadi, bhim, yudhishthir]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Kichaka-Vadha Parva, Canto 16 (pdf p.2060)"}, {source: mahabharata-menon, location: "Kichaka-Vadha Parva, Canto 22 (pdf p.2076)"}]
+  status: reviewed
+
+- id: amba-shikhandi
+  title: "Amba, Bhishm and Shikhandi"
+  kanda: "Udyoga Parva"
+  summary: "Bhishm carries off the princesses of Kasi as brides for his half-brother Vichitravirya. Amba, the eldest, says she has already given her heart to the Salva king. She is later reborn as Shikhandi, the child of Drupad, and Bhishm, who has vowed never to fight a woman, says he will not raise a weapon against Shikhandi."
+  characters: [amba, bhishm, vichitravirya, shikhandi, drupad]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Ambopakhyana Parva, Canto 175 (pdf p.2694)"}, {source: mahabharata-menon, location: "Ambopakhyana Parva, Canto 195 (pdf p.2743)"}]
+  status: reviewed
+
+- id: lac-house
+  title: "The house of lac"
+  kanda: "Adi Parva"
+  summary: "Warned by Vidur, Kunti and her sons go to Varanavrata, where Duryodhan's agent Purochan has built a palace of lac. They live on their guard for a year while Vidur sends a tunneller, and they escape through a tunnel as the house is set alight, leaving another family in it to burn."
+  characters: [kunti, vidur, duryodhan, yudhishthir, bhim, arjun, nakul, sahdev]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 61 (pdf p.242)"}, {source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.393)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.46)"}]
+  status: reviewed
+
+- id: hidimb-baka
+  title: "Hidimb, Hidimbi and Baka"
+  kanda: "Adi Parva"
+  summary: "In the forest after their escape, the Pandavas meet the rakshasi Hidimbi. Bhim kills her brother Hidimb, and their son is Ghatotkach. Vyasa sends the Pandavas to live at Ekachakra, where Bhim kills the rakshasa Baka. They then go to Panchal and win Draupadi."
+  characters: [bhim, hidimbi, hidimb, ghatotkach, baka, vyas, draupadi]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Sambhava Parva, Canto 95 (pdf p.393)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.46)"}, {source: mahabharata-menon, location: "Adivamsavatarana Parva, Canto 63 (pdf p.257)"}]
+  status: reviewed
+
+- id: ghosh-yatra
+  title: "Duryodhan's cattle expedition"
+  kanda: "Vana Parva"
+  summary: "Duryodhan goes with his brothers to view the cattle camps and flaunt his fortune before the exiled Pandavas. The Gandharva king Chitrasen seizes him in battle, and Dushasan is also captured. Arjun rescues Duryodhan, a humiliation he cannot forget."
+  characters: [duryodhan, dushasan, arjun, yudhishthir]
+  source: mahabharata-menon
+  checked_in: [{source: mahabharata-menon, location: "Ghosha Yatra Parva, Canto 240 (pdf p.1814)"}, {source: mahabharata-menon, location: "Introduction, summary of the Parvas (pdf p.50)"}]
+  status: reviewed

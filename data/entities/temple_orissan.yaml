@@ -1,0 +1,78 @@
+# Temple architecture terms, part 3: Orissan names and related Nagara forms. Source: Hardy, chapters on Nagara modes and eastern India.
+
+- id: rekha-deul
+  name: "Rekha deul"
+  aliases: ["Rekha deula"]
+  category: term
+  summary: "The Orissan name for the Latina type: a sanctum crowned by a curved tower. The Parasurameshvara at Bhuvaneshvara (c. 650) is an early example, and the type still shaped the great towers of Puri and Konarak in the 12th and 13th centuries."
+  attestations: [{source: hardy, location: "pdf p.118"}, {source: hardy, location: "pdf p.199"}]
+  attested: {by: 650, evidence: "Parasurameshvara temple, Bhuvaneshvara, c. 650"}
+  tags: [orissan]
+  texts: [temple]
+  status: reviewed
+
+- id: pidha-deul
+  name: "Pidha deul"
+  aliases: ["Bhadra deul", "Pidha deula"]
+  category: term
+  summary: "The Orissan name for the Phamsana type, a roof of stepped eaves. From the 10th century it replaced the older slab-roofed jagamohana, and it is capped by a massive bell."
+  attestations: [{source: hardy, location: "pdf p.127"}, {source: hardy, location: "pdf p.203"}]
+  attested: {by: 1000, evidence: "The Orissan Pidha Deul replaced the slab-roofed jagamohana in the 10th century"}
+  tags: [orissan]
+  texts: [temple]
+  status: reviewed
+
+- id: jagamohana
+  name: Jagamohana
+  aliases: [Jagamohana]
+  category: term
+  summary: "The Orissan word for the hall (mandapa) in front of the sanctum. At first it had a plain slab roof, later a pidha deul roof."
+  attestations: [{source: hardy, location: "pdf p.127"}, {source: hardy, location: "pdf p.203"}]
+  attested: {by: 1000, evidence: "The Orissan Pidha Deul replaced the slab-roofed jagamohana in the 10th century"}
+  tags: [orissan]
+  texts: [temple]
+  status: reviewed
+
+- id: khakhara
+  name: Khakhara
+  aliases: [Khakara, "Khākarā"]
+  category: term
+  summary: "The Orissan name for the Valabhi: a rectangular, barrel-roofed shrine, normally for a goddess. Hardy distinguishes three kinds, the earliest at Baideshvara (early 8th century), a second at the Vaital Deul (c. 750), and a third at Chaurasi (c. 930)."
+  attestations: [{source: hardy, location: "pdf p.200"}, {source: hardy, location: "pdf p.201"}]
+  attested: {by: 750, evidence: "Vaital Deul, Bhuvaneshvara, c. 750, and the Durga temple, Baideshvara, early 8th century"}
+  tags: [orissan]
+  texts: [temple]
+  status: reviewed
+
+- id: ghanta
+  name: Ghanta
+  aliases: ["Ghaṇṭā", bell, "ribbed bell"]
+  category: term
+  summary: "The ribbed bell that crowns the roofs of later Nagara halls, including the Orissan pidha deul."
+  attestations: [{source: hardy, location: "pdf p.124"}, {source: hardy, location: "pdf p.127"}]
+  attested: {by: 1000, evidence: "The Orissan Pidha Deul replaced the slab-roofed jagamohana in the 10th century"}
+  tags: [orissan]
+  texts: [temple]
+  status: reviewed
+
+- id: samvarana
+  name: Samvarana
+  aliases: ["Saṃvaraṇā"]
+  category: term
+  summary: "A composite Phamsana roof for a hall: a stepped pile crowned by a bell, with valabhi projections on its axes and tiny bells on its corners. It steps up to the middle, which suits a porch junction."
+  attestations: [{source: hardy, location: "pdf p.127"}, {source: hardy, location: "pdf p.149"}]
+  attested: {by: 1200, evidence: "Navalakha temple, Sejakpur, 12th century, with Samvarana roofs"}
+  tags: [orissan]
+  texts: [temple]
+  status: reviewed
+
+- id: ghata-pallava
+  name: Ghata-pallava
+  aliases: ["Ghaṭapallava", "sprouting vase"]
+  category: term
+  summary: "The 'sprouting vase': a pillar or pilaster form whose capital or base is a vase with foliage. Early examples include a pilaster at the Gupta temple at Deogarh."
+  attestations: [{source: hardy, location: "pdf p.253"}, {source: hardy, location: "pdf p.157"}]
+  attested: {by: 500, evidence: "Gupta-period temple at Deogarh, c. 500, with a ghata-pallava pilaster"}
+  tags: [orissan]
+  texts: [temple]
+  status: reviewed
